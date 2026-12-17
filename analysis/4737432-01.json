@@ -1,0 +1,47 @@
+{
+  "barcode": "4737432-01",
+  "summary": "CTL plate(후판) 상계관세 2005년(2005.1.1~2005.12.31) 행정재심의 최종 결과 쟁점·결정 메모로, 작성일은 2007년 7월 5일이다. 조사 대상은 Dongkuk Steel Mill Co., Ltd.(DSM) 한 곳이고 case brief도 DSM만 냈다. 상무부는 Inchon North Harbor 부두 건설 지원을 계속 상계 대상으로 보았으나 DSM의 총 보조금율은 0.10%로 de minimis라고 결론지었다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. 조사 대상은 DSM뿐이다.",
+  "rates": [
+    {
+      "company": "Dongkuk Steel Mill Co., Ltd. (DSM)",
+      "rate": "0.10%",
+      "kind": "보조금율"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Comment: Inchon North Harbor의 GOK 부두 건설(인프라 투자)",
+      "position": "상무부는 GOK의 지급이 건설 용역 대가가 아니라 보조금(grant)이라고 보았다. 50년 임대 기간이 길어 DSM이 사실상 부두를 소유·운영한다는 이유이다. 다만 혜택이 대상 제품에만 묶여 있지 않다는 DSM 주장은 받아들여 19 CFR 351.525(b)(3)에 따라 DSM 총매출에 귀속시켰다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    {
+      "name": "GOK Infrastructure Investment at Inchon North Harbor",
+      "rate": "0.09%",
+      "note": "DSM의 율이다. 수혜자 수가 제한적이어서 de facto 특정성을 인정했고, 0.5 percent test에 따라 수령 연도에 비용 처리했다."
+    },
+    {
+      "name": "The GOK's Direction of Credit",
+      "rate": "0.01%",
+      "note": "DSM의 율이다. GOK가 자료 제출을 거부해 AFA로 2002~2005년에도 direction of credit이 계속됐다고 보았다."
+    },
+    {
+      "name": "Asset Revaluation under Tax Programs under the Tax Reduction and Exemption Control Act (TERCL) Article 56(2)",
+      "rate": "0.005% 미만",
+      "note": "DSM의 율이다. 측정 불가로 보아 CVD 율 계산에 넣지 않았다."
+    },
+    {
+      "name": "Research and Development under Korea Research Association of New Iron and Steelmaking Technology (KANIST) (formerly KNISTRA)",
+      "rate": "0.005% 미만",
+      "note": "DSM의 율이다. 측정 불가로 보아 CVD 율 계산에 넣지 않았다."
+    }
+  ],
+  "changes": "예비 결과에서는 Inchon North Harbor 보조금이 대상 제품의 생산·판매에 묶여 있다고 보았으나, 최종 결과에서는 국내 보조금으로 보아 DSM 총매출에 귀속시키고 0.5 percent test도 총매출 기준으로 했다. 상계 대상이라는 판단은 유지했다.",
+  "notes": [
+    "GOK가 보유한 자료의 제출을 거부했다는 이유로 sections 776(a)(2), 776(b)에 따른 AFA를 적용해 2002~2005년 대출에 대해서도 direction of credit이 계속됐다고 판단했다.",
+    "RSTA Articles 30-34의 Special Tax Credit for Boosting Employment는 거의 모든 한국 기업이 이용할 수 있어 특정성이 없다는 이유로 상계 대상이 아니라고 판단했다.",
+    "Petitioners(Mittal Steel USA Inc.)와 GOK는 case brief와 rebuttal brief를 내지 않았다. 문서는 2007년 7월 5일자이나 ACCESS 제출 표시는 3/25/25이다."
+  ]
+}

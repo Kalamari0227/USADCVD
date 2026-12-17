@@ -1,0 +1,45 @@
+{
+  "barcode": "4941336-02",
+  "summary": "후판(CTL plate) 반덤핑 2024-2025년(2024.5.1~2025.4.30) 행정재심의 예비 결과 결정 메모이다. 재심 대상은 POSCO single entity 하나이다. 상무부는 POSCO가 POR 중 대상 제품을 정상가격(NV)보다 낮게 판매했다고 예비 판정했다. 메모는 덤핑마진 수치를 적지 않았다.",
+  "posco": "POSCO single entity(POSCO, PIC, POSCO MS, Taechang Steel Co., Ltd., Winsteel Co., Ltd.)가 유일한 조사 대상이다. differential pricing 분석 결과 average-to-transaction 방식이 적용됐고 CEP offset은 거부됐으며, 상무부는 NV 미만 판매가 있었다고 예비 판정했다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "조사 대상과 단일 실체(single entity) 취급",
+      "position": "재심이 개시된 POSCO와 PIC가 이미 단일 실체로 판단돼 있고 다른 회사에 대한 재심 요청이 없어 조사 대상을 제한할 필요가 없었다. 회사 간 관계 변동이 보고되지 않아 section 771(33)(E)와 19 CFR 351.401(f)에 따른 특수관계·collapsing 판단을 유지했다.",
+      "posco": true
+    },
+    {
+      "title": "Differential pricing 분석과 비교 방법",
+      "position": "상무부는 Cohen's d test와 mixed method 사용을 중단하고 price difference test와 ratio test를 적용했다. 미국 판매액의 92.75 percent가 price difference test를 통과했고, average-to-average 방식과 average-to-transaction 방식의 마진이 de minimis 기준을 사이에 두고 갈리므로 average-to-transaction 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일(date of sale)",
+      "position": "POSCO가 내수와 미국 고객 모두에게 공장 출하 후 송장을 발행하므로 공장 출하일을 판매일로 삼았다.",
+      "posco": true
+    },
+    {
+      "title": "거래 단계(LOT)와 CEP offset",
+      "position": "내수 2개 채널은 판매 기능 강도가 비슷해 하나의 LOT로 보았다. cost center 이름이 CTL plate나 특정 시장에 한정된 것임을 보여주지 않고 그 비용이 CTL plate에 대한 것이라는 증빙도 없어 정량 분석이 판매 기능 강도를 뒷받침하지 못한다고 보아 CEP offset을 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "특수관계자 거래와 arm's-length test",
+      "position": "POSCO single entity의 특수관계 고객에 대한 내수 판매가 arm's-length test(98~102 percent)를 통과하지 못해, 19 CFR 351.403(d)에 따라 특수관계자의 downstream 내수 판매 자료를 계산에 썼다.",
+      "posco": true
+    },
+    {
+      "title": "생산원가(COP) 계산과 원가 미만 판매",
+      "position": "quarterly cost 방법은 필요하지 않다고 보아 연간 원가를 썼다. 보고된 service center G&A와 financial expense rates를 service center cost database의 모든 control number에 적용하고, POSCO로부터 소재를 받는 데 든 movement expenses를 포함한 금액에 그 율을 적용했다. 일부 제품은 내수 판매의 20 percent 넘게 원가 미만이어서 해당 판매를 제외했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "Federal Circuit의 Marmen 판결 이후 Cohen's d test를 쓰지 않는 새 differential pricing 방식이 적용됐고, 상무부는 이 방식에 대해 이해관계인이 주장과 근거를 낼 수 있다고 했다.",
+    "연방정부 셧다운으로 2025년 11월 14일 47일, 11월 24일 추가 21일의 기한 정지가 있었고, 예비 결과 기한은 2026년 7월 31일까지로 연장됐다.",
+    "내수 시장에서 동일하거나 유사한 비교 제품을 찾지 못한 경우에는 NV를 constructed value(CV)로 산정했다."
+  ]
+}

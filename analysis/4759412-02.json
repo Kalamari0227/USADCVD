@@ -1,0 +1,61 @@
+{
+  "barcode": "4759412-02",
+  "summary": "냉연강판(C-580-882) 상계관세 연례재심의 최종 결과 메모이다. 심사 기간은 2022년 1월 1일부터 12월 31일까지이고, 조사 대상은 POSCO/POSCO International(통칭 POSCO)과 Hyundai Steel이다. 상무부는 전기 LTAR, K-ETS 배출권 등 주요 프로그램의 상계 가능 판단을 유지했고, POSCO가 제기한 계산 문제 일부를 받아들여 POSCO의 보조금율만 일부 수정했다. 메모는 프로그램별 율만 적었고 회사별 합계율은 적지 않았다.",
+  "posco": "POSCO는 개별 조사 대상(mandatory respondent)이다. 상무부는 전기 LTAR(0.55%)과 K-ETS(0.26%)를 계속 상계 대상으로 보았으나, 전기 MTAR 벤치마크의 수량 오류, POSCO Chemical의 KEXIM 대출 2건의 비대상 물품 귀속, ITIPA 보조금의 조건부 상환 대출 처리 등 POSCO 주장 일부를 받아들였다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1a: 한국 정부(GOK)가 전기를 보조하는지",
+      "position": "상무부는 Tier 3 분석에 따라 일부 산업용 요금 구분의 가격이 원가와 적정 투자보수를 회수하지 못했다고 보고 전기 LTAR의 혜택 판단을 유지했다. 2021년 연료비가 반영된 KEPCO 2022년 원가 자료를 쓰고, 연료비 조정요금도 요금표의 일부로서 혜택 계산에 계속 포함했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 1b: 전기 LTAR 프로그램이 사실상(de facto) 특정적인지",
+      "position": "상무부는 철강 산업과 다른 3개 산업이 산업용 전기의 상당 부분을 소비해 보조금을 불균형적으로 많이 받았다고 보고 section 771(5A)(D)(iii)(III)에 따른 사실상 특정성 판단을 유지했다. 많이 쓰는 것은 당연하다는 주장과 Bethlehem Steel, Samsung Electronics, Changzhou Trina Solar 인용은 받아들이지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 2: K-ETS 배출권 제공이 상계 가능한지",
+      "position": "상무부는 10 percent 추가 무상 KAU 할당이 포기된 세입(section 771(5)(D)(ii))에 해당하는 재정적 기여이고, 추가 구매 의무를 덜어 주는 혜택이며, AAGEP와 시행령상 법률상(de jure) 특정적이라는 판단을 유지했다. CIT의 Hyundai Steel 판결들은 2019년(Phase II) 심사에 관한 것이고 이번 심사는 Phase III라서 사실관계가 다르다고 구별했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 3: 전기 MTAR 벤치마크 계산이 구매 전력량을 정확히 반영하는지",
+      "position": "상무부는 POSCO 주장에 동의해 예비 결과의 오류를 인정했다. 수요요금(demand charge)의 kWh 값은 계약 수요 값이지 실제 소비 전력이 아니므로 분모에서 빼고, 경부하·중간부하·최대부하 시간대의 실제 소비량 합계만 쓰도록 벤치마크를 수정했다. 시간대별로 벤치마크를 나누지 말라는 Nucor 주장은 기존 방식을 유지하므로 다룰 실익이 없다고 했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 4: 일부 세금 면제, 수입관세 면제, 대출이 비대상 물품 생산에 귀속(tied)되는지",
+      "position": "상무부는 지원 당시 승인 문서에 용도가 명시되었는지를 기준으로 판단했다. POSCO Chemical의 RSLTA Article 78 감면, Customs Act Article 71 할당관세 면제, POSCO International의 KEXIM 해외투자 대출은 계속 혜택 계산에 포함했고, POSCO Chemical의 KEXIM 건설용 장기대출과 수출성장 장기운영대출 2건은 비대상 물품에 귀속된다고 보아 제외했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 5: ITIPA 프로그램에서 POSCO의 혜택 계산을 수정할지",
+      "position": "상무부는 POSCO 주장에 동의해 POSCO와 POSCO MS의 진행 중인 ITIPA 과제 보조금 일부를 19 CFR 351.505(d)(1)에 따른 조건부 상환 무이자 장기대출로 처리했다. Hyundai Steel에 적용한 방식 및 기존 관행과 맞추기 위한 것이며, 벤치마크는 3년 만기 KRW 및 U.S. dollar 표시 회사채 수익률의 전국 평균을 썼다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    { "name": "Provision of Electricity for LTAR", "rate": "0.55%", "note": "POSCO 율. Hyundai Steel은 1.47%. 예비 결과에서 계산 변경 없음." },
+    { "name": "RSTA Article 57-2: Reduction or Exemption for Merger and Split-Off of Enterprises", "rate": "0.40%", "note": "POSCO 율. 당사자 이의 없음." },
+    { "name": "RSTA Article 25(1)(6): Tax Credit for Investment in Productivity Improving Facilities", "rate": "0.27%", "note": "Hyundai Steel 율. POSCO 율은 적혀 있지 않다." },
+    { "name": "Provision of K-ETS Permits", "rate": "0.26%", "note": "POSCO 율. Hyundai Steel은 0.17%. 예비 결과에서 변경 없음." },
+    { "name": "RSTA Article 25(1)(3): Tax Credit for Investment in Environmentally Friendly Facilities", "rate": "0.07%", "note": "Hyundai Steel 율. POSCO 율은 적혀 있지 않다." },
+    { "name": "Provision of Electricity for MTAR", "rate": "0.06%", "note": "POSCO 율. 벤치마크 분모를 수정했다(Comment 3). Hyundai Steel은 less than 0.005 percent." },
+    { "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act", "rate": "0.05%", "note": "POSCO 율. Hyundai Steel은 0.02%. 비대상 물품 귀속 주장은 기각되었다." },
+    { "name": "Port Usage Fee Exemptions", "rate": "0.04%", "note": "POSCO 율." },
+    { "name": "RSTA Article 24: Tax Credit for Integrated Investment", "rate": "0.03%", "note": "POSCO 율. Hyundai Steel은 0.01%." },
+    { "name": "Demand Response Resources Program", "rate": "0.02%", "note": "POSCO 율. Hyundai Steel은 0.07%. 종전 명칭은 Demand Response Market Program이다." },
+    { "name": "Restriction of Special Taxation Act Article 10(1)(1): Tax Credits for Research and Human Resources Development Expenses", "rate": "0.02%", "note": "POSCO 율." },
+    { "name": "RSLTA Article 78: Acquisition and Property Tax Exemptions", "rate": "0.01%", "note": "POSCO 율. Hyundai Steel은 less than 0.005 percent. POSCO Chemical 감면분을 계속 포함했다." },
+    { "name": "RSTA Article 8-3: Tax Credits for Contributions to Funds for Mutually Beneficial Cooperation", "rate": "0.01%", "note": "POSCO 율. Hyundai Steel은 less than 0.005 percent." },
+    { "name": "Korea Export-Import Bank (KEXIM) Overseas Investment Credit Program (OICP)", "rate": "0.01%", "note": "POSCO 율. POSCO International 대출은 포함하고 POSCO Chemical 대출은 제외했다(Comment 4)." },
+    { "name": "Research and Development (R&D) Grants under the ITIPA", "rate": "0%", "note": "메모는 POSCO에 대해 zero percent ad valorem이라고 적었다. Hyundai Steel은 0.01%." }
+  ],
+  "changes": "POSCO에 대해서만 달라졌다. 전기 MTAR 벤치마크의 분모에서 수요요금 kWh를 빼도록 고쳤고, POSCO Chemical의 KEXIM 장기대출 2건을 비대상 물품 귀속으로 혜택 계산에서 제외했으며, ITIPA 보조금 일부를 조건부 상환 대출로 처리해 ITIPA 율이 예비 0.01 percent에서 zero percent가 되었다.",
+  "notes": [
+    "메모는 프로그램별 율만 적고 POSCO나 Hyundai Steel의 합계 보조금율은 적지 않았다. 합계율은 Federal Register 고시에서 확인해야 한다.",
+    "K-ETS에 관해 상무부는 CIT의 Hyundai Steel 환송 판결들이 2019년(Phase II) 심사에 관한 것이라고 구별하고, Phase III에서는 기준 미달인 특수 업종도 추가 할당을 받았다는 점을 들어 기준이 수평적으로 적용되지 않는다고 설명을 보강했다.",
+    "RSLTA Article 78에 대해 메모는 예비 결과에서 변경이 없다고 하면서 POSCO 최종율을 0.01 percent로 적었는데, 같은 심사의 예비 메모는 POSCO 율을 0.02 percent로 적었다."
+  ]
+}

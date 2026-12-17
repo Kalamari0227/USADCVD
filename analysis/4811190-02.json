@@ -1,0 +1,40 @@
+{
+  "barcode": "4811190-02",
+  "summary": "CORE 상계관세 명령에 대한 changed circumstances review(CCR) 예비 결과 메모이다. 쟁점은 Dongkuk Coated Metal Co., Ltd.(Dongkuk CM)가 명령에서 제외된 Dongkuk Steel Mill Co., Ltd.(Old Dongkuk Steel)의 successor-in-interest(SII)인지이다. 상무부는 Dongkuk CM이 SII가 아니며 Old Dongkuk Steel의 명령 제외가 Dongkuk CM에 적용되지 않는다고 예비 판정했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk CM과 Old Dongkuk Steel의 승계 문제만 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "CVD CCR의 승계 판단 기준과 look-back window",
+      "position": "상무부는 look-back window 동안 영업, 소유, 법인·법적 구조에 보조금의 성격과 규모에 영향을 줄 중대한 변화가 없을 때만 승계를 인정한다. Old Dongkuk Steel은 명령에서 제외되어 연례재심 요청 기회가 없었으므로 look-back window를 2014년 12월 31일부터 2024년 2월 9일까지로 잡았다.",
+      "posco": false
+    },
+    {
+      "title": "분할·재편이 보조금 수준에 미친 영향",
+      "position": "상무부는 2023년 6월 1일 분할로 Old Dongkuk Steel이 대상 물품을 만드는 Dongkuk CM과 만들지 않는 New Dongkuk Steel로 나뉘어 모든 프로그램별 보조금율의 분모가 달라졌다는 Nucor의 주장에 동의했다. 이 재편은 단순한 상호 변경이 아니라 보조금 수준을 바꾸는 중대한 구조 변경이라고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "지주회사 Dongkuk Holdings와 cross-ownership 가능성",
+      "position": "상무부는 Dongkuk Holdings가 19 CFR 351.525(b)(6)(vi)의 cross-ownership 기준을 충족할 수 있고, 그 경우 지주회사가 받은 보조금이 연결 매출에 귀속된다고 보았다. 이는 원조사 때 Old Dongkuk Steel을 분석한 사실관계와 다르다고 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "CCR에서 보조금 수준을 분석할지 여부",
+      "position": "상무부는 Marsan 판결을 근거로 구조 변경이 보조금 수준에 미친 영향의 분석은 CCR이 아니라 연례재심에서 할 일이라고 보았다. 이에 따라 Dongkuk CM을 SII로 인정하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Dongkuk CM 수입분의 취급",
+      "position": "상무부는 예비 결과의 Federal Register 게재일 이후 반입되는 Dongkuk CM 생산·수출 CORE에 대해 수입자가 CVD 대상(예: type 03)으로 CBP에 신고해야 한다고 예비 판정했다. 앞으로 당사자들은 Dongkuk CM에 대한 연례재심을 요청할 수 있다고 밝혔다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "Old Dongkuk Steel은 원조사에서 총 보조금율이 de minimis여서 명령에서 제외되었고, 이번 예비 판정은 그 제외가 분할 신설 회사에 승계되지 않는다는 내용이다.",
+    "Nucor는 Dongkuk CM에 all-others rate를 적용하라고 주장했으나, 메모는 Dongkuk CM에 적용할 현금예치율을 적지 않았다.",
+    "CCR 최종 결과 기한은 네 차례 연장되어 2025년 11월 17일이다."
+  ]
+}

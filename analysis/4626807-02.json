@@ -1,0 +1,141 @@
+{
+  "barcode": "4626807-02",
+  "summary": "CTL plate(후판) 상계관세 2022년(2022.1.1~2022.12.31) 행정재심의 최종 결과 쟁점·결정 메모이다. 개별 조사 대상은 Dongkuk Steel Mill Co., Ltd.(DSM)와 Hyundai Steel Company이고, 상무부는 2024년 5월 27일~6월 5일 DSM과 GOK를 verification했다. 상무부는 전기 LTAR 공급, K-ETS 추가 할당, Carbon-Neutral Facilities Grants, ITIPA R&D 보조금을 모두 계속 상계 대상으로 판단했고, DSM의 매출 분모와 세액공제 2건의 계산만 고쳤다. 메모는 프로그램별 율만 적고 회사별 총 보조금율은 적지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. 개별 조사 대상은 DSM과 Hyundai Steel이다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: 심사 기간의 전기 공급이 시장 원리에 부합했는지",
+      "position": "상무부는 Tier 3 분석을 유지했다. 심사 기간에 어떤 산업용 요금 구분도 원가와 수익률을 회수하지 못했으므로 혜택이 있다고 보았고, 한 해의 손실만으로 판단할 수 없다는 GOK·DSM 주장과 장래의 원가 회수 가능성은 Tier 3 분석에서 고려하지 않는다고 했다. DSM이 인용한 POSCO v. United States는 사안이 다르다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: 전기 LTAR 프로그램의 특정성",
+      "position": "상무부는 철강을 포함한 소수 산업이 산업용 전기를 불균형하게 많이 소비했다는 이유로 section 771(5A)(D)(iii)(III)의 de facto 특정성을 유지했다. 해당 산업들 사이의 공통 특성을 따질 필요가 없고 Bethlehem Steel은 이 사안에 적용되지 않는다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: 전기 다소비 산업 분석 자료를 수정해야 하는지",
+      "position": "상무부는 GOK가 자발적으로 낸 KSIC 기준 수정 자료가 요청한 것보다 낮은 단계의 산업 분류라서 쓸 수 없다고 보고, 최초 질문서 답변의 10대 소비 산업 자료를 계속 썼다. 수정 자료를 verification에서 확인했다는 사실이 최초 자료 사용을 막지 않는다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: 전기 LTAR 혜택 계산을 수정해야 하는지",
+      "position": "상무부는 fuel cost adjustment charge가 심사 기간 요금표의 일부이자 산업용 소비자가 낸 전기 가격의 일부이므로 혜택 계산에 계속 포함했다. 이 요금에도 원가 회수 부족분만큼의 비율 인상을 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 5: KAU 제공이 재정적 기여인지",
+      "position": "상무부는 10 percent 추가 KAU 무상 할당이 section 771(5)(D)(ii)의 포기된 세입(revenue forgone)이라고 판단했다. GOK는 무상 할당하지 않는 KAU에서 수입을 얻으므로 90 percent를 넘는 무상 할당분만큼 받을 수입을 포기했다는 이유이다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 6: KAU 제공이 상계 가능한 혜택을 주는지",
+      "position": "상무부는 혜택 판단을 유지했다. 제도 준수에 따른 부담은 혜택 판단에서 고려하지 않고, 할당받은 KAU는 실제 배출량과 관계없이 제출·매도·이월할 수 있는 자산이므로 추가 10 percent 할당 전부를 조정 없이 혜택으로 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 7: K-ETS 프로그램의 특정성",
+      "position": "상무부는 추가 KAU 할당이 section 771(5A)(D)(i)의 de jure 특정성이 있다고 유지했다. international trade intensity와 production cost 기준은 수평적으로 적용되는 중립적 기준이 아니라 철강 등 특정 산업에 유리하다고 보았고, CIT의 환송은 소송이 진행 중이고 기록과 심사 기간(Phase II와 Phase III)이 다르다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 8: Carbon-Neutral Facilities Grant 프로그램이 상계 대상인지",
+      "position": "상무부는 이 프로그램이 K-ETS 참여 기업 등으로 법상 한정되어 de jure 특정성이 있다고 보았다. DSM의 Busan·Pohang 시설 관련 지원도 지급 시점에 KECO가 용도를 알았다는 증거가 없어 비대상 제품에 묶이지 않는다고 보고 계속 상계했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 9: ITIPA에 따른 R&D 보조금이 상계 대상인지",
+      "position": "상무부는 DSM의 70-ton Electric Arc Furnace Project와 Big Data in Section Steel Rolling Project 보조금을 계속 상계했다. 보조금을 공장 단위로 묶지 않으며, 승인·지급 시점에 비대상 제품에 명시적으로 묶였다는 증거가 없다는 이유이다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 10: DSM의 매출 분모를 정정해야 하는지",
+      "position": "상무부는 DSM 주장을 받아들였다. 용역 매출이 이미 빠진 FOB 매출액에서 용역 매출을 다시 뺀 것은 잘못이라고 보고 DSM의 보조금율 계산을 고쳤다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    {
+      "name": "Provision of Electricity for LTAR",
+      "rate": "1.61%",
+      "note": "DSM 1.61%, Hyundai Steel 1.47%이다. 예비 결과에서 계산을 바꾸지 않았다."
+    },
+    {
+      "name": "RSTA Article 25(1)(6): Tax Credit for Investment in Productivity Improving Facilities",
+      "rate": "0.27%",
+      "note": "Hyundai Steel의 율이다."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.17%",
+      "note": "Hyundai Steel 0.17%, DSM 0.03%이다."
+    },
+    {
+      "name": "Electricity Discounts under Trading of Demand Response Resources Program",
+      "rate": "0.14%",
+      "note": "DSM 0.14%, Hyundai Steel 0.07%이다."
+    },
+    {
+      "name": "Electricity Discounts for Energy Storage System",
+      "rate": "0.09%",
+      "note": "DSM 0.09%이다. Hyundai Steel은 Not Measurable이다."
+    },
+    {
+      "name": "RSTA Article 25(1)(3): Tax Credit for Investment in Environmentally Friendly Facilities",
+      "rate": "0.07%",
+      "note": "Hyundai Steel 0.07%, DSM 0.02%이다. DSM의 율은 verification에서 확인한 오류를 고쳐 다시 계산했다."
+    },
+    {
+      "name": "KEXIM Export Growth Loans",
+      "rate": "0.06%",
+      "note": "Hyundai Steel의 율이다."
+    },
+    {
+      "name": "Carbon-Neutral Facilities Grants",
+      "rate": "0.06%",
+      "note": "DSM의 율이다. Comment 8에서 다뤘다."
+    },
+    {
+      "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(3): Tax Credit for Research and Human Resources Development",
+      "rate": "0.03%",
+      "note": "Hyundai Steel 0.03%이다. DSM은 Not Measurable이다."
+    },
+    {
+      "name": "RSTA Article 122(4): Tax Credit for Increased Revenue of Gold Business Operators and Business Operators of Scrap",
+      "rate": "0.03%",
+      "note": "DSM의 율이다. 예비 결과에서는 측정 불가였으나 verification에서 확인한 오류를 고쳤다."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.02%",
+      "note": "Hyundai Steel 0.02%이다. DSM은 Not Measurable이다."
+    },
+    {
+      "name": "KEXIM Import Financing",
+      "rate": "0.02%",
+      "note": "DSM의 율이다. post-preliminary 결과와 같다."
+    },
+    {
+      "name": "R&D Grants under the ITIPA",
+      "rate": "0.01%",
+      "note": "DSM 0.01%, Hyundai Steel 0.01%이다. Comment 9에서 다뤘다."
+    },
+    {
+      "name": "RSTA Article 25(1)(5): Tax Credit for Investment in Safety Facilities",
+      "rate": "0.01%",
+      "note": "Hyundai Steel의 율이다."
+    },
+    {
+      "name": "RSTA Article 25(1)(4): Tax Credit for Investment in Facilities for Promoting Employees’ Welfare",
+      "rate": "0.01%",
+      "note": "Hyundai Steel의 율이다."
+    }
+  ],
+  "changes": "Comment 10에 따라 DSM의 매출 분모를 용역 매출을 한 번만 뺀 총 FOB 매출액으로 고쳤다. verification에서 확인한 계산 오류를 바로잡아 DSM의 RSTA Article 25(1)(3)과 RSTA Article 122(4) 율을 측정 불가에서 각각 0.02%, 0.03%로 다시 계산했다.",
+  "notes": [
+    "상무부는 2024년 4월 23일 NSA인 HGP에 대한 한국 정부 금융기관 대출 프로그램의 조사를 개시했으나, 답변을 분석할 시간이 부족하다는 이유로 상계 여부 판단을 다음 행정재심으로 미뤘다.",
+    "K-ETS의 de jure 특정성에 대해 CIT가 Hyundai Steel I에서 환송한 점에 관해, 상무부는 환송이 기준의 성격에 대한 추가 설명을 요구한 것이라고 보고 이번 메모에서 분석을 보강해 판단을 유지했다.",
+    "상계 대상 프로그램은 모두 17개이다. programs 목록에는 율이 높은 15개만 실었고, RSTA Article 25(1)(2)와 RSTA Article 24(각각 Hyundai Steel 0.01%)는 뺐다."
+  ]
+}

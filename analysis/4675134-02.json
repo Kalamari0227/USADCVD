@@ -1,0 +1,111 @@
+{
+  "barcode": "4675134-02",
+  "summary": "C-580-888 후판(CTL plate) 상계관세 2022년 연례재심(POR 2022.1.1~2022.12.31)의 최종 Issues and Decision Memorandum이다. 개별 조사 대상은 POSCO이며, POSCO와 GOK가 case brief를, Nucor가 rebuttal brief를 제출했다. 상무부는 6개 Comment 가운데 전기 LTAR, K-ETS, RSLTA Article 57-2, Quota Tariff 특정성에 대한 예비 판단을 유지했고, 전기 MTAR 벤치마크 수량 오류와 POSCO Chemical의 KEXIM 대출 2건에 대해서만 POSCO 주장을 받아들였다. 메모는 프로그램별 요율만 적고 POSCO의 합계 보조금율은 적지 않았다.",
+  "posco": "POSCO는 개별 조사 대상이며 13개 프로그램이 상계 가능으로 유지됐다. 요율이 큰 프로그램은 전기 LTAR 0.54%, Article 57-2 합병·분할 취득세 감면 0.40%, K-ETS 0.26%이다. POSCO 주장 중 전기 MTAR 벤치마크 분모 수정과 POSCO Chemical의 KEXIM 대출 2건 제외만 수용됐다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: 전기가 GOK에 의해 보조되는지 여부",
+      "position": "상무부는 Tier 3 분석에서 KEPCO의 일부 산업용 요금이 원가와 적정 투자보수를 회수하지 못했다고 보아 전기 LTAR 혜택을 유지했고, fuel cost adjustment charge도 혜택 계산에 계속 포함했다. 철강 산업이 불균형적으로 많은 전기를 소비한다는 이유로 de facto 특정성 판단도 유지했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 2: K-ETS 배출권 제공이 상계 가능한지 여부",
+      "position": "상무부는 추가 10 percent KAU 무상할당이 revenue forgone 형태의 financial contribution이고 혜택을 주며 section 771(5A)(D)(i)의 de jure 특정성이 있다는 판단을 유지했다. POSCO와 GOK가 원용한 CIT의 Hyundai Steel 판결들은 소송이 진행 중이고 2019년(K-ETS Phase II) 기록에 관한 것이어서 Phase III를 다루는 이번 재심과 다르다고 보았다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 3: RSLTA Article 57-2에 따른 지방세 감면이 상계 가능한지 여부",
+      "position": "상무부는 분할로 신설된 current POSCO가 받은 취득세 75 percent 감면이 revenue forgone 형태의 financial contribution이고, 감면이 없었다면 냈을 세액과 실제 납부액의 차이가 혜택이라는 판단을 유지했다. 이중과세 방지일 뿐이라는 GOK 주장은 새로운 사실정보가 없다는 이유로 받아들이지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 4: 전기 MTAR 벤치마크 계산이 구매 전력량을 올바르게 반영하는지 여부",
+      "position": "상무부는 POSCO 주장을 받아들여 벤치마크 분모에서 demand charge의 kWh 수량을 빼고 off-peak, mid-peak, on-peak 실제 사용량 합계만 쓰도록 계산을 고쳤다. 이 프로그램의 최종율은 0.06 percent로 예비 결과와 같다고 적었다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 5: Customs Act Article 71 Quota Tariff 수입관세 감면이 de facto 특정적인지 여부",
+      "position": "상무부는 대상 HS 세번이 제한적이어서 실제 수혜 산업·기업 수가 한정된다고 보아 section 771(5A)(D)(iii)(I)의 de facto 특정성을 유지했다. GOK가 승인 기업 수 자료를 관리하지 않아 기록상 이용 가능한 정보에 의존했다고 밝혔다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 6: 일부 세금 감면, 수입관세 감면, 대출이 비대상 제품 생산에 tied되는지 여부",
+      "position": "상무부는 POSCO Chemical의 RSLTA Article 78 감면, POSCO의 Quota Tariff 수입품, POSCO International의 KEXIM 해외투자 대출은 비대상 제품에 tied되지 않는다고 보아 혜택 계산에 남겼다. POSCO Chemical의 KEXIM 건설용 장기대출과 수출 증대용 장기 운영대출 2건은 대출 승인 서류에 목적이 명시돼 있어 비대상 제품에 tied된다고 보고 계산에서 뺐다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    {
+      "name": "Provision of Electricity for Less Than Adequate Remuneration (LTAR)",
+      "rate": "0.54%",
+      "note": "POSCO 요율. 계산 오류(구 climate change and environmental charges 포함)를 고쳤으나 요율은 변동 없음."
+    },
+    {
+      "name": "RSTA Article 57-2: Reduction or Exemption for Merger and Split-Off of Enterprises",
+      "rate": "0.40%",
+      "note": "POSCO 요율. 프로그램 제목은 RSTA로 적혀 있으나 Comment 3은 RSLTA Article 57-2로 다룬다."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.26%",
+      "note": "POSCO 요율. 추가 10 percent KAU 무상할당, 예비 결과와 동일."
+    },
+    {
+      "name": "Provision of Electricity for MTAR",
+      "rate": "0.06%",
+      "note": "POSCO 요율. 벤치마크 분모를 수정했으나 요율은 변동 없다고 적음."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.05%",
+      "note": "POSCO 요율. 특정성과 tying 주장 모두 기각."
+    },
+    {
+      "name": "Port Usage Fee Exemptions",
+      "rate": "0.04%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "RSTA Article 24: Tax Credit for Integrated Investment",
+      "rate": "0.03%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "Demand Response Resources Program",
+      "rate": "0.02%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(1): Tax Credits for Research and Human Resources Development Expenses",
+      "rate": "0.02%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "Research and Development (R&D) Grants under the Industrial Technology Innovation and Promotion Act (ITIPA)",
+      "rate": "0.01%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "RSLTA Article 78: Acquisition and Property Tax Exemptions",
+      "rate": "0.01%",
+      "note": "POSCO 요율. POSCO Chemical 감면분의 tying 주장 기각, 메모는 '변동 없이 0.01 percent'라고 적음."
+    },
+    {
+      "name": "RSTA Article 8-3: Tax Credits for Contributions to Funds for Mutually Beneficial Cooperation",
+      "rate": "0.01%",
+      "note": "POSCO 요율. 쟁점 제기 없음."
+    },
+    {
+      "name": "Korea Export-Import Bank (KEXIM) Overseas Investment Credit Program (OICP)",
+      "rate": "0.01%",
+      "note": "POSCO 요율. POSCO Chemical 대출 2건을 계산에서 뺀 뒤의 최종율로 적힘."
+    }
+  ],
+  "changes": "전기 MTAR 벤치마크의 분모에서 demand charge kWh 수량을 제외했고, POSCO Chemical의 KEXIM 장기대출 2건을 비대상 제품에 tied된 것으로 보아 혜택 계산에서 뺐다. 전기 LTAR 계산에서 구 climate change and environmental charges 포함 오류도 고쳤으나, 메모에 적힌 프로그램별 요율은 예비 결과와 같다.",
+  "notes": [
+    "KEXIM 프로그램에 대한 메모의 서술이 엇갈린다. 프로그램 분석 부분은 최종율을 0.01 percent로 적고 Comment 6은 POSCO International 대출을 계속 포함한다고 했으나, 같은 Comment의 마지막 문장은 KEXIM 장기대출이 모두 비대상 제품에 tied되어 POSCO에 혜택이 없다고 적었다.",
+    "K-ETS 특정성에 대해 상무부는 CIT의 Hyundai Steel I, II, III 소송이 진행 중이라고 밝히면서, Phase III에서는 기준에 못 미치는 'special sectors'도 추가 할당을 받았다는 점을 들어 이번 기록을 구별했다.",
+    "전기 LTAR의 de facto 특정성은 KEPCO가 보고한 85개 산업 분류 중 철강을 포함한 4개 산업군이 불균형적으로 많은 전기를 소비한다는 분석에 근거하며, 세부 수치는 BPI 보충 메모에만 있다."
+  ]
+}

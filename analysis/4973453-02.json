@@ -1,0 +1,20 @@
+{
+  "barcode": "4973453-02",
+  "summary": "후판(CTL plate) 반덤핑 2024-2025년(2024.5.1~2025.4.30) 행정재심의 최종 결과 쟁점·결정 메모이다. 조사 대상은 POSCO Single Entity(POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd., Winsteel Co., Ltd.) 하나이다. 유일한 쟁점은 CEP offset 인정 여부였고, 상무부는 이를 계속 거부하며 예비 결과를 바꾸지 않았다. 메모는 덤핑마진 수치를 적지 않았다.",
+  "posco": "POSCO Single Entity가 유일한 조사 대상이며 case brief도 POSCO Single Entity만 냈다. 상무부는 POSCO의 정량 분석이 판매 기능의 강도를 뒷받침하지 못한다고 보아 CEP offset을 거부했고, 예비 결과의 마진 계산을 그대로 유지했다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment: POSCO Single Entity에 Constructed Export Price(CEP) offset을 인정할지",
+      "position": "상무부는 NV가 CEP보다 더 앞선 거래 단계(LOT)에서 결정됐다고 볼 근거가 없다며 19 CFR 351.412(f)에 따라 CEP offset을 계속 거부했다. ISE cost center를 common, subject, non-subject로 나눈 방법과 배부 비율 계산이 보충 질문서 답변에서도 설명되지 않았고, 판매 기능의 빈도·강도 보고가 일관되지 않으며 증빙이 부족하다고 했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "예비 결과에서 달라진 점이 없다. POSCO Single Entity의 마진 계산을 그대로 유지했다.",
+  "notes": [
+    "POSCO는 이전 재심에서 같은 보고 방법으로 CEP offset이 인정됐다고 주장했으나, 상무부는 각 재심이 고유한 기록을 가지므로 이전 판단에 구속되지 않고 CEP offset은 자동으로 인정되지 않는다고 했다(Micron Technology 인용).",
+    "상무부는 구체적 예로 \"strategic/economic planning\" 활동이 서술에서는 계속 수행된다고 하면서 정량 분석에는 \"occasionally\"로 보고된 점, \"order input/processing\"의 증빙이 양식 한 장뿐인 점을 들었다.",
+    "POSCO가 원용한 NEXTEEL Co.(CIT 2022)에 대해 상무부는 그 사건은 상무부의 설명 부족이 문제였고 이번에는 결함을 충분히 설명했다며 구별했고, Wheatland Tube(CIT 2025)를 들어 당사자가 제시한 방법을 따를 의무가 없다고 했다."
+  ]
+}

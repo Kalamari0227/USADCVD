@@ -1,0 +1,25 @@
+{
+  "barcode": "4911692-02",
+  "summary": "후판(CTL plate) 반덤핑 2023-2024년(2023.5.1~2024.4.30) 행정재심의 최종 결과 쟁점·결정 메모이다. 조사 대상은 POSCO single entity 하나이다. 상무부는 CEP offset 거부를 유지해 마진 계산은 바꾸지 않았고, CBP에 보낼 청산 지시의 importer of record만 고쳤다. 메모는 덤핑마진 수치를 적지 않았다.",
+  "posco": "POSCO single entity(POSCO, POSCO International Corporation, POSCO Mobility Solution, Taechang Steel Co., Ltd., Winsteel Co., Ltd.)가 유일한 조사 대상이며 case brief도 POSCO만 냈다. CEP offset 주장은 입증 책임을 다하지 못했다는 이유로 거부됐고, POSCO International America(PIA)를 유일한 importer of record로 해 달라는 주장은 받아들여졌다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: POSCO Single Entity에 CEP offset을 인정할지",
+      "position": "상무부는 CEP offset 거부를 유지했다. LOT 서술과 정량 분석을 뒷받침하는 자료가 불완전하고, Exhibit A-8.2의 G&A와 ISE 수치가 IQR-D의 원천 수치와 맞지 않는데 설명이 없으며, cost center가 CTL plate에 특정된 것으로 보이지 않아 19 CFR 351.401(b)(1)의 입증 책임을 다하지 못했다고 했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 2: 청산 지시에서 POSCO International America를 유일한 importer of record로 할지",
+      "position": "상무부는 POSCO 주장을 받아들였다. POR 중 PIA가 대상 제품의 유일한 importer of record였는데 예비 결과 뒤 기록에 올린 draft liquidation instructions에 다른 수입자가 잘못 기재돼 있어, 최종 청산 지시를 고쳤다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "POSCO single entity의 마진 계산은 예비 결과와 같다. CBP에 보낼 청산 지시만 PIA가 POR 중 유일한 importer of record였음을 반영하도록 고쳤다.",
+  "notes": [
+    "상무부는 CEP offset 인정 여부가 POSCO single entity의 최종 덤핑마진에 영향을 주지 않는다고 밝혔다.",
+    "POSCO는 이전 재심(2022-2023)에서 같은 LOT 방법과 정량 분석이 받아들여졌다고 주장했으나, 상무부는 해당 재심의 기록에 따라 판단하며 사실관계가 비슷해도 충분한 설명이 있으면 이전과 달리 판단할 수 있다고 했다.",
+    "연방정부 셧다운으로 47일과 21일의 기한 정지가 있었고, 2026년 3월 18일 최종 결과 기한이 30일 연장돼 2026년 4월 17일이 됐다."
+  ]
+}

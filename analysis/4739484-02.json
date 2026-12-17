@@ -1,0 +1,35 @@
+{
+  "barcode": "4739484-02",
+  "summary": "열연강판(HRC) 반덤핑 2022-2023년(2022.10.1~2023.9.30) 행정재심의 최종 결과 메모이다. 개별 조사 대상은 Hyundai Steel과 POSCO/PIC이다. 쟁점 4건 가운데 3건이 POSCO/PIC의 내수 가격 조정과 원가 계산에 관한 것이며, 상무부는 예비 결과의 계산 일부를 수정했다.",
+  "posco": "POSCO/PIC는 개별 조사 대상이며 단일 실체로 취급됐다. 상무부는 POSCO/PIC의 내수 billing adjustment를 인정하지 않았고, 내수 조기결제 할인과 간접판매비를 다시 계산했으며, 변동 제조원가 계산 오류를 고쳤다. 메모는 마진 수치를 적지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: POSCO/PIC의 Billing Adjustments",
+      "position": "상무부는 POSCO/PIC의 내수 billing adjustment를 정상가격 계산에서 제외했다. 조정의 조건이 판매 시점에 정해졌거나 고객에게 알려졌다는 점을 문서로 입증하지 못했고, 검증에서는 조정 금액이 장부와 일치하는지만 확인했다고 했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 2: POSCO/PIC의 조기결제 할인과 간접판매비",
+      "position": "상무부는 운임 수입과 VAT가 제품 가격과 관련이 없다고 보아, 내수 조기결제 할인에서는 운임 수입과 VAT를, 내수 간접판매비에서는 운임 수입을 분자와 분모 모두에서 빼고 다시 계산했다. 분자와 분모의 기준이 같아야 한다는 POSCO의 주장은 받아들였다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 3: POSCO/PIC의 변동 제조원가",
+      "position": "상무부는 청원인의 지적을 받아들여, POSCO/PIC 전환원가에 cost smoothing을 적용하면서 예비 결과에서 밝힌 산식대로 변동 제조원가를 계산하지 않은 오류를 고쳤다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 4: Hyundai Steel의 명칭 표기",
+      "position": "상무부는 Hyundai Steel의 요청대로 CBP 정산 지시의 importer or customer를 'Hyundai Steel Company'로 적기로 했고, 최종 결과 문서에서 회사명 철자를 바로잡았다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "검증 뒤 POSCO/PIC가 낸 내수 판매 데이터베이스를 반영했고, POSCO/PIC의 내수 billing adjustment를 부인했다. 내수 조기결제 할인과 간접판매비를 운임 수입·VAT를 빼고 다시 계산했으며, 변동 제조원가 오류를 고쳤다.",
+  "notes": [
+    "상무부는 2024년 12월 9일부터 13일까지 POSCO/PIC의 내수 판매와 일부 미국 비용을 검증했다.",
+    "Billing adjustment 관련 문서 가운데 송장일 이전에 작성된 것은 원 주문서와 원 출하 송장뿐이고 내부 승인 문서는 송장 발행 뒤에 작성됐다는 점이 부인 근거가 됐다.",
+    "최종 덤핑마진은 이 메모에 없고 Federal Register 공고로 발표한다고 했다."
+  ]
+}

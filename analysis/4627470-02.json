@@ -1,0 +1,121 @@
+{
+  "barcode": "4627470-02",
+  "summary": "스테인리스 강판·스트립 코일(SSSS in coils) 상계관세 명령의 2022년(2022.1.1~2022.12.31) 연례재심 예비 결과 메모이다. 상무부는 Hyundai Steel과 Geumok Tech를 개별 조사 대상으로 선정했다가 Geumok Tech가 답변하지 않자 Hyundai BNG Steel을 추가로 선정했다. 상무부는 Hyundai BNG와 Hyundai Steel이 POR 중 상계 가능한 보조금을 받았다고 예비 판정했고, Geumok Tech에는 AFA를 적용했으며, 전기 LTAR 판단은 post-preliminary decision memorandum으로 미뤘다. 메모는 회사별 총 보조금율을 적지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Hyundai Steel, Hyundai BNG Steel, Geumok Tech, Samsung STS만 다룬다. 전기 MTAR 계산 설명에 \"POSCO\"라는 단어가 한 번 나오지만 Hyundai BNG의 혜택 합산을 설명하는 문장 속이다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정과 교체",
+      "position": "상무부는 CBP 수입 자료를 근거로 2024년 1월 18일 Hyundai Steel과 Geumok Tech를 선정했다. Geumok Tech가 Initial Questionnaire에 답변하지 않아 Hyundai BNG를 추가 개별 조사 대상으로 선정했다.",
+      "posco": false
+    },
+    {
+      "title": "Geumok Tech에 대한 AFA 적용",
+      "position": "상무부는 Geumok Tech가 요청 정보를 내지 않고 절차를 현저히 방해했다며 sections 776(a)(2)(A)-(C)와 776(b)에 따라 AFA를 적용했다. AFA 요율은 이번 재심에서 같거나 유사한 프로그램에 산정된 가장 높은 non-de minimis 요율, 없으면 이 절차의 과거 단계 요율로 골랐고 세부는 AFA Memorandum에 두었다.",
+      "posco": false
+    },
+    {
+      "title": "Samsung STS에 대한 심사 철회 예정",
+      "position": "상무부는 CBP 자료상 Samsung STS에 POR 중 청산이 정지된 심사 대상 반입분이 없다고 보고, 19 CFR 351.213(d)(3)에 따라 최종 결과에서 심사를 철회할 예정이라고 밝혔다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai Steel과 Hyundai BNG의 귀속(trading company 누적)",
+      "position": "상무부는 Hyundai BNG가 Hyundai Steel과 cross-owned 관계가 아니라고 예비 판정하고 각자의 보조금을 각자의 매출에 귀속시켰다. 다만 Hyundai Steel이 미국 수출의 5% 넘는 물량을 Hyundai BNG를 통해 수출했으므로 19 CFR 351.525(c)에 따라 Hyundai BNG 요율을 해당 수출 비율로 안분해 Hyundai Steel 요율에 더했다.",
+      "posco": false
+    },
+    {
+      "title": "HGP와 Hyundai ISC의 cross-ownership",
+      "position": "상무부는 Hyundai Steel이 HGP 지분 29%를 보유했지만 HGP가 대상 제품을 생산하지 않고 Dangjin Works에서는 대상 제품을 만들지 않았다는 점을 들어 HGP 보조금을 귀속시킬 근거가 없다고 보았다. 100% 자회사 Hyundai ISC는 cross-owned 생산자로 인정했으나 측정 가능한 혜택이 없어 귀속시키지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "K-ETS 추가 KAU 할당의 상계 가능성",
+      "position": "상무부는 2022년 이행연도에 Hyundai BNG와 Hyundai Steel이 받은 10% 추가 KAU 무상 할당을 revenue forgone 형태의 재정적 기여로 보고, 추가 할당이 특정 업종에 법령상 한정된다며 section 771(5A)(D)(i)의 de jure specific으로 예비 판정했다. 혜택은 추가 배출권 구입 의무를 면제받은 만큼으로 계산했다.",
+      "posco": false
+    },
+    {
+      "title": "전기 LTAR 판단 유보",
+      "position": "상무부는 Provision of Electricity for Less-Than-Adequate-Renumeration을 예비 결과 이후 post-preliminary decision memorandum에서 다루겠다고 밝혔다. 따라서 이 메모의 프로그램별 요율에는 전기 LTAR이 들어 있지 않다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    {
+      "name": "RSTA Article 25(1)(6): Tax Credit for Investment in Productivity Improving Facilities",
+      "rate": "0.27%",
+      "note": "Hyundai Steel 요율이다. 2022년 신고 기준 982,456개 법인 중 825개만 받아 de facto specific으로 보았다."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.17%",
+      "note": "Hyundai Steel 요율이다. Hyundai BNG는 0.01%이다."
+    },
+    {
+      "name": "RSTA Article 25(1)(3): Tax Credit for Investment in Environmentally Friendly Facilities",
+      "rate": "0.07%",
+      "note": "Hyundai Steel 요율이다."
+    },
+    {
+      "name": "Electricity Discounts under Trading of Demand Response Resources (DRR) Program",
+      "rate": "0.07%",
+      "note": "Hyundai Steel 요율이다. Hyundai BNG는 0.01%이다."
+    },
+    {
+      "name": "KEXIM Export Growth Loans",
+      "rate": "0.06%",
+      "note": "Hyundai Steel 요율이다. Hyundai BNG는 0.005% 미만으로 측정 불가이다."
+    },
+    {
+      "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(3): Tax Credit for Research and Human Resources Development",
+      "rate": "0.03%",
+      "note": "Hyundai Steel 요율이다. 982,456개 법인 중 41,191개가 받아 de facto specific으로 보았다."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.02%",
+      "note": "Hyundai Steel 요율이다."
+    },
+    {
+      "name": "R&D Grants",
+      "rate": "0.01%",
+      "note": "Hyundai Steel 요율이다. ITIPA 보조금 중 상환 가능성이 있는 부분은 contingent liability loan으로 취급했다."
+    },
+    {
+      "name": "RSTA Article 25(1)(5): Tax Credit for Investment in Safety Facilities",
+      "rate": "0.01%",
+      "note": "Hyundai Steel 요율이다."
+    },
+    {
+      "name": "RSTA Article 25(1)(4): Tax Credit for Investment in Facilities for Promoting Employees’ Welfare",
+      "rate": "0.01%",
+      "note": "Hyundai Steel 요율이다."
+    },
+    {
+      "name": "RSTA Article 25(1)(2): Tax Credit Investment in Energy Saving Facilities",
+      "rate": "0.01%",
+      "note": "Hyundai Steel 요율이다."
+    },
+    {
+      "name": "RSTA Article 24: Consolidated Investment Tax Credit",
+      "rate": "0.01%",
+      "note": "Hyundai Steel과 Hyundai BNG 모두 0.01%이다."
+    },
+    {
+      "name": "KEXIM Export Receivables Factoring",
+      "rate": "0.01%",
+      "note": "Hyundai BNG 요율이다. 수출 조건부 프로그램이다."
+    },
+    {
+      "name": "Sales of Electricity for More-Than-Adequate-Remuneration (MTAR)",
+      "rate": "0.01%",
+      "note": "Hyundai BNG 요율이다. Hyundai Steel은 0.005% 미만으로 측정 불가이다."
+    }
+  ],
+  "changes": "",
+  "notes": [
+    "전기 LTAR은 이 메모에서 판단하지 않고 post-preliminary decision memorandum으로 미뤘으므로, 예비 단계의 프로그램별 요율은 전기 LTAR을 뺀 수치이다.",
+    "Geumok Tech는 Initial Questionnaire에 답변하지 않아 AFA 대상이 되었고, AFA 요율과 선정표는 별도의 AFA Memorandum에 있으며 이 메모에는 수치가 없다.",
+    "이번 예비 결과에서 AUL(15년)에 걸쳐 배분한 비반복 보조금은 없었고, 검토한 프로그램은 모두 수령 연도에 비용 처리했다."
+  ]
+}

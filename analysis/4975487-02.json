@@ -1,0 +1,45 @@
+{
+  "barcode": "4975487-02",
+  "summary": "CORE 한국산 AD/CVD Orders(A-580-878, C-580-879)에 대한 우회조사(circumvention inquiry) 예비 결정 메모이다. 상무부는 한국산 CRS를 기판으로 태국에서 완성한 CORE가 Orders를 우회하고 있다고 예비 판정했다. 강제 응답자는 POSCO Coated Steel (Thailand) Co., Ltd. (POSCO TCS), Shin Steel (Thailand) Co., Ltd., KG Steel (Thailand) Co., Ltd.이다. 판정은 태국 전체(country-wide)에 적용되고, 한국산 CRS를 쓰지 않았음을 증명하는 인증(certification) 절차가 함께 도입됐다.",
+  "posco": "POSCO의 태국 자회사 POSCO TCS가 강제 응답자(개별 조사 대상)이며, 세 응답자 중 유일하게 한국산 CRS로 태국에서 CORE를 생산해 미국에 수출했다고 보고했다. 상무부는 POSCO TCS가 POSCO로부터 한국산 CRS를 직접 구매했고 POSCO가 POSCO TCS 지분 99.99%를 보유한 제휴 관계라는 점 등을 근거로 우회를 예비 인정했다. 또한 POSCO TCS의 생산 공정이 한국산 CRS를 쓰는 태국 내 다른 생산자를 대표한다고 보아 국가 전체 판정을 내렸다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Shin Steel·KG Steel 수출품의 취급",
+      "position": "두 회사는 한국산 CRS를 구매하지 않았고 한국산 CORE를 수입해 도장·절단 등 추가 가공만 한 뒤 미국에 수출했다. 상무부는 이 물품이 제3국 추가 가공 조항에 따라 이미 Orders의 범위에 속한다고 보고, 두 회사에 대해서는 나머지 section 781(b)(1) 및 (2) 요소를 검토하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "동종 상품 여부 및 한국산 CRS로 태국에서 완성되었는지 (section 781(b)(1)(A)-(B))",
+      "position": "조사 대상 물품은 Orders 대상 CORE와 같은 class or kind라고 판단했다. POSCO TCS가 POSCO에서 직접 구매한 한국산 CRS로 CORE를 생산해 태국에서 미국으로 수출했으므로 요건이 충족된다고 예비 판정했다.",
+      "posco": true
+    },
+    {
+      "title": "태국 내 완성 공정이 경미한지 (section 781(b)(1)(C), 781(b)(2))",
+      "position": "투자 수준, R&D, 생산 공정의 성격, 생산 설비 범위, 태국 내 가공 가치 다섯 요소 모두 경미하다고 보았다. 투자는 CRS를 만드는 일관제철 공정 전체와 비교했고, CRS 가격이 CORE 가격의 약 59~96%여서 부가가치는 약 4~41%라는 공개 자료와 POSCO TCS 제출 자료를 근거로 삼았다.",
+      "posco": true
+    },
+    {
+      "title": "한국산 CRS 가치가 수출품 가치에서 차지하는 비중 (section 781(b)(1)(D))",
+      "position": "POSCO TCS가 보고한 CRS 구매가격의 가중평균 단가를 미국 수출 CORE의 평균 가치와 비교해, 한국산 CRS 가치가 상당한 비중을 차지한다고 판단했다. 구체적 계산은 영업비밀이어서 POSCO TCS Preliminary Analysis Memorandum에만 있다.",
+      "posco": true
+    },
+    {
+      "title": "무역 패턴, 제휴 관계, 한국산 CRS의 태국 수입 증가 (section 781(b)(3))",
+      "position": "태국의 한국산 CRS 수입은 695,841 MT(2011년 1월~2015년 12월)에서 2,218,176 MT(2021년 1월~2025년 12월)로 218.78% 늘었고, 미국의 태국산 CORE 수입은 47 MT에서 77,931 MT로 늘었다. POSCO가 POSCO TCS를 99.99% 소유해 section 771(33)(E)상 제휴 관계이며, 세 요소 모두 우회 방지 조치가 적절함을 뒷받침한다고 보았다.",
+      "posco": true
+    },
+    {
+      "title": "국가 전체(country-wide) 판정과 인증 절차",
+      "position": "모든 태국 생산자를 조사할 수 없었으나 POSCO가 태국발 대미 CORE 수출의 상당 부분을 차지하므로 그 생산 공정이 대표성을 가진다고 보아 19 CFR 351.226(m)(1)에 따라 국가 전체 판정을 내렸다. 한국산 CRS로 제조하지 않은 물품은 수입자·수출자 인증으로 청산 정지와 cash deposit 대상에서 제외될 수 있다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "예비 긍정 판정은 Initiation Notice 공고일인 2026년 4월 2일 이후 태국발 조사 대상 물품의 모든 선적에 적용된다(19 CFR 351.226(l)(2)(ii)). 인증 양식과 요건은 함께 나오는 Federal Register notice에 있다.",
+    "POSCO TCS의 투자액, 부가가치 비율, CRS 구매량 등 핵심 수치는 영업비밀로 처리되어 이 메모에는 나오지 않고 POSCO TCS Preliminary Analysis Memorandum에서 다뤄진다.",
+    "상무부는 Shin Steel과 KG Steel의 태국발 CORE 수출에 적정한 AD/CVD가 부과되었는지 확인하도록 조사 결과를 CBP에 통보할 계획이라고 밝혔다."
+  ]
+}

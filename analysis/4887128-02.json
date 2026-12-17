@@ -1,0 +1,50 @@
+{
+  "barcode": "4887128-02",
+  "summary": "냉연강판(A-580-881) 반덤핑 2023-2024 연례재심(POR 2023.9.1~2024.8.31)의 예비 결과 결정 메모이다. 심사 대상은 5개 생산·수출자이고 Hyundai Steel Company와 POSCO/POSCO International Corporation(PIC)이 개별 조사 대상이다. 상무부는 POR 중 대상 물품이 정상가격(NV) 미만으로 판매되지 않았다고 예비 판단했다. 메모에는 마진 수치가 적혀 있지 않다.",
+  "posco": "POSCO(POSCO/PIC)는 개별 조사 대상이며, NV 미만 판매가 없었다는 예비 판단을 받았다. 미국 판매는 CEP로 계산됐고 A-to-A 방식이 적용됐다. POSCO가 낸 정량 자료는 판매 기능 강도 차이를 뒷받침하지 못한다고 보아 CEP offset이 인정되지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정",
+      "position": "CBP 통관 자료를 근거로 2024년 11월 22일 Hyundai와 POSCO를 의무 응답자로 선정했다. POR 중 수입 실적이 없는 35개사에 대해서는 2025년 1월 17일 일부 철회 의향을 통지했고 의견 제출은 없었다.",
+      "posco": true
+    },
+    {
+      "title": "차등가격 분석과 비교 방법",
+      "position": "Cohen's d test와 mixed method 사용을 중단하고 price difference test와 ratio test를 적용했다. POSCO는 미국 판매액의 99.45%, Hyundai는 89.50%가 price difference test를 통과했으나 A-to-A와 A-to-T 마진 사이에 의미 있는 차이가 없어 두 회사 모두 A-to-A 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일(date of sale)",
+      "position": "POSCO의 미국 판매와 POSCO 내수 판매는 보고된 판매일을 그대로 썼으나, PIC의 내수 판매는 출하일을 판매일로 사용했다.",
+      "posco": true
+    },
+    {
+      "title": "미국 가격과 수출보조금 상계 조정",
+      "position": "Hyundai는 EP와 CEP, POSCO는 CEP를 기준으로 했다. Hyundai에는 2022 CVD 재심의 수출보조금율 0.06%만큼 미국 가격을 상향 조정했고, POSCO는 가장 최근 완료된 CVD 절차의 수출보조금율이 0%여서 조정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: POSCO",
+      "position": "POSCO의 미국 판매(PIC와 미국 계열사를 거치는 2개 채널)를 단일 LOT로 봤다. 시장별 판매 건수로 배분한 간접판매비 자료는 강도 차이의 증거가 되지 못한다고 보고, 내수 판매가 미국 판매보다 앞선 LOT가 아니라고 판단해 CEP offset과 LOT 조정을 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: Hyundai",
+      "position": "Hyundai가 낸 판매 기능 강도 자료(부서별 직원 수 등)를 신뢰할 수 없다고 보고 내수와 미국 판매가 같은 LOT라고 판단했으며, CEP offset과 LOT 조정을 인정하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "원가 산정 방식",
+      "position": "두 회사 모두 분기별 제조원가 변동이 25%를 넘지 않아 분기별 원가 방식을 쓰지 않고 연평균 원가를 적용했다. COP와 CV는 두 회사가 제출한 자료를 그대로 사용했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 2025년 8~9월 POSCO의 판매 응답을 검증했고, 검증 보고서(POSCO/PIC, POSCO International America, POSCO America Alabama Processing Center)는 2026년 2월 20일과 24일자로 작성됐다.",
+    "예비 결과 기한은 2024년 12월 기한 유예(90일), 2025년 11월 연방정부 셧다운에 따른 유예(47일, 21일)와 여러 차례의 연장을 거쳤다.",
+    "차등가격 분석에서 Cohen's d test를 폐기한 근거로 Marmen 판결(Fed. Cir. 2025)을 들었다."
+  ]
+}

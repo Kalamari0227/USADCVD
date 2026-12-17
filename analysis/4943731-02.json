@@ -1,0 +1,50 @@
+{
+  "barcode": "4943731-02",
+  "summary": "A-580-891 선재(wire rod) 반덤핑 2024-2025 연례재심(POR 2024.5.1~2025.4.30)의 예비 결과 Decision Memorandum이다. 조사 대상은 POSCO와 POSCO International Corporation(PIC)을 묶은 POSCO 하나뿐이다. 상무부는 대상 제품이 normal value 미만 가격으로 판매되지 않았다고 예비 판단했으며, 메모에 마진 수치는 적지 않았다.",
+  "posco": "POSCO(PIC 포함)는 유일한 조사 대상이며 덤핑이 없었다는 예비 결론을 받았다. 다만 상무부는 CEP offset을 인정하지 않았고, POSCO와 PIC의 간접판매비(ISE) 비율을 다시 계산했으며, 계열사 투입재 구매가와 G&A 비율을 상향 조정했다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Differential pricing 분석과 비교 방법",
+      "position": "상무부는 Marmen 판결에 따라 Cohen's d test와 mixed method를 쓰지 않고 price difference test와 ratio test를 적용했다. 미국 판매액의 58.82 percent가 price difference test를 통과해 가격 패턴은 인정됐으나, average-to-average와 average-to-transaction 방법 사이에 의미 있는 차이가 없어 average-to-average 방법을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "CEP offset 불인정",
+      "position": "상무부는 POSCO의 정량 분석이 판매활동을 수행한 4개 cost center 외에 근거 서류가 없는 16개 cost center의 비용을 포함하고 같은 비용을 여러 항목에 중복 사용해 내수 판매 비용을 부풀렸다고 보았다. 그래서 NV가 CEP LOT보다 더 진전된 단계라고 볼 근거가 없다며 CEP offset을 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "간접판매비(ISE) 비율 재계산",
+      "position": "상무부는 POSCO가 판매 건수 등 4개 배부 기준으로 내수에 ISE를 더 많이 배부한 방식이 왜곡을 일으키지 않는다는 설명이 없다고 보아 POSCO에 단일 ISE 비율을 계산했다. PIC의 비율은 corporate overhead를 제외해 질문서 지시와 맞지 않는다며 전사 ISE를 사용해 다시 계산했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일",
+      "position": "상무부는 다른 날짜가 거래 조건 확정일을 더 잘 반영한다는 기록이 없다고 보아 보고된 판매일을 그대로 썼다. 내수는 POSCO의 출하일과 PIC의 청구일·실제 출하일 중 빠른 날, 미국 판매는 한국 출하일이다.",
+      "posco": true
+    },
+    {
+      "title": "계열사 판매 arm's-length test와 비교 대상 제외",
+      "position": "내수 계열사 판매 일부가 arm's-length 가격이 아니어서 NV 계산에서 제외됐다. 미국에서는 prime, non-overrun 제품만 팔렸으므로 내수의 non-prime 제품과 overrun은 비교에서 제외했다.",
+      "posco": true
+    },
+    {
+      "title": "생산원가(COP) 조정",
+      "position": "상무부는 연간 평균 원가를 쓰는 표준 방법을 적용했다. section 773(f)(2)에 따라 계열사 투입재 구매분의 제조원가를 올리고, 당기와 무관한 일부 영업외수익을 제외해 G&A 비율을 올렸다.",
+      "posco": true
+    },
+    {
+      "title": "CEP 계산과 Section 232 관세 차감",
+      "position": "미국 판매는 모두 계열 재판매사 PIA를 통한 CEP 판매로 보았다. CEP에서 운송비, 판매비, CEP profit과 함께 Section 232 duties를 차감했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 PIC 자회사 eSteel4U의 내수 온라인 판매(Channel 3)에 대한 보고 면제를 승인했다. 수량 비중이 작고 미국에서 팔리지 않는 overrun 또는 non-prime 제품이라는 이유이다.",
+    "상무부는 새 differential pricing 분석에 대해 이해관계자가 주장과 근거를 제출할 수 있다고 밝혔다.",
+    "연방정부 셧다운에 따른 47일, 21일 기한 정지와 세 차례 연장으로 예비 결과 기한이 2026년 8월 7일까지 늦춰졌고, 보충 질문서는 2026년 7월에 발부됐다."
+  ]
+}

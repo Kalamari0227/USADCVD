@@ -1,0 +1,116 @@
+{
+  "barcode": "4919803-02",
+  "summary": "CTL plate 상계관세 명령의 2023년(2023.1.1~2023.12.31) 연례재심 최종 결과 메모이다. 조사 대상은 POSCO이고 교차소유 무역회사 POSCO International 등의 보조금이 함께 다뤄졌다. 상무부는 POSCO와 GOK가 제기한 6개 쟁점을 검토해 14개 프로그램을 상계 가능으로 유지했고, Electricity for MTAR 계산의 참조 오류만 고쳐 그 율을 2.91 percent로 확정했다. 메모는 합계 보조금율을 적지 않았다.",
+  "posco": "POSCO는 개별 조사 대상이다. 전기 LTAR(0.30 percent), K-ETS(0.18 percent), POSCO International의 Electricity for MTAR 귀속과 벤치마크, KEXIM OICP 대출에 대한 POSCO와 GOK의 주장은 모두 받아들여지지 않았다. POSCO가 지적한 MTAR 계산의 참조 오류만 인정돼 그 프로그램의 율이 2.91 percent가 됐다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "전기 공급이 GOK의 보조금인지 여부(Electricity for LTAR)",
+      "position": "상무부는 Tier 3 분석에서 산업용 요금이 원가와 적정 수익률을 회수하지 못했으므로 혜택이 있고, 철강 산업이 보조금을 불균형하게 많이 받아 section 771(5A)(D)(iii)(III)의 de facto specific이라는 판정을 유지했다. fuel cost adjustment charge와 climate/environment related charge를 혜택 계산에 넣는 방식과 이전 연도 누적 연료비를 원가에 포함하는 방식도 바꾸지 않았고 율은 0.30 percent로 유지됐다.",
+      "posco": true
+    },
+    {
+      "title": "K-ETS 배출권 제공의 상계 가능성",
+      "position": "상무부는 재정적 기여의 근거를 예비 결과의 revenue forgone(section 771(5)(D)(ii))에서 direct transfer of funds(section 771(5)(D)(i))로 바꿨다. 추가 10 percent KAU 할당이 혜택을 주고 de jure specific이라는 결론은 유지했고 율은 0.18 percent로 유지됐다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO International의 Electricity for MTAR 혜택을 대상 물품에 귀속시킨 것이 잘못인지 여부",
+      "position": "상무부는 POSCO의 주장을 받아들이지 않았다. 무역회사 규정(19 CFR 351.525(c))은 무역회사 사업 중 대상 물품 수출의 비중이 아니라 조사 대상 기업의 대상 물품 중 무역회사가 수출한 비중을 기준으로 하며, POSCO International이 미국에 반입된 POSCO산 대상 물품을 전부 수출했으므로 100 percent 귀속 비율을 유지했다.",
+      "posco": true
+    },
+    {
+      "title": "Electricity for MTAR 벤치마크의 적정성",
+      "position": "상무부는 응답 회사가 전기를 산 가격을 벤치마크로 삼아 전기를 판 가격과 비교하는 방식을 유지했다. 원가 회수 수준으로 조정한 가격을 쓰자는 POSCO와 GOK의 주장은 section 771(6)이 허용하지 않는 offset을 요구하는 것이라며 받아들이지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO International의 Electricity for MTAR 혜택 계산 오류 정정",
+      "position": "상무부는 POSCO의 주장을 받아들였다. “Elec for MTAR Benchmark” 탭에서 demand charge 합계를 구하는 산식이 잘못된 열을 참조한 오류를 고쳤고, 이 프로그램의 율을 2.91 percent로 수정했다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO International의 KEXIM OICP 대출이 비대상 물품 생산에 연계됐는지 여부",
+      "position": "상무부는 POSCO의 주장을 받아들이지 않았다. GOK가 대출 시점에 해외 투자 인수라는 목적을 알았더라도, 그 투자 대상의 사업이 POSCO의 철강 생산이나 대상 물품 생산에 쓰일 수 없다는 증거가 없어 19 CFR 351.525(b)(5)(i)의 연계를 인정하지 않고 대출을 혜택 계산에 넣었다. 율은 0.04 percent로 유지됐다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    {
+      "name": "Provision of Electricity for MTAR",
+      "rate": "2.91%",
+      "note": "POSCO. 참조 오류를 정정한 최종 율이다."
+    },
+    {
+      "name": "Provision of Electricity for Less Than Adequate Remuneration (LTAR)",
+      "rate": "0.30%",
+      "note": "POSCO. 예비 결과에서 바뀌지 않았다."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.18%",
+      "note": "POSCO. 재정적 기여 근거만 바뀌고 율은 그대로이다."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.06%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "RSTA Article 24: Tax Credit for Integrated Investment",
+      "rate": "0.06%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "Port Usage Fee Exemptions",
+      "rate": "0.04%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "KEXIM OICP Loan",
+      "rate": "0.04%",
+      "note": "POSCO. POSCO International 대출을 계산에 포함했다."
+    },
+    {
+      "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(1): Tax Credits for Research and Human Resources Development Expenses",
+      "rate": "0.03%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "Demand Response Resources Program",
+      "rate": "0.02%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "RSLTA Article 57-2: Reduction or Exemption for Merger and Split-Off of Enterprises",
+      "rate": "0.02%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "Research and Development (R&D) Grants under the Industrial Technology Innovation and Promotion Act (ITIPA)",
+      "rate": "0.01%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "Restriction of Special Local Taxation Act (RSLTA) Article 78: Reduction for Industrial Complexes, etc.",
+      "rate": "0.01%",
+      "note": "POSCO. 검증에서 받은 POSCO International의 minor correction을 반영했으나 율은 그대로이다."
+    },
+    {
+      "name": "RSTA Article 8-3: Tax Credits for Contributions to Funds for Mutually Beneficial Cooperation",
+      "rate": "0.01%",
+      "note": "POSCO. 바뀌지 않았다."
+    },
+    {
+      "name": "RSTA Article 25-5: Tax Credits for Investment in Facilities for Commercializing New Growth Technologies",
+      "rate": "0.01%",
+      "note": "POSCO. 바뀌지 않았다."
+    }
+  ],
+  "changes": "Electricity for MTAR 계산에서 demand charge 합계의 참조 오류를 고쳐 이 프로그램의 최종 율이 2.91 percent가 됐다. K-ETS는 재정적 기여 근거를 revenue forgone에서 direct transfer of funds로 바꿨으나 율은 0.18 percent로 같고, 나머지 프로그램의 율은 바뀌지 않았다.",
+  "notes": [
+    "상무부는 2026년 1월 2일 POSCO Energy가 AUL 기간에 받은 프로그램에 대해 Post-Preliminary Analysis를 냈고, 2026년 3월 9일~13일 POSCO와 POSCO International(POSCO Energy 관련 보고 포함)을 검증했다.",
+    "MTAR 혜택 산정 방식을 명문화한 19 CFR 351.512(a)(3)은 이 재심 개시일(2024년 7월 5일) 뒤에 발효돼 적용되지 않지만, 상무부는 같은 내용의 기존 관행을 그대로 적용했다고 밝혔다.",
+    "K-ETS를 direct transfer of funds로 본 근거로 상무부는 POSCO v. United States, Slip Op. 26-36 (April 17, 2026) (POSCO II)를 인용했고, de jure specific으로 판정했으므로 de facto specificity에 관한 주장은 다룰 필요가 없다고 했다."
+  ]
+}

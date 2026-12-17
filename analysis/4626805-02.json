@@ -1,0 +1,30 @@
+{
+  "barcode": "4626805-02",
+  "summary": "CTL plate 반덤핑 명령의 2022-2023 연례재심(POR 2022.2.1~2023.1.31) 최종 결과 메모이다. 심사 대상은 Dongkuk Steel Mill Co., Ltd.와 Hyundai Steel Company 두 회사이다. 상무부는 case brief와 rebuttal brief를 검토한 뒤 예비 결과를 바꾸지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk과 Hyundai Steel의 CEP offset과 Hyundai Steel의 단기 이자율만 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Dongkuk에 대한 CEP offset",
+      "position": "상무부는 Dongkuk에 대한 CEP offset을 최종 결과에서도 인정했다. Dongkuk이 판매 기능별 설명과 빈도, 증빙, 그리고 간접판매비·영업 인력·급여를 비교한 정량 분석을 제출해 내수 LOT가 CEP LOT보다 진전된 단계임을 입증했다고 보고, 강도 평가가 주관적이라는 Nucor의 주장을 받아들이지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai Steel에 대한 CEP offset",
+      "position": "상무부는 Hyundai Steel에 대한 CEP offset을 계속 인정하지 않았다. 보고된 강도를 각 시장의 판매량으로 나눈 단위당 강도 분석이 시장 규모 차이를 반영하는 적절한 방법이라고 보았고, 판매 활동에 일부 차이가 있어도 마케팅 단계가 다르다고 볼 만큼 실질적이지 않다고 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai Steel의 단기 이자율",
+      "position": "상무부는 보고된 단기 이자율을 조정할 필요가 없다는 Hyundai Steel의 주장에 동의했다. trade finance loans 관련 비용은 단기 차입 이자가 아니라 은행 수수료이고 직접판매비(DIRSEL2U)에 이미 반영돼 있음을 실사에서 확인했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "예비 결과에서 달라진 점이 없다고 메모가 명시했다.",
+  "notes": [
+    "상무부는 2024년 3월 Hyundai Steel에 대해 판매 실사를 했고, 단기 이자율 쟁점은 그 Verification Report의 지적에서 나왔다.",
+    "상무부는 CEP offset 판단이 기록 전체를 보는 종합적 분석이며 입증 책임은 피조사 기업에 있다고 밝혔다. 판매 활동의 실질적 차이는 필요조건일 뿐 충분조건이 아니라고 했다.",
+    "메모는 최종 덤핑마진 수치를 적지 않았고, 마진은 Federal Register 고시에 싣는다고 했다."
+  ]
+}

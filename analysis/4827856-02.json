@@ -1,0 +1,20 @@
+{
+  "barcode": "4827856-02",
+  "summary": "CTL plate(탄소강 후판) 반덤핑 명령의 2023.2.1~2024.1.31 연례재심 최종 결과 메모이다. 심사 대상은 Dongkuk Steel Mill과 Hyundai Steel 두 회사이다. 쟁점은 Nucor가 제기한 Dongkuk의 CEP offset 하나뿐이었고, 상무부는 Preliminary Results와 Post-Preliminary Results를 바꾸지 않았다. 메모는 마진 수치를 적지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk Steel Mill과 Hyundai Steel만 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment: Dongkuk에 대한 CEP offset",
+      "position": "상무부는 Dongkuk의 내수 판매가 CEP 판매보다 판매 활동이 훨씬 많고 강도도 높아 더 진전된 유통 단계에 있다며 section 773(a)(7)(B)에 따른 CEP offset을 유지했다. Dongkuk이 간접판매비, 영업 인력, 급여·상여를 비교한 정량 자료를 냈으므로 기록이 충분하고, 강도 평가가 주관적이라는 Nucor의 주장은 추측에 그친다고 보았다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "상무부는 Preliminary Results와 Post-Preliminary Results에서 바꾼 것이 없다고 밝혔다.",
+  "notes": [
+    "상무부는 2025년 7월 18일 differential pricing 수정 사항을 담은 post-preliminary results를 내고 이에 한정한 case brief를 받겠다고 했으나, 의견은 들어오지 않았다.",
+    "Dongkuk은 상무부가 직전 연례재심에서도 사실상 같은 Nucor의 CEP offset 반대 주장을 검토해 기각했다고 주장했고, 상무부는 이번에도 CEP offset을 유지했다.",
+    "상무부는 CEP offset 판단이 기록 전체를 보는 사실 중심의 종합 분석이며 어느 한 요소만으로 인정하거나 부인하지 않는다고 설명했고, 입증 책임은 응소 기업에 있다고 했다."
+  ]
+}

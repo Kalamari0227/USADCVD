@@ -1,0 +1,20 @@
+{
+  "barcode": "4678906-02",
+  "summary": "CORE 한국산 AD 명령의 2022-2023 행정심사 최종 결과 Issues and Decision Memorandum이다. 심사 기간(POR)은 2022년 7월 1일~2023년 6월 30일이다. 의견은 강제 응답자 Dongkuk Coated Metal Co., Ltd.(Dongkuk)의 예비 마진 계산에 대해 청원인 Steel Dynamics, Inc.가 낸 case brief 하나뿐이었고 반박 서면은 없었다. 상무부는 청원인 주장을 받아들여 Dongkuk의 계산을 정정했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk의 마진 계산 정정을 다루며, Hyundai Steel Company는 변경이 없다고만 적혀 있다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Dongkuk의 일반관리비(G&A) 및 이자비용 계산을 정정할지 여부",
+      "position": "청원인 주장에 동의했다. 예비 결과에서 G&A 및 이자비용 비율을 잘못된 필드에 적용한 오류가 있었고, 통상의 관행대로 총 제조원가에 적용하도록 정정했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "Dongkuk의 G&A 및 이자비용 계산 오류를 정정했고, 그에 따라 개별 조사 대상으로 선정되지 않은 기업들의 요율을 다시 계산했다. Hyundai Steel Company는 변경이 없다.",
+  "notes": [
+    "이 메모에는 마진 수치가 없으며, 최종 마진과 비선정 기업 요율은 함께 나오는 Federal Register notice에 있다.",
+    "심사는 Dongkuk Steel Mill Co., Ltd.에 대해 개시되었으나, 상무부가 changed circumstances review에서 Dongkuk Coated Metal Co., Ltd.를 successor-in-interest로 인정했다.",
+    "정정에 쓰인 SAS 프로그래밍의 세부 내용은 Dongkuk Final Results Calculation Memorandum에 있다."
+  ]
+}

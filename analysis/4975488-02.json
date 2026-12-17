@@ -1,0 +1,45 @@
+{
+  "barcode": "4975488-02",
+  "summary": "CORE AD/CVD 명령에 대한 우회 조사(Section 781(b))의 예비 결정 메모다. 조사 기간은 2021년 1월 1일부터 2025년 12월 31일까지이고, 의무 답변자는 POSCO Coated Steel (Thailand) Co., Ltd. (POSCO TCS), Shin Steel (Thailand) Co., Ltd., KG Steel (Thailand) Co., Ltd.이다. 상무부는 한국산 CRS를 사용해 태국에서 완성한 CORE가 명령을 우회한다고 예비 판정하고, 이를 태국 전체(country-wide)에 적용하면서 인증 절차를 두었다.",
+  "posco": "POSCO의 태국 자회사 POSCO TCS가 개별 조사 대상이며, 한국산 CRS로 태국에서 CORE를 생산했다고 보고한 유일한 답변자다. 상무부는 POSCO TCS가 POSCO로부터 CRS를 직접 구매했고 POSCO가 POSCO TCS 지분 99.99%를 보유한 특수관계라는 점을 우회 판단의 근거로 삼았다. POSCO TCS의 공정을 태국 내 다른 생산자를 대표하는 것으로 보아 국가 단위 긍정 판정을 내렸다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "동종 상품 여부와 한국산 CRS로 태국에서 완성되었는지 (Section 781(b)(1)(A), (B))",
+      "position": "태국에서 수출된 CORE는 명령 대상과 같은 class or kind라고 보았다. POSCO TCS가 POSCO에서 직접 구매한 한국산 CRS로 CORE를 생산해 미국에 수출했으므로 요건이 충족된다고 예비 판단했다.",
+      "posco": true
+    },
+    {
+      "title": "Shin Steel과 KG Steel 수출품의 취급",
+      "position": "두 회사는 한국산 CRS를 수입하지 않고 한국산 CORE를 들여와 도장·절단 등 추가 가공만 했다. 상무부는 명령의 범위 문언(제3국 추가 가공품 포함)에 따라 이 물품이 이미 명령 대상이라고 보고 나머지 781(b)(1), (2) 요소는 판단하지 않았으며, CBP에 결과를 통보하겠다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "태국 내 완성 공정이 경미한지 (Section 781(b)(1)(C), 781(b)(2) 다섯 요소)",
+      "position": "투자 수준, R&D, 공정의 성격, 설비 규모, 부가가치 다섯 요소를 종합해 태국 공정이 minor or insignificant라고 예비 판단했다. CRS를 CORE로 마무리하는 공정을 일관제철소의 전체 생산 공정 및 투자와 비교했고, 공개 통계상 CRS 가격이 CORE 가격의 약 59~96%여서 부가가치는 약 4~41%라고 보았다.",
+      "posco": true
+    },
+    {
+      "title": "한국산 CRS 가치가 수출품 가치의 상당 부분인지 (Section 781(b)(1)(D))",
+      "position": "POSCO TCS가 보고한 CRS 구매 가격을 미국 수출 CORE의 평균 가치와 비교해 한국산 CRS 가치가 상당 부분을 차지한다고 판단했다. 구체적 수치는 영업비밀로 공개 메모에 없다.",
+      "posco": true
+    },
+    {
+      "title": "무역 패턴, 특수관계, CRS 수입 증가 (Section 781(b)(3))",
+      "position": "태국의 한국산 CRS 수입이 695,841 MT(2011년 1월~2015년 12월)에서 2,218,176 MT(2021년 1월~2025년 12월)로 218.78% 늘었고 미국의 태국산 CORE 수입도 늘었다고 보았다. POSCO와 POSCO TCS는 Section 771(33)(E)에 따른 특수관계자이며, 세 요소 모두 우회를 뒷받침한다고 판단했다.",
+      "posco": true
+    },
+    {
+      "title": "국가 단위 적용과 인증 절차",
+      "position": "19 CFR 351.226(m)(1)에 따라 예비 긍정 판정을 태국의 모든 조사 대상 물품에 적용하고, Initiation Notice 공고일인 2026년 4월 2일 이후 선적분부터 적용한다. 한국산 CRS를 쓰지 않았다는 수입자·수출자 인증을 하면 청산 정지와 현금예치 대상에서 제외된다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "POSCO TCS의 투자액, 부가가치, CRS 구매·수출 물량 등 핵심 수치는 영업비밀이라 공개 메모에 없고 별도의 POSCO TCS Preliminary Analysis Memorandum에 들어 있다.",
+    "R&D 요소에서 상무부는 POSCO가 Technology Support Agreement에 따라 POSCO TCS에 기술 자문을 제공하고 POSCO TCS가 연 매출의 일정 비율을 기술료로 지급한다는 점을 언급했다.",
+    "인증 양식과 요건은 이 메모가 아니라 함께 공고되는 Federal Register notice에 실려 있다."
+  ]
+}

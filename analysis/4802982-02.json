@@ -1,0 +1,45 @@
+{
+  "barcode": "4802982-02",
+  "summary": "A-580-891 선재(wire rod) 반덤핑 2023-2024 연례재심(POR 2023.5.1~2024.4.30)의 예비 결과 Decision Memorandum이다. 조사 대상은 POSCO와 POSCO International Corporation(PIC)을 묶은 POSCO 하나뿐이다. 상무부는 대상 제품이 normal value 미만 가격으로 판매됐다고 예비 판단했으며, 메모에 마진 수치는 적지 않았다.",
+  "posco": "POSCO(PIC 포함)는 유일한 조사 대상이며 덤핑이 있었다는 예비 결론을 받았다. differential pricing 분석 결과 average-to-transaction 방법이 적용됐고, CEP offset 불인정, 석탄 원가 가중평균, ISE 비율 재계산, 계열사 내수 판매 제외가 POSCO에 불리하게 작용한 주요 판단이다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Differential pricing 분석과 비교 방법",
+      "position": "상무부는 Marmen 판결에 따라 Cohen's d test를 쓰지 않고 price difference test와 ratio test를 적용했다. 미국 판매액의 75.66 percent가 price difference test를 통과했고, average-to-average와 average-to-transaction 방법 사이에서 마진이 de minimis 기준선을 넘나들어 average-to-transaction 방법을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "CEP offset 불인정",
+      "position": "상무부는 POSCO의 정량 분석이 판매활동을 수행한 6개 cost center 외에 11개 cost center의 비용을 더 포함했고, 이 비용이 선재에 특정된다는 서류가 없어 내수 판매 비용을 부풀렸다고 보았다. NV가 CEP LOT보다 진전된 단계라고 볼 근거가 없다며 CEP offset을 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "간접판매비(ISE) 비율 재계산",
+      "position": "POSCO가 자사에는 판매 건수 등 4개 기준을, PIC에는 시장별 매출 비중을 써서 서로 다른 방식으로 ISE를 배부한 점을 문제 삼아 POSCO에 단일 ISE 비율을 계산했다. PIC은 분모를 전 시장 매출에서 해당 시장 매출로 바꿔 내수와 미국 비율이 같아지도록 다시 계산했다.",
+      "posco": true
+    },
+    {
+      "title": "계열사 판매 arm's-length test",
+      "position": "POSCO의 내수 계열사 판매가 arm's-length test를 통과하지 못해 통상적 거래 범위 밖으로 보고 NV 계산에서 제외했다. PIC을 통한 내수 판매는 PIC의 비계열 고객 재판매 가격을 사용했다.",
+      "posco": true
+    },
+    {
+      "title": "생산원가(COP) 조정",
+      "position": "상무부는 구매 시점에 따른 원가 차이를 완화한다며 석탄 원가를 가중평균했다. 또 section 773(f)(2)에 따라 계열사 투입재 구매분의 제조원가를 올리고, 당기와 무관한 일부 영업외수익을 제외해 G&A 비율을 올렸다.",
+      "posco": true
+    },
+    {
+      "title": "판매일",
+      "position": "상무부는 다른 날짜가 거래 조건 확정일을 더 잘 반영한다는 기록이 없다고 보아 보고된 판매일(내수는 출하일 등, 미국 판매는 한국 출하일)을 그대로 썼다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 eSteel4U를 통한 내수 온라인 판매(Channel 3)에 대한 POSCO의 보고 면제 요청을 승인했다.",
+    "미국 판매는 모두 POSCO에서 PIC, PIA를 거쳐 비계열 고객에게 팔린 CEP 판매로 처리됐다.",
+    "2024년 7월 22일과 12월 9일의 기한 정지(7일, 90일)와 두 차례 연장으로 예비 결과 기한이 2025년 8월 1일로 늦춰졌다."
+  ]
+}

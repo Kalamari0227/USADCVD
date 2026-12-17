@@ -1,0 +1,50 @@
+{
+  "barcode": "4660962-02",
+  "summary": "열연강판(HRC) 반덤핑 2022-2023년(2022.10.1~2023.9.30) 행정재심의 예비 결과 메모이다. 개별 조사 대상은 Hyundai Steel과 POSCO이다. 상무부는 두 회사가 심사 기간에 정상가격보다 낮은 가격으로 미국에 판매했다고 예비 판단했고, 정산 유보된 수입 신고가 없는 46개 회사에 대한 재심은 철회했다.",
+  "posco": "POSCO는 개별 조사 대상이며, POSCO International Corporation(PIC)과 계속 단일 실체로 취급됐다. 상무부는 POSCO가 정상가격 미만으로 판매했다고 예비 판단했으나 메모에 마진 수치는 없다. POSCO의 모든 미국 판매에 A-T 방식을 적용했고, CEP offset을 인정했으며, 전환원가를 smoothing했다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "조사 대상 선정과 일부 철회",
+      "position": "section 777A(c)(2)(B)에 따라 Hyundai Steel과 POSCO를 개별 조사 대상으로 선정했다. CBP 자료에 재심 대상 48개 회사 중 46개 회사의 정산 유보 수입 신고가 없어 19 CFR 351.213(d)(3)에 따라 이들에 대한 재심을 철회했다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO와 PIC의 단일 실체 취급",
+      "position": "2019-2020년 재심에서 PIC를 POSCO Daewoo Corporation의 승계 회사로, POSCO와 PIC를 단일 실체로 판단했다. 변경을 보여 주는 정보가 없어 이번에도 단일 실체로 취급했다.",
+      "posco": true
+    },
+    {
+      "title": "Differential pricing 분석과 비교 방법",
+      "position": "POSCO는 미국 판매액의 94.25 percent, Hyundai Steel은 73.56 percent가 Cohen’s d test를 통과했다. A-A와 A-T 사이에서 마진이 de minimis 기준을 넘나들어 두 회사 모두 모든 미국 판매에 A-T 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "Overrun 판매의 통상거래 여부",
+      "position": "POSCO의 내수 overrun 판매는 물량과 판매 수량이 상대적으로 적고 가격·이익 수준이 달라 통상거래가 아니라고 보고 마진 계산에서 제외했다. Hyundai Steel의 overrun 판매도 같은 이유로 제외했다.",
+      "posco": true
+    },
+    {
+      "title": "거래단계(LOT)와 CEP offset",
+      "position": "POSCO의 내수 판매가 미국 LOT보다 더 앞선 유통 단계에 있으나 내수 LOT이 하나뿐이어서 LOT 조정을 계산할 수 없다고 보고 CEP offset을 예비 인정했다. Hyundai Steel은 내수 LOT이 CEP LOT보다 덜 앞선 단계라는 이유로 CEP offset을 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "원가 조정",
+      "position": "분기별 원가 방식은 필요하지 않다고 보고 심사 기간 전체 원가를 썼다. POSCO는 계열 공급자 구매분에 transactions disregarded rule과 major input rule을 적용했고, 대부분의 CONNUM에서 전환원가 차이가 커 전환원가를 smoothing한 뒤 G&A와 금융비용을 다시 계산했다.",
+      "posco": true
+    },
+    {
+      "title": "수출보조금에 대한 미국 가격 조정",
+      "position": "Hyundai Steel에 대해서만, 심사 기간에 수출보조금에 해당하는 상계관세율이 있다는 이유로 미국 가격을 조정했다. POSCO에 대한 같은 조정은 메모에 없다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "이 예비 결과는 differential pricing 분석에 Cohen’s d test를 사용했다.",
+    "POSCO의 전환원가 smoothing은 이 Order의 이전 재심과 같은 처리라고 했고, Hyundai Steel에는 적용하지 않았다.",
+    "예비 결과 기한은 2024년 10월 30일로 연장된 뒤 7일 tolling되어 2024년 11월 6일이 됐다."
+  ]
+}

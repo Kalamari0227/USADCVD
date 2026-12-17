@@ -1,0 +1,131 @@
+{
+  "barcode": "4759401-02",
+  "summary": "CORE 상계관세 명령의 2022년(2022.1.1~2022.12.31) 연례재심 최종 결과 메모이다. 개별 조사 대상은 Hyundai Steel과 KG Dongbu Steel이다. 상무부는 CIT 판결과 당사자 의견을 반영해 KG Dongbu Steel의 출자전환과 벤치마크 계산을 고쳤고, K-ETS와 전기 LTAR 판정은 그대로 유지했다. SeAH Steel Corporation에 대한 심사는 철회했고 POSCO International에 대한 심사는 철회하지 않았다.",
+  "posco": "POSCO는 개별 조사 대상이 아니며, POSCO, POSCO International, POSCO Coated & Color Steel Co., Ltd., POSCO Steeleon Co., Ltd.가 함께 case brief를 냈다. 상무부는 POSCO의 주장을 받아들여 POSCO International에 청산이 정지된 심사 대상 반입분이 있다고 보고 심사를 철회하지 않았으며, 이 재심에서 CVD 요율을 부여하기로 했다. 메모는 그 요율을 적지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Dongbu Steel의 2015~2018년 출자전환을 상계할지 여부",
+      "position": "상무부는 예비 결과를 바꿔 1~3차 출자전환이 혜택을 주지 않았다고 판정했다. Second Remand Results와 이를 지지한 CIT의 KG Dongbu Steel III 판결을 따른 것이다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: 소유권 변경(CIO) 이전 보조금이 KG Dongbu Steel로 이전되는지 여부",
+      "position": "상무부는 1~3차 출자전환에 혜택이 없다고 판정했으므로 이전 여부는 다툴 실익이 없다(moot)고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: uncreditworthy 벤치마크 금리와 unequityworthy 할인율 계산",
+      "position": "상무부는 KG Dongbu Steel의 주장을 받아들여 2019년 uncreditworthy 벤치마크를 3년이 아닌 6년 만기와 6년 부도율로 다시 계산했다. 2019년 출자분의 할인율은 15년 AUL에 맞춰 15년 부도율로 고쳤고, 1~3차 출자분에 관한 주장은 moot로 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: 2019년 재조정 장기 대출·채권에 올바른 uncreditworthy 금리를 썼는지 여부",
+      "position": "상무부는 KG Dongbu Steel의 지적에 동의해 2014년 벤치마크 대신 2019년 uncreditworthy 벤치마크를 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 5: K-ETS 배출권 제공이 상계 가능 보조금인지 여부",
+      "position": "상무부는 응답 기업과 GOK의 주장을 받아들이지 않고 일부 산업에 대한 10 percent 추가 KAU 할당이 상계 가능 보조금이라는 판정을 유지했다. 세액공제와 비슷한 revenue forgone이고, 법령이 대상 산업을 정해 de jure 특정성이 있으며, 추가 배출권 취득 의무를 덜어 주는 혜택이 있다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 6: GOK가 전기 공급을 보조하는지 여부",
+      "position": "상무부는 Tier 3 분석에 따라 일부 산업용 요금이 원가와 합리적 투자보수를 회수하지 못해 혜택이 있다는 판정을 유지했다. fuel cost adjustment charge도 요금의 일부이므로 혜택 계산에 포함했고, 2021년 연료비가 반영된 KEPCO의 2022년 원가 자료를 쓰는 것이 타당하다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 7: 전기 LTAR 프로그램의 특정성 여부",
+      "position": "상무부는 철강 산업과 다른 세 산업이 산업용 전기를 불균형적으로 많이 소비했다는 이유로 section 771(5A)(D)(iii)(III)에 따른 de facto 특정성 판정을 유지했다. 수혜자 수 제한이나 주된 사용자 기준에 관한 GOK의 주장은 판정 근거가 아니어서 moot라고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 8: POSCO International에 대한 심사를 철회할지 여부",
+      "position": "상무부는 POSCO의 주장에 동의했다. CBP 자료상 POSCO International에 청산이 정지된 심사 대상 반입분이 있어 19 CFR 351.213(d)(3)에 따른 철회가 적절하지 않다고 보았다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    {
+      "name": "KG Dongbu Steel’s Debt Restructuring",
+      "rate": "3.11%",
+      "note": "KG Dongbu Steel. Comment 1~4에 따라 예비 결과에서 바뀐 요율이다."
+    },
+    {
+      "name": "Provision of Electricity for LTAR",
+      "rate": "1.47%",
+      "note": "Hyundai Steel 1.47%, KG Dongbu Steel 0.73%. Post-Preliminary Analysis에서 바뀌지 않았다."
+    },
+    {
+      "name": "RSTA Article 25(1)(6): Investment in Productivity-Improving Facilities",
+      "rate": "0.27%",
+      "note": "Hyundai Steel. 의견 제출이 없어 예비 결과를 유지했다."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.23%",
+      "note": "Hyundai Steel 0.23%, KG Dongbu Steel 0.01%. Comment 5에서 다투었으나 유지했다."
+    },
+    {
+      "name": "RSTA Article 25(1)(3), formerly RSTA Article 35(3)",
+      "rate": "0.07%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "Electricity Discounts Under Trading of Demand Response Resources Program",
+      "rate": "0.07%",
+      "note": "Hyundai Steel 0.07%, KG Dongbu Steel 0.03%."
+    },
+    {
+      "name": "KEXIM Export Growth Loan",
+      "rate": "0.06%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "Korea Development Bank (KDB) and Industrial Base Fund Short-Term Discounted Loans for Export Receivables",
+      "rate": "0.04%",
+      "note": "KG Dongbu Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "Restriction of Special Tax Act (RSTA) Revised Article 24: Tax Credit for Integrated Investment",
+      "rate": "0.04%",
+      "note": "KG Dongbu Steel 0.04%, Hyundai Steel 0.01%."
+    },
+    {
+      "name": "KEXIM Import Financing",
+      "rate": "0.03%",
+      "note": "KG Dongbu Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "RSTA Article 10(1)(3): Tax Reduction for Research and Human Resources Development",
+      "rate": "0.03%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "Discount of Electricity Fee for Energy Storage System (ESS)",
+      "rate": "0.03%",
+      "note": "KG Dongbu Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "Quota Tariff Duty Import Duty Exemptions Under Article 71 of the Customs Act",
+      "rate": "0.02%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "RSTA Article 25(1)(2), formerly RSTA Article 25(2)",
+      "rate": "0.01%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    },
+    {
+      "name": "RSTA Article 25(1)(4): Tax Credit for Investment in Facilities for Promoting Employees’ Welfare",
+      "rate": "0.01%",
+      "note": "Hyundai Steel. 예비 결과를 유지했다."
+    }
+  ],
+  "changes": "1~3차 출자전환에 혜택이 없다고 바꾸었고, 2019년 uncreditworthy 벤치마크(6년 만기, 2019년 금리 적용)와 unequityworthy 할인율(15년)을 고쳐 KG Dongbu Steel’s Debt Restructuring 요율이 3.11 percent가 되었다. 예비 결과에서 철회하려던 POSCO International에 대한 심사는 철회하지 않기로 했다.",
+  "notes": [
+    "출자전환과 벤치마크 변경은 CIT의 KG Dongbu Steel III 판결과 Second Remand Results를 따른 것이며, 상무부는 Second Remand Results에서 혜택이 없다는 판단을 under respectful protest로 내렸다고 적었다.",
+    "이 재심에서 전기 LTAR은 예비 결과가 아니라 2024년 11월 7일 Post-Preliminary Analysis에서 판정했고 최종에서 그대로 유지했다. 메모는 기업별 총 보조금율과 POSCO International에 부여할 요율을 적지 않았다.",
+    "상계 가능 프로그램은 17개이고, 위 목록에서는 Hyundai Steel의 RSTA Article 25(1)(5): Tax Credit for Investment in Safety Facilities(0.01%)와 R&D Grants Provided Under the ITIPA(Hyundai Steel 0.01%, KG Dongbu Steel Not Measurable)를 뺐다."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "barcode": "4569001-02",
+  "summary": "CTL plate 반덤핑 명령의 2022-2023(2022.5.1~2023.4.30) 연례재심 예비 결과 메모이다. 심사는 POSCO, POSCO International Corporation(PIC), Taechang Steel Co., Ltd., Winsteel Co., Ltd., POSCO SPS 5개사에 대해 개시됐고, 상무부는 이들을 POSCO MS와 함께 POSCO single entity로 보아 유일한 조사 대상으로 심사했다. 상무부는 POSCO single entity의 대상 물품 판매가 normal value 미만 가격으로 이루어지지 않았다고 예비 판정했다. 메모는 덤핑마진 수치를 적지 않았다.",
+  "posco": "POSCO는 POSCO single entity로서 이 재심의 유일한 개별 조사 대상이다. 상무부는 POSCO의 미국 판매가 normal value 미만이 아니라고 예비 판정했고, A-A 비교 방식, 출하일 기준 판매일, CEP offset 인정, 연간 원가 적용이 그 계산의 바탕이 됐다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "POSCO single entity 취급 유지",
+      "position": "상무부는 이전 심사에서 POSCO, PIC, POSCO MS(옛 POSCO SPS), Taechang Steel, Winsteel을 section 771(33)(E)의 특수관계자이자 19 CFR 351.401(f)의 단일 실체로 판정했고, 이번 POR에 관계 변동이 보고되지 않아 그 판정을 바꾸지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "조사 대상 선정",
+      "position": "개시 공고에 오른 회사들이 모두 이미 단일 실체로 판정된 회사여서 상무부는 조사 대상을 제한할 필요가 없다고 보고 POSCO single entity에 질문서를 보냈다.",
+      "posco": true
+    },
+    {
+      "title": "Differential pricing 분석과 비교 방식",
+      "position": "미국 판매 금액의 70.91 percent가 Cohen’s d test를 통과해 가격 차이 패턴이 확인됐다. 그러나 A-A 방식과 A-T 방식을 전체 미국 판매에 적용한 대안 방식 사이에 의미 있는 마진 차이가 없어 상무부는 모든 미국 판매에 A-A 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일",
+      "position": "송장이 항상 공장 출하 뒤에 발행되고 다른 날짜가 거래 조건 확정일을 더 잘 반영한다는 기록이 없어, 상무부는 내수 판매와 미국 판매 모두 출하일을 판매일로 삼았다.",
+      "posco": true
+    },
+    {
+      "title": "Level of trade와 CEP offset",
+      "position": "상무부는 내수 판매가 미국 CEP 판매보다 판매 활동 강도가 높은 더 앞선 단계의 LOT라고 예비 판정했다. 내수 LOT가 하나뿐이라 LOT 조정은 하지 못했고, section 773(a)(7)(B)에 따라 CEP offset을 인정했다.",
+      "posco": true
+    },
+    {
+      "title": "원가 계산 방식과 서비스센터 원가 조정",
+      "position": "상무부는 quarterly cost 방식이 필요하지 않다고 보고 연간 원가를 썼다. POSCO가 보고한 서비스센터 G&A 비율과 금융비용 비율을 poscp01_sc 원가 데이터베이스의 모든 control number에 적용했고, POSCO에서 소재를 들여오는 운송비를 포함한 금액에 그 비율을 곱했다.",
+      "posco": true
+    },
+    {
+      "title": "원가 미만 판매 테스트",
+      "position": "일부 제품에서 POR 중 내수 판매의 20 percent를 넘는 물량이 COP 미만 가격이었고 합리적 기간 안에 원가를 회수할 수 없는 가격이었다. 상무부는 이 판매를 통상적 거래 과정 밖의 판매로 제외하고 남은 판매로 normal value를 계산했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "메모 본문은 POSCO single entity의 가중평균 덤핑마진 수치를 적지 않았고, 계산 내용은 같은 날짜의 Preliminary Calculation Memorandum에 있다고만 밝혔다.",
+    "POSCO single entity는 내수 판매 경로 3개를 보고했다. 그중 overrun·non-prime 제품을 파는 cyber transactions(HM Channel 3)는 POR 중 미국에 non-prime·overrun 판매가 없어 비교 대상으로 쓰이지 않는다고 상무부가 예비 판정했다.",
+    "POSCO는 POR 중 미국 free trade zone에서 소량의 대상 물품을 팔았고, 이 판매에는 Posco International America가 미국 고객에게 발행한 송장 날짜를 판매일로 보고했다."
+  ]
+}

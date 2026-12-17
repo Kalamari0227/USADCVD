@@ -1,0 +1,61 @@
+{
+  "barcode": "4958640-02",
+  "summary": "CORE 상계관세 명령의 2024년(2024년 1월 1일~12월 31일) 연례재심 예비 결과 메모다. 재심 대상은 13개 생산·수출자이고 의무 답변자는 Hyundai Steel Company와 KG Dongbu Steel Co., Ltd.이다. 상무부는 두 회사가 상계 가능한 보조금을 받았다고 예비 판정했으며, 전력 저가 공급(Provision of Electricity for LTAR)은 판단을 미루고 예비 후 분석으로 넘겼다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Hyundai Steel과 KG Dongbu Steel을 개별 조사한 메모이며, POSCO는 K-ETS 판단의 근거 판례(POSCO v. United States) 인용으로만 등장한다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "의무 답변자 선정과 Dongkuk CM 재심 철회",
+      "position": "CBP 통관 자료를 근거로 Hyundai Steel과 KG Dongbu Steel을 의무 답변자로 선정했다. Dongkuk CM은 자사에 대한 재심 요청을 철회했고 다른 요청자가 없어 상무부는 해당 재심을 종료(rescind)할 예정이다.",
+      "posco": false
+    },
+    {
+      "title": "보조금 귀속과 교차소유 계열사",
+      "position": "Hyundai Green Power는 발전량 100%를 Hyundai Steel에 공급한 교차소유 유틸리티 공급자로, Hyundai ITC는 100% 자회사인 교차소유 투입재 공급자로 보아 보조금을 합산 매출에 귀속했다. KG Eco Solution은 KG Dongbu Steel의 모회사로 보아 그 보조금을 연결 매출에 귀속했다.",
+      "posco": false
+    },
+    {
+      "title": "KG Dongbu Steel의 신용도·출자 적격성과 채무 재조정",
+      "position": "새 정보가 없어 KG Dongbu Steel이 2014~2019년 uncreditworthy였다는 판단을 유지했다. 2023년 재심 최종 판단에 따라 1~3차 출자전환이 편익을 주었고 KG Dongbu Steel에 이전되었다고 보았으며, 4차는 민간 투자자 주가를 벤치마크로 썼다. 재조정 대출 2.06%, 출자전환 2.45%를 산정했다.",
+      "posco": false
+    },
+    {
+      "title": "K-ETS 배출권 추가 무상할당의 재정적 기여와 특정성",
+      "position": "추가 10% KAU 무상할당을 direct transfer of funds(Section 771(5)(D)(i))로 보고, 무역집약도·생산비용 기준이 중립적이지 않다는 이유로 de jure specific이라고 판단했다. Hyundai Steel 0.14%, KG Dongbu Steel·KG Eco Solution 0.01%를 산정했다.",
+      "posco": false
+    },
+    {
+      "title": "RSTA Article 28-3의 특정성",
+      "position": "법령상 특정 산업에 한정되지 않는다고 보았으나, GOK가 Article 28, 28-2, 28-3, 28-4 합산 자료로만 이용자를 파악하고 그 합산 이용자 수가 제한적이라는 이유로 de facto specific이라고 예비 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "Provision of Electricity for LTAR 판단 유보",
+      "position": "KEPCO의 요금 종별 원가회수 자료가 예비 결과 기한 직전에야 확보되었고 당사자들이 새 사실 정보를 제출해 추가 검토가 필요하다고 보았다. 상무부는 이 프로그램에 대해 post-preliminary analysis를 하겠다고 밝혔다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    { "name": "KG Dongbu Steel’s Debt Restructuring", "rate": "2.45%", "note": "KG Dongbu Steel 기준. 출자전환 2.45%, 이와 별도로 재조정 대출 2.06%." },
+    { "name": "Restriction of Special Tax Act (RSTA) Revised Article 24: Tax Credit for Integrated Investment", "rate": "0.19%", "note": "Hyundai Steel 0.19%, KG Dongbu Steel 0.03%." },
+    { "name": "Provision of Korea Emission Trading System (K-ETS) Permits", "rate": "0.14%", "note": "Hyundai Steel 0.14%, KG Dongbu Steel·KG Eco Solution 0.01%." },
+    { "name": "Carbon-Neutral Facilities Grants", "rate": "0.12%", "note": "KG Dongbu Steel 기준. Hyundai Steel은 미사용." },
+    { "name": "Electricity Discounts Under Trading of Demand Response Resources (DRR) Program", "rate": "0.10%", "note": "Hyundai Steel 0.10%, KG Dongbu Steel 0.04%." },
+    { "name": "R&D Grants Provided Under the ITIPA", "rate": "0.07%", "note": "KG Dongbu Steel 0.07%, Hyundai Steel 0.01%." },
+    { "name": "KEXIM Export Growth Loan", "rate": "0.03%", "note": "Hyundai Steel 기준. 수출 조건부 대출." },
+    { "name": "RSTA Article 28-3: Special Taxation for Including Depreciation Costs of Assets Invested in Plant and Equipment in Deductible Expenses", "rate": "0.03%", "note": "Hyundai Steel이 보고한 프로그램. 메모는 수혜자를 'HSP'로 적었다." },
+    { "name": "Discount of Electricity Fee for Energy Storage System (ESS)", "rate": "0.03%", "note": "KG Dongbu Steel 기준. Hyundai Steel은 미사용." },
+    { "name": "RSTA Article 25(1)(6) (formerly Article 24): Investment in Productivity-Improving Facilities", "rate": "0.02%", "note": "Hyundai Steel 기준." },
+    { "name": "RSTA Article 10(1)(3): Tax Reduction for Research and Human Resources Development", "rate": "0.02%", "note": "Hyundai Steel 기준. KG Dongbu Steel은 측정 가능한 편익 없음." },
+    { "name": "Quota Tariff Duty Import Duty Exemptions Under Article 71 of the Customs Act", "rate": "0.02%", "note": "Hyundai Steel 기준." },
+    { "name": "KEXIM Import Financing", "rate": "0.01%", "note": "KG Dongbu Steel 기준. Hyundai Steel은 측정 가능한 편익 없음." },
+    { "name": "RSTA Article 121-17(1): Reduction or Exemption of Corporate Tax for Start-Up Enterprises in Enterprise City Development Zones", "rate": "0.01%", "note": "Hyundai Steel 기준." },
+    { "name": "Modal Shift Program", "rate": "0.01%", "note": "Hyundai Steel 기준." }
+  ],
+  "changes": "",
+  "notes": [
+    "전력 저가 공급(Provision of Electricity for LTAR)은 예비 결과에 포함되지 않았고 post-preliminary analysis에서 다뤄진다.",
+    "이 메모에는 회사별 총 보조금율과 비선정 기업에 적용할 율이 적혀 있지 않다.",
+    "연방정부 셧다운에 따른 47일 및 21일 기한 정지와 두 차례 연장(113일, 5일)으로 예비 결과 기한이 2026년 10월 5일이 되었다."
+  ]
+}

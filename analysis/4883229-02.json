@@ -1,0 +1,45 @@
+{
+  "barcode": "4883229-02",
+  "summary": "CTL plate(탄소강 후판) 반덤핑 명령의 2024.2.1~2025.1.31 연례재심 예비 결과 메모이다. 심사 대상 4개 생산·수출자 중 Dongkuk Steel Mill과 Hyundai Steel이 개별 조사 대상으로 선정되었고, 재심 요청이 철회된 Daeik Eng Co., Ltd.와 MAIKO International은 심사에서 제외되었다. 상무부는 심사 대상 기업이 POR 중 정상가격보다 낮은 가격으로 판매했다고 예비 판정했으나, 메모는 마진 수치를 적지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk Steel Mill과 Hyundai Steel을 개별 조사 대상으로 다루고, Daeik Eng Co., Ltd.와 MAIKO International의 심사 철회를 언급한다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정과 일부 철회",
+      "position": "상무부는 CBP 수입 자료를 근거로 2025년 4월 22일 Dongkuk과 Hyundai Steel을 선정했고, Hyundai Steel은 스스로 선정을 요청했다. Nucor, SSAB Enterprises, Cleveland-Cliffs가 90일 기한 안에 Daeik Eng Co., Ltd.와 MAIKO International에 대한 재심 요청을 철회해 두 회사에 대한 심사를 철회했다.",
+      "posco": false
+    },
+    {
+      "title": "Differential pricing 분석과 비교 방법",
+      "position": "상무부는 Federal Circuit의 Marmen 판결에 따라 Cohen’s d test와 mixed method를 쓰지 않고, 2% 가격 차이 기준의 price difference test와 33% 기준의 ratio test를 적용했다. Dongkuk은 미국 판매액의 92.59%, Hyundai Steel은 94.89%가 price difference test를 통과했고, 두 방법 사이에 마진이 de minimis 기준을 넘나들어 두 회사 모두 average-to-transaction method를 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "Level of trade와 CEP offset",
+      "position": "상무부는 Dongkuk의 내수 판매가 CEP 판매보다 더 진전된 유통 단계이고 LOT adjustment를 계산할 근거가 없다며 CEP offset을 부여했다. Hyundai Steel은 내수 LOT가 CEP LOT보다 더 진전된 단계가 아니라며 CEP offset을 부여하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Dongkuk의 특수관계자 slab 구입 원가 조정",
+      "position": "상무부는 특수관계자로부터 구입한 slab에 대해 COP, 시장가격, 이전가격 중 가장 높은 값을 반영하도록 Dongkuk의 제조원가를 조정했다. 그 밖에는 두 회사가 보고한 원가 자료를 그대로 썼고, quarterly cost methodology는 필요하지 않다고 보아 연간 원가를 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "Overrun 판매의 제외",
+      "position": "상무부는 두 회사의 내수 overrun 판매가 물량이 적고 가격과 이익 수준이 달라 ordinary course of trade 밖이라고 보고 마진 계산에서 제외했다.",
+      "posco": false
+    },
+    {
+      "title": "판매일과 수출 보조금 조정",
+      "position": "Dongkuk은 내수와 미국 판매 모두 출하일을 판매일로 보았고, Hyundai Steel은 인보이스일과 출하일 중 빠른 날을 판매일로 보았다. Hyundai Steel에 대해서는 POR 중 수출 보조금에 해당하는 상계관세율이 적용되고 있어 미국 가격에 그만큼 조정을 했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 Cohen’s d test를 폐기하고 새 price difference test를 쓴다고 밝히면서, 이해관계자가 이 differential pricing 분석에 대해 주장과 근거를 낼 수 있다고 했다.",
+    "Nucor는 2025년 12월 23일 Dongkuk에 관한 pre-preliminary comments를 냈고, 상무부는 2026년 1월 14일 Dongkuk에 2차 보충 질문서를 보냈다.",
+    "연방정부 셧다운으로 기한이 47일과 14일 두 차례 정지되었고 예비 결과 기한도 두 번 연장되어 2026년 2월 20일이 되었다."
+  ]
+}

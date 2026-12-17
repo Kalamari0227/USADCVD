@@ -1,0 +1,30 @@
+{
+  "barcode": "4919782-02",
+  "summary": "열연강판(HRC) 반덤핑 2023-2024년(2023.10.1~2024.9.30) 행정재심의 최종 결과 메모이다. 개별 조사 대상은 Hyundai Steel과 POSCO/PIC이다. 상무부는 Hyundai Steel이 제기한 differential pricing 쟁점 3건을 모두 받아들이지 않았고, 예비 결과에서 계산을 바꾸지 않았다.",
+  "posco": "POSCO/PIC는 개별 조사 대상이며, POSCO와 PIC는 이전 재심과 같이 단일 실체로 취급됐다. POSCO/PIC는 rebuttal brief 대신 서한만 냈고 쟁점은 모두 Hyundai Steel이 제기했다. 예비 결과에서 계산 변경이 없으며, 메모는 마진 수치를 적지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Differential Pricing – 2퍼센트 기준(price difference test)",
+      "position": "상무부는 개정된 differential pricing 분석과 price difference test를 계속 적용했다. section 777A가 유의한 가격 차이를 판별할 재량을 주고, two-percent 기준은 arm's-length test 등 다른 맥락에서도 쓰는 합리적 척도이며, Hyundai Steel의 가격·원가 추이 분석은 구매자·지역·기간별 가격 차이 여부를 보여 주지 못한다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: Differential Pricing – Ratio Test",
+      "position": "상무부는 ratio test를 유지했다. Marmen에 따른 개정 뒤에도 33 percent 기준은 바뀌지 않았고, Federal Circuit이 이 기준을 합리적이라고 보았으며 Stupp에서 ratio test의 타당성을 입증할 책임이 상무부에 있지 않다고 했다는 점을 들었다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: Differential Pricing – Meaningful Difference Test",
+      "position": "상무부는 meaningful difference test를 유지했다. A-A와 A-T 방식의 결과에 의미 있는 차이가 있다는 것 자체가 A-A 방식으로는 가격 차이를 반영할 수 없다는 설명이 되며, Federal Circuit도 이 설명을 인정했다고 했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "예비 결과에서 계산을 바꾸지 않았다.",
+  "notes": [
+    "예비 결과에서 Cohen’s d test를 price difference test로 바꾸고 mixed method를 없앤 개정 differential pricing 분석을 최종 결과에서도 그대로 유지했다.",
+    "상무부는 two-percent 기준과 비교할 '정상적인' 가격 변동을 어떻게 식별하고 수치화할지 제시한 당사자가 없었고, price difference test에 대한 구체적 조정안도 없었다고 적었다.",
+    "최종 덤핑마진은 이 메모에 없고 Federal Register 공고로 발표한다고 했다."
+  ]
+}

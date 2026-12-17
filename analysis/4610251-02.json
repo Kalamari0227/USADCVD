@@ -1,0 +1,50 @@
+{
+  "barcode": "4610251-02",
+  "summary": "CORE 한국산 AD 명령의 2022-2023 행정심사 예비 결과 메모이다. 심사 기간(POR)은 2022년 7월 1일~2023년 6월 30일이다. 강제 응답자는 Dongkuk Coated Metal Co., Ltd.(Dongkuk)와 Hyundai Steel Company(Hyundai)이고, 비개별 조사 기업은 11개사이다. 상무부는 Dongkuk은 NV 미만으로 판매했고 Hyundai는 NV 미만 판매가 없었다고 예비 판정했으며, 마진 수치는 Federal Register notice에 있다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. 개별 조사 대상인 Dongkuk과 Hyundai를 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "응답자 선정",
+      "position": "CBP 수입 자료와 Dongkuk, Hyundai, SDI, KG Dongbu Steel의 의견을 받은 뒤 2024년 1월 11일 Dongkuk과 Hyundai를 강제 응답자로 선정했다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai의 미국 내 추가가공 판매 보고 면제",
+      "position": "AS Parts와 완성차는 미국 내 부가가치가 65% 이상임이 입증되었고(19 CFR 351.402(c)), formed auto parts는 전체 마진에 미치는 영향이 작고 상무부에 부담이 된다고 보아 세 가지 모두 미국 판매 보고를 면제했다.",
+      "posco": false
+    },
+    {
+      "title": "Differential pricing 분석(Cohen's d test)",
+      "position": "Dongkuk은 미국 판매액의 72.24%가 Cohen's d test를 통과했고 방식 간 의미 있는 차이가 있어 모든 미국 판매에 A-T 방식을 적용했다. Hyundai는 56.74%가 통과했으나 의미 있는 차이가 없어 A-A 방식을 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "내수 시장 viability와 NV 산정 기준",
+      "position": "두 응답자 모두 내수 판매량이 미국 판매량의 5%를 넘어 내수 시장이 viable하다고 보고 NV를 내수 판매 기준으로 산정했다.",
+      "posco": false
+    },
+    {
+      "title": "LOT와 CEP offset",
+      "position": "두 회사 모두 내수 LOT가 미국 LOT보다 더 진전된 유통 단계이고 LOT 조정은 불가능하다고 보아 section 773(a)(7)(B)에 따라 CEP offset을 부여했다.",
+      "posco": false
+    },
+    {
+      "title": "Dongkuk의 overrun 내수 판매 배제",
+      "position": "수출 주문 생산에서 남은 잉여분인 overrun 판매가 네 가지 판단 요소 모두에서 통상적이지 않다고 보아 통상적 거래 과정 밖의 판매로 판단하고 분석에서 제외했다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai의 제휴사 투입재(major input 여부)",
+      "position": "제휴사에서 구매한 투입재가 총 제조원가에서 차지하는 비중이 크지 않아 major input이 아니라고 판단했다. 스크랩의 제휴사·비제휴사 구매 단가를 비교한 결과 공정 시장가격 미만 구매가 아니어서 원가를 조정하지 않았다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "SDI가 2024년 7월 1일 낸 Dongkuk 응답서에 대한 의견은 예비 결과 기한에 너무 가까워 검토되지 않았고, 상무부는 남은 문제를 brief에서 제기하면 최종 결과에서 검토하겠다고 밝혔다.",
+    "Hyundai의 미국 가격은 가장 최근 완료된 CVD 행정심사 최종 결과의 수출보조금만큼 조정되었고, 진행 중인 CVD 심사가 먼저 끝나면 CVD offset rate를 갱신하겠다고 밝혔다.",
+    "두 응답자 모두 quarterly cost methodology는 적용하지 않고 연간 가중평균 원가를 사용했다."
+  ]
+}

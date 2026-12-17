@@ -1,0 +1,50 @@
+{
+  "barcode": "4643864-02",
+  "summary": "냉연강판(A-580-881) 반덤핑 2022-2023 연례재심(POR 2022.9.1~2023.8.31)의 예비 결과 결정 메모이다. 심사 대상은 3개 생산·수출자이고 Hyundai Steel Company와 POSCO/POSCO International Corporation이 개별 조사 대상이다. 상무부는 POR 중 대상 물품이 정상가격(NV) 미만으로 판매되지 않았다고 예비 판단했다. 마진 수치는 메모가 아니라 함께 나온 Federal Register 공고에 실린다고 적었다.",
+  "posco": "POSCO(POSCO/POSCO International)는 개별 조사 대상이며, NV 미만 판매가 없었다는 예비 판단을 받았다. 미국 판매는 CEP로 계산됐고 average-to-average 방식이 적용됐다. 내수 판매가 미국 판매보다 앞선 판매단계(LOT)라는 POSCO의 주장이 받아들여져 CEP offset이 예비적으로 인정됐다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정",
+      "position": "CBP 통관 자료를 근거로 2023년 12월 20일 Hyundai와 POSCO를 의무 응답자로 선정했다.",
+      "posco": true
+    },
+    {
+      "title": "차등가격 분석과 비교 방법",
+      "position": "Cohen's d test를 적용했다. POSCO는 미국 판매액의 56.07%, Hyundai는 78.68%가 통과했으나 대체 방법과 비교해 마진에 의미 있는 차이가 없어 두 회사 모두 전체 미국 판매에 average-to-average 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일(date of sale)",
+      "position": "POSCO의 미국 판매와 POSCO 내수 판매는 보고된 판매일을 그대로 썼으나, POSCO International의 내수 판매는 출하일을 판매일로 사용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: POSCO",
+      "position": "POSCO가 회계 기록의 판매비 자료로 낸 정량 지표가 내수 판매의 판매 기능 강도가 미국 판매보다 크다는 주장을 뒷받침한다고 봤다. 내수에 LOT가 하나뿐이라 LOT 조정은 할 수 없어 CEP offset을 예비적으로 인정했다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO의 cyber transactions 제외",
+      "position": "POSCO가 POR 중 미국에 non-prime 또는 overrun 제품을 판매하지 않았으므로, 내수의 cyber transactions(주로 overrun과 non-prime 제품)는 미국 판매와의 비교 기준으로 쓰이지 않는다고 예비 판단했다. LOT 분석에서도 내수 직접 판매(HM Channel 1, 2)만 고려했다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: Hyundai",
+      "position": "Hyundai가 낸 판매 기능 강도 자료를 신뢰할 수 없다고 보고 미국 판매 전체를 단일 LOT로 판단했으며, CEP offset과 LOT 조정을 인정하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "분기별 원가 방식",
+      "position": "Hyundai가 주요 원재료 가격의 큰 변동을 이유로 분기별 원가 방식을 요청했으나, Hyundai와 POSCO 모두 원가 변동이 25%를 넘지 않아 연평균 원가를 적용했다. COP와 CV는 두 회사가 제출한 자료를 그대로 사용했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "Hyundai의 미국 가격에는 2021 CVD 재심의 수출보조금율 0.06%만큼 상향 조정을 했다. POSCO에 대해서는 수출보조금 조정에 관한 언급이 없다.",
+    "POSCO의 내수 운임 수입은 관련 운임 비용을 한도로 상한을 두었다.",
+    "2024년 8월 두 응답자에게 보충 질문서를 발부했고 9월에 답변을 받았다. 메모에 검증에 관한 언급은 없다."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "barcode": "4565796-02",
+  "summary": "C-580-888 후판(CTL plate) 상계관세 2022년 연례재심(POR 2022.1.1~2022.12.31)의 예비 결과 Decision Memorandum이다. 재심 개시 대상 51개 기업 중 POSCO가 단독 의무 답변자로 선정됐고, POR 중 정산 유보된 수입신고가 없는 48개 기업은 재심이 철회됐다. 상무부는 POSCO에 대해 13개 프로그램을 상계 가능하다고 예비 판단했으며, 메모는 프로그램별 요율만 적고 합계 보조금율은 적지 않았다.",
+  "posco": "POSCO는 단독 의무 답변자이다. 2022년 3월 물적분할 전후의 former POSCO와 current POSCO를 하나의 생산자로 보아 연간 매출 분모를 만들었고, POSCO Holdings, POSCO MS, POSCO Chemical, PNR, POSCO M-Tech, 무역상사 POSCO International이 받은 보조금을 POSCO에 귀속시켰다. 프로그램별로는 전기 LTAR 0.54%, Article 57-2 취득세 감면 0.40%, K-ETS 0.26%가 가장 크다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "조사 대상 선정과 일부 철회",
+      "position": "상무부는 CBP 자료를 근거로 POSCO를 단독 의무 답변자로 선정했다. CBP 자료상 POR 중 정산 유보된 수입신고가 없는 48개 기업은 19 CFR 351.213(d)(3)에 따라 재심을 철회했다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO 분할과 보조금 귀속",
+      "position": "상무부는 사업 운영에 유의미한 변화가 없다는 이유로 former POSCO(2022년 1~2월)와 current POSCO(3~12월)를 하나의 실체로 보아 FOB 매출을 합산한 분모를 썼다. POSCO Holdings는 모회사로 보아 그 보조금을 POSCO Holdings와 자회사의 2022년 3~12월 연결 매출에 귀속시켰다.",
+      "posco": true
+    },
+    {
+      "title": "cross-owned 회사와 무역상사 귀속",
+      "position": "POSCO MS는 대상 제품 생산자로, POSCO Chemical, PNR, POSCO M-Tech은 primarily dedicated 투입재 공급자로 보아 보조금을 귀속시켰다. Pohang SRDC와 POSCO STEELEON의 스크랩 공급은 primarily dedicated가 아니라고 보아 귀속하지 않았고, 지분이 eleven percent인 POSCO Plantec은 cross-owned가 아니라고 보았다. POSCO International의 보조금은 100 percent 비율로 POSCO에 누적했다.",
+      "posco": true
+    },
+    {
+      "title": "전기 LTAR: Tier 3 벤치마크와 특정성",
+      "position": "상무부는 Tier 1, Tier 2 벤치마크가 없다고 보고 Tier 3 분석으로 KEPCO 요금이 원가와 투자보수를 회수하는지를 2022년 원가 자료로 검토해, 회수하지 못한 요금 구분에 대해 혜택을 계산했다. 철강을 포함한 4개 산업군이 불균형적으로 많은 전기를 소비한다는 이유로 section 771(5A)(D)(iii)(III)의 de facto 특정성을 인정했다.",
+      "posco": true
+    },
+    {
+      "title": "K-ETS 배출권 추가 할당",
+      "position": "상무부는 이전 재심과 같이 추가 무상할당된 KAU가 revenue forgone 형태의 financial contribution이고 section 771(5A)(D)(i)의 de jure 특정성이 있다고 예비 판단하고 POSCO에 0.26 percent를 계산했다.",
+      "posco": true
+    },
+    {
+      "title": "RSLTA Article 57-2 분할 관련 취득세 감면",
+      "position": "상무부는 POSCO가 분할에 따라 받은 취득세 감면을 이전 재심과 같이 revenue forgone 형태의 financial contribution이고 실제 수혜자 수가 한정되어 section 771(5A)(D)(iii)(I)의 de facto 특정성이 있다고 보아 0.40 percent를 계산했다.",
+      "posco": true
+    },
+    {
+      "title": "Smart City Challenge Project와 tying",
+      "position": "상무부는 POSCO와 POSCO Holdings가 컨소시엄으로 받은 Smart City Challenge Project 보조금이 Pohang City 기반시설 사업에 쓰이도록 승인된 것이어서 비대상 제품에 tied되고 CTL plate 생산에 혜택을 주지 않는다고 예비 판단했다. R&D 보조금 일부와 POSCO International의 단기 수출금융 등도 비대상 제품에 tied된 것으로 보아 귀속하지 않았다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    {
+      "name": "Provision of Electricity for LTAR",
+      "rate": "0.54%",
+      "note": "POSCO 요율. KEPCO 2022년 원가 자료로 원가 미회수 요금 구분에 대해 계산."
+    },
+    {
+      "name": "RSTA Article 57-2: Reduction or Exemption for Merger and Split-Off of Enterprises",
+      "rate": "0.40%",
+      "note": "POSCO 요율. 본문은 RSLTA Article 57-2에 따른 분할 취득세 감면으로 설명."
+    },
+    {
+      "name": "Provision of Korea Emissions Trading System (K-ETS) Permits",
+      "rate": "0.26%",
+      "note": "POSCO 요율. KAU 추가 무상할당."
+    },
+    {
+      "name": "Electricity for More than Adequate Remuneration (MTAR)",
+      "rate": "0.06%",
+      "note": "POSCO 요율. POSCO가 자가발전 전력을 KPX에 판매한 대금."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.05%",
+      "note": "POSCO 요율. POSCO, POSCO Chemical, POSCO International 분을 합산."
+    },
+    {
+      "name": "Port Usage Fee Exemptions",
+      "rate": "0.04%",
+      "note": "POSCO 요율."
+    },
+    {
+      "name": "RSTA Article 24: Tax Credit for Integrated Investment",
+      "rate": "0.03%",
+      "note": "POSCO 요율."
+    },
+    {
+      "name": "Demand Response Resources (DRR) Program",
+      "rate": "0.02%",
+      "note": "POSCO 요율. 종전 명칭은 Demand Response Market Program."
+    },
+    {
+      "name": "RSTA Article 10(1)(1): Tax Credits for Research and Human Resources Development",
+      "rate": "0.02%",
+      "note": "POSCO 요율."
+    },
+    {
+      "name": "Restriction of Special Local Taxation Act (RSLTA) Article 78: Reduction for Industrial Complexes, etc.",
+      "rate": "0.02%",
+      "note": "POSCO 요율. 취득세·재산세 감면."
+    },
+    {
+      "name": "Research and Development (R&D) Grants under the Industrial Technology Innovation and Promotion Act (ITIPA)",
+      "rate": "0.01%",
+      "note": "POSCO 요율. 비대상 제품에 tied된 일부 보조금은 제외."
+    },
+    {
+      "name": "RSTA Article 8-3: Tax Credits for Contributions to Funds for Mutually Beneficial Cooperation",
+      "rate": "0.01%",
+      "note": "POSCO 요율."
+    },
+    {
+      "name": "Korea Export-Import Bank (KEXIM) Overseas Investment Credit Program (OICP)",
+      "rate": "0.01%",
+      "note": "POSCO 요율. POSCO Chemical과 POSCO International의 대출."
+    }
+  ],
+  "changes": "",
+  "notes": [
+    "Hyundai Steel Company는 no-shipment 확인서를 냈고, 상무부는 2023년 9월 14일 철회 의향 메모에서 이를 다뤘으며 이견 제출은 없었다.",
+    "전기 사용량 특정성 분석의 산업별 수치는 비공개(BPI)이며 별도의 Specificity Analysis of Industrial Electricity Consumption 메모에 있다.",
+    "혜택이 0.005 percent ad valorem 미만이거나 POR 이전에 전액 비용 처리된 다수 프로그램은 측정 가능한 혜택이 없다고 보아 요율에 넣지 않았다."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "barcode": "4811390-01",
+  "summary": "Stainless Steel Sheet and Strip in Coils 상계관세 order의 첫 번째 일몰재심(expedited sunset review) 최종 결과 쟁점·결정 메모로, 69 FR 75513(2004년 12월 17일)에 대응하는 옛 문서가 2025년 8월 18일 ACCESS에 등록된 것이다. 실질 답변을 낸 응답 측은 INI와 BNG(구 Inchon, Sammi)이고 GOK는 답하지 않았다. 상무부는 order를 철회하면 상계 가능한 보조금이 계속되거나 재발할 가능성이 있다고 판단했고, 철회 시 예상 보조금율을 INI/BNG 0.54, Dai Yang Metal 0.67, Taihan 4.64, All Others 0.63 percent로 제시했다.",
+  "posco": "POSCO는 이 일몰재심의 대상이 아니며, 메모는 POSCO가 원조사에서 CVD order에서 제외되었다고 적었다. 다만 POSCO의 민영화로 two-tiered pricing(스테인리스 투입재 저가 공급) 프로그램이 더 이상 상계 대상이 아니게 되어 다른 회사들의 예상 보조금율이 그만큼 낮아졌고, POSCO의 Sammi Specialty Steel Division 인수는 INI/BNG의 보조금으로 계속 남았다.",
+  "rates": [
+    { "company": "INI/BNG", "rate": "0.54%", "kind": "보조금율" },
+    { "company": "Dai Yang Metal", "rate": "0.67%", "kind": "보조금율" },
+    { "company": "Taihan Electric Wire Company", "rate": "4.64%", "kind": "보조금율" },
+    { "company": "All Others", "rate": "0.63%", "kind": "보조금율" }
+  ],
+  "issues": [
+    {
+      "title": "1. 상계 가능한 보조금의 지속 또는 재발 가능성",
+      "position": "상무부는 국내 측 주장에 동의해 지속·재발 가능성을 인정했다. 여러 상계 대상 프로그램이 계속 존재하고, 대상 회사 모두 원조사에서 de minimis를 넘는 율을 받았으며, POSCO의 Sammi Specialty Steel Division 인수 같은 비반복 보조금의 혜택이 일몰재심 기간 이후까지 배분된다는 이유이다. INI와 BNG가 2001년 이후 미국에 수출하지 않았다는 사정은 결론을 바꾸지 못했고, 판단은 order 전체 기준으로 한다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "2. order 철회 시 예상되는 순 상계 보조금율",
+      "position": "상무부는 통상 원조사 율을 쓰지만 INI/BNG에는 3차 행정재심의 0.54 percent를 택했다. POSCO 민영화로 two-tiered pricing 제도에 프로그램 전반의 변화가 있었고 3차 재심에서 INI와 BNG가 cross-owned로 인정되어 단일 율이 산정되었기 때문이다. 다른 회사들은 원조사 율에서 two-tiered pricing 몫을 빼서 조정했다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    { "name": "Purchase of Sammi Specialty Steel Division by POSCO", "rate": "0.28%", "note": "3차 행정재심의 INI/BNG 율. 원조사에서는 AFA로 Sammi에 52.30 percent가 산정되었다." },
+    { "name": "The GOK's Direction of Credit", "rate": "0.24%", "note": "3차 행정재심의 INI/BNG 율. GOK 소유·통제 금융기관의 장기 대출이며 facts available에 근거했다." },
+    { "name": "Investment Tax Credits", "rate": "0.03%", "note": "3차 행정재심의 INI/BNG 율. INI가 RSTA Article 24와 Article 25의 세액공제를 받았다." },
+    { "name": "Electricity Discounts under the Requested Loan Adjustment Program (RLA)", "rate": "0.01%", "note": "3차 행정재심의 INI/BNG 율. INI가 혜택을 받았다." },
+    { "name": "Article 16 TERCL: Reserve for Export Loss", "rate": "0.005%", "note": "3차 행정재심의 INI/BNG 율. 수출 실적을 조건으로 하는 수출보조금이다." },
+    { "name": "Article 17 of TERCL: Reserve for Overseas Market Development", "rate": "0.005%", "note": "3차 행정재심의 INI/BNG 율. INI가 물품을 수출한 Hyosung이 이용했다." },
+    { "name": "Technical Development Fund under Restriction of Special Taxation (RSTA) Article 9, formerly TERCL Article 8", "rate": "0.005%", "note": "3차 행정재심의 INI/BNG 율. INI가 준비금 잔액을 보유했다." },
+    { "name": "Asset Revaluation TERCL Article 56(2)", "rate": "0.005%", "note": "3차 행정재심의 INI/BNG 율. Sammi는 이용하지 않았다." },
+    { "name": "Export Industry Facility Loans (EIFL)", "rate": "-", "note": "율은 적혀 있지 않다. 우대 금리로 제공되는 범위에서 수출보조금이라고 했다." },
+    { "name": "Short-Term Export Financing", "rate": "-", "note": "율은 적혀 있지 않다. Steel Products from Korea에서 상계 대상으로 판단되었다고 했다." }
+  ],
+  "changes": "",
+  "notes": [
+    "Final Results 표는 Dai Yang Metal의 율을 0.67로 적었으나 ATTACHMENT I은 DMC의 Total Net Subsidy를 0.71(원조사 1.58에서 POSCO Two-Tiered Pricing Structure 0.87을 뺀 값)로 적어 두 수치가 다르다.",
+    "Taihan의 4.64는 AFA에 근거한 원조사 율 7.00에서 two-tiered pricing 몫 2.36을 뺀 값이고, All Others 율은 DMC와 INI/BNG 율의 평균이라고 ATTACHMENT I이 적었다.",
+    "POSCO's Provision of Steel Inputs for Less than Adequate Remuneration 프로그램은 1차와 2차 재심에서 Inchon에 2.87 percent와 4.32 percent가 산정되었으나, 3차 재심에서 POSCO가 민영화로 더 이상 정부 통제 아래 있지 않다고 보아 상계 대상에서 빠졌다."
+  ]
+}

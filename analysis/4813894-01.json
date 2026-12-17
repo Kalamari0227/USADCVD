@@ -1,0 +1,25 @@
+{
+  "barcode": "4813894-01",
+  "summary": "Stainless Steel Sheet and Strip in Coils 반덤핑 changed circumstances review의 최종 쟁점·결정 메모로, 67 FR 43583(2002년 6월 28일)에 대응하는 옛 문서가 2025년 8월 22일 ACCESS에 등록된 것이다. 대상은 Inchon Iron and Steel Co., Ltd.에서 상호를 바꾼 INI Steel Company와 INI가 지분 68.42%를 인수한 Sammi Steel Co. Ltd.이다. 상무부는 예비 결과를 그대로 유지해 INI를 Inchon의 승계인(successor-in-interest)으로 보고 INI와 Sammi를 별개의 법인으로 취급했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. INI Steel Company(구 Inchon Iron and Steel Co., Ltd.)와 Sammi Steel Co. Ltd.를 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: INI와 Sammi를 단일 실체로 묶을지(collapsing)",
+      "position": "상무부는 두 회사를 별개의 법인으로 유지했다. 이사회 겸임 이사가 한 명뿐이고 Inchon 출신 직원이 Sammi에 거의 없으며 INI의 생산 설비, 능력, 인력에 변화가 없었다. 이 절차는 덤핑마진 산정이 아니라 승계인 판단이므로 19 CFR 351.401(f)의 collapsing 여부는 검토하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: Sammi의 반덤핑 관세율을 INI에 적용할지",
+      "position": "상무부는 collapsing 판단을 하지 않았으므로 Sammi의 현금예치율을 INI에 적용하는 것은 부적절하다고 보았다. Sammi는 원조사에서 받은 율을 유지하고, INI는 원조사에서 가중평균 마진이 zero여서 order에서 제외된 Inchon의 승계인으로서 order에서 제외된다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "예비 결과(66 FR 67513, 2001년 12월 31일)에서 달라진 점이 없다.",
+  "notes": [
+    "INI는 2000년 12월 6일 법정관리 중이던 Sammi의 지분 68.42%를 인수했고, Sammi는 같은 상호로 계속 영업했다.",
+    "petitioners는 Polyester Staple Fiber From the Republic of Korea 사례를 들어 order 회피 구멍이 생긴다고 주장했으나, 상무부는 그 사례가 50-50 합작으로 새 법인이 생긴 경우여서 사실관계가 다르다고 했다.",
+    "respondents는 원조사와 이후 두 차례 행정재심에서 Sammi의 대미 수출이 없는 것으로 확인되었다고 주장했다."
+  ]
+}

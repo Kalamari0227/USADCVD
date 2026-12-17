@@ -1,0 +1,41 @@
+{
+  "barcode": "4528185-02",
+  "summary": "냉연강판(A-580-881) 반덤핑 2021-2022 연례재심 최종 결과에 대한 ministerial error 주장을 검토한 메모이다. 청원인 Steel Dynamics, Inc.가 Hyundai Steel Company의 CVD 수출보조금 상계 조정이 0.04%가 아니라 4%로 잘못 적용됐다고 주장했고, 상무부는 이를 ministerial error로 인정했다. 그 결과 Hyundai의 덤핑마진은 0.88%에서 1.35%로, 비선정 기업 KG Dongbu의 요율은 2.13%에서 2.28%로 바뀌며, 수정 최종 결과를 공고할 것을 권고했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Hyundai Steel Company의 마진 계산 오류와 그에 따른 비선정 기업 KG Dongbu의 요율 변경만 다룬다.",
+  "rates": [
+    {
+      "company": "Hyundai Steel Company",
+      "rate": "1.35%",
+      "kind": "덤핑마진"
+    },
+    {
+      "company": "KG Dongbu Steel Co., Ltd.",
+      "rate": "2.28%",
+      "kind": "덤핑마진"
+    }
+  ],
+  "issues": [
+    {
+      "title": "Hyundai에 대한 CVD 수출보조금 상계 조정의 오류 여부",
+      "position": "상무부는 0.04% 대신 4%를 미국 가격에 적용한 것이 19 CFR 351.224(f)의 ministerial error에 해당한다고 인정하고 Hyundai의 마진 계산을 수정했다. 다른 이해관계자의 반박은 없었다.",
+      "posco": false
+    },
+    {
+      "title": "Hyundai의 덤핑마진 수정",
+      "position": "오류를 바로잡은 결과 Hyundai의 가중평균 덤핑마진이 0.88%에서 1.35%로 바뀐다.",
+      "posco": false
+    },
+    {
+      "title": "비선정 기업 KG Dongbu의 요율 재산정",
+      "position": "Hyundai의 마진이 수정됨에 따라 개별 조사 대상으로 선정되지 않은 KG Dongbu의 요율도 2.13%에서 2.28%로 바뀐다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "수출보조금 상계율 0.04%는 2020년 CVD 재심에서 Hyundai에 산정된 수출보조금율이다. 오류 수정으로 미국 가격 상향 조정 폭이 4%에서 0.04%로 줄었고, Hyundai의 마진은 0.88%에서 1.35%로 바뀌었다.",
+    "권고가 받아들여지면 상무부는 마진 계산을 수정하고 수정 최종 결과(amended final results)를 Federal Register에 공고한다.",
+    "메모는 방법론적 판단에 관한 주장은 ministerial error가 아니라는 기준(section 751(h), Alloy Piping Products)을 다시 확인했다."
+  ]
+}

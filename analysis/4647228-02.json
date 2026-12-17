@@ -1,0 +1,35 @@
+{
+  "barcode": "4647228-02",
+  "summary": "Carbon and Alloy Steel Wire Rod(선재) 반덤핑 2022-2023 행정재심(2022.5.1~2023.4.30)의 최종 결과 쟁점·결정 메모이다. 유일한 의무 조사 대상은 POSCO와 POSCO International Corporation(PIC)을 묶은 단일 실체 POSCO이다. case brief는 POSCO만 냈고 쟁점은 4개이며, 상무부는 Cohen's d test의 기간 구분과 간접판매비(ISE) 비율 두 가지를 고쳐 마진 계산을 수정했다. 메모 본문은 최종 덤핑마진 수치를 적지 않았다.",
+  "posco": "POSCO는 유일한 의무 조사 대상이며, 상무부는 2020-2021 재심의 판단을 이어 POSCO와 PIC를 단일 실체로 취급했다. POSCO가 낸 4개 주장 중 Cohen's d test 기간 조정과 ISE 비율 분모 오류 정정은 받아들여졌고, CEP offset 부여와 계열사 구매 투입재 원가 조정 철회는 거부되었다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Cohen's d test의 기간(분기) 구분",
+      "position": "상무부는 POSCO의 주장에 동의했다. Cohen's d test에 쓰는 분기를 POR 첫날이 아니라 POSCO의 POR 수입신고분에 대응하는 미국 판매일의 범위에 맞추도록 수정했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 2: CEP offset을 부여할지",
+      "position": "상무부는 CEP offset을 계속 인정하지 않았다. POSCO가 personnel training 외에는 주장한 판매활동을 언제, 어디서, 누구에게 수행했는지 보여 주는 자료를 내지 않고 선재 매출 비중으로 배분한 비용만 제시했으며, 거래단계(LOT) 비교의 기준을 19 CFR 351.412(c)가 정한 가격이 아니라 시장별 총 판매수량에 두었다고 보았다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 3: 계열 공급사에서 구매한 투입재에 대한 원가 조정 여부",
+      "position": "상무부는 계열 공급사 투입재에 대한 COM 조정을 유지했다. 내수 계열사 판매에 쓰는 arm's-length test의 98-102 percent 범위는 transactions disregarded rule 및 major input rule과 목적이 달라 기준으로 쓸 수 없고, 법 문언상 특정 계열사와의 저가 거래를 다른 계열사 거래와 상쇄할 수 없다고 했다.",
+      "posco": true
+    },
+    {
+      "title": "Comment 4: POSCO의 간접판매비(ISE) 비율 조정을 철회할지, 계산 오류를 고칠지",
+      "position": "상무부는 POSCO 본사에 단일 ISE 비율을 적용하는 조정을 유지했다. POSCO가 자신에게는 주문 항목 수 기준으로 내수용과 미국용 두 비율을, 5개 계열사에는 단일 비율을 써서 방법이 달랐고 그 차이가 왜곡을 낳지 않는다는 설명과 계열사의 order header 수를 내지 않았기 때문이다. 다만 분모에서 제3국 판매를 빠뜨린 오류는 POSCO 주장대로 고쳤다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "Cohen's d test의 기간(분기) 구분을 미국 판매일 범위에 맞춰 수정했고(Comment 1), POSCO의 간접판매비 비율을 분모에 제3국 판매를 포함해 다시 계산했다(Comment 4).",
+  "notes": [
+    "case brief는 POSCO만 제출했고 다른 이해관계자는 case brief나 rebuttal brief를 내지 않았다. POSCO는 2024년 7월 공청회를 요청했다가 철회했다.",
+    "계열사 투입재 원가 조정(Comment 3)에 대해 상무부는 POSCO가 2019.5.1~2020.4.30 재심에서도 같은 주장을 했고 관행이 바뀌지 않았다고 적었다.",
+    "CEP offset 거부(Comment 2)에서 상무부는 Initial Questionnaire와 supplemental questionnaire가 판매활동 강도를 'a sale' 기준으로 보고하라고 명시했다고 지적했다."
+  ]
+}

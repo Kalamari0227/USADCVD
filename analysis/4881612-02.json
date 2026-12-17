@@ -1,0 +1,136 @@
+{
+  "barcode": "4881612-02",
+  "summary": "CTL plate(후판) 상계관세 2023년(2023.1.1~2023.12.31) 행정재심의 최종 결과 쟁점·결정 메모이다. 개별 조사 대상은 Dongkuk Steel Mill Co., Ltd.(DSM)와 Hyundai Steel Company(Hyundai Steel)이다. 상무부는 전기 LTAR 공급, K-ETS 추가 할당, RSLTA Article 57-2 등 11개 쟁점에서 예비 판단을 모두 유지했고, 검증 결과에 따라 Hyundai Steel의 계산만 일부 고쳤다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. DSM과 Hyundai Steel의 보조금을 다루며, POSCO는 당사자들이 인용한 판례(POSCO v. United States)의 이름으로만 나온다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: 심사 기간의 전기 공급이 시장 원리에 부합했는지",
+      "position": "상무부는 산업용 요금이 심사 기간에 원가와 적정 수익률을 회수하지 못했으므로 전기가 LTAR로 공급되어 혜택을 주었다는 판단을 유지했다. KEPCO가 장래에 손실을 회수할 것이라는 전망은 Tier 3 분석에서 고려하지 않으며, 연속된 심사 기간에 원가를 회수하지 못했다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: 전기 LTAR 혜택 계산을 수정할지",
+      "position": "상무부는 FCAC와 climate/environmental related charge(CERC)가 요금 구조의 구성 요소이므로 혜택 계산에 계속 포함했다. 2021년과 2022년에 요금에 반영하지 못한 누적 연료비를 KEPCO의 2023년 원가에서 빼 달라는 요구도 받아들이지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: 전기 LTAR 프로그램의 특정성",
+      "position": "상무부는 GOK가 낸 산업용 전기 소비 자료를 근거로 철강 산업이 불균형하게 큰 혜택을 받았다고 보아 section 771(5A)(D)(iii)(III)의 de facto 특정성을 유지했다. 응답 기업이 인용한 CIT의 Hyundai Steel I, Hyundai Steel II, POSCO 판결은 소송이 진행 중이라 확정되지 않았다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: KAU 제공이 재정적 기여인지",
+      "position": "상무부는 10 percent 추가 무상 KAU 할당이 원래 GOK가 받았을 세입을 포기한 것으로서 section 771(5)(D)(ii)의 재정적 기여라는 판단을 유지했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 5: KAU 제공이 상계 가능한 혜택을 주는지",
+      "position": "상무부는 DSM과 Hyundai Steel이 추가 KAU를 취득할 필요가 없어진 만큼 19 CFR 351.503(b)(2)의 혜택이 있다고 판단했다. 제도가 기업에 지우는 부담은 혜택 판단에서 고려하지 않는다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 6: K-ETS 프로그램의 특정성",
+      "position": "상무부는 international trade intensity와 production cost 기준이 수평적으로 적용되지 않아 무역·배출 집약 업종에 유리하므로 section 771(5A)(D)(i)의 de jure 특정성이 있다고 판단했다. CIT가 2025년 1월 16일 2019년 재심의 환송 재결정을 지지했다는 점을 들었다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 7: Article 57-2가 상계 가능한 보조금인지",
+      "position": "상무부는 RSLTA Article 57-2의 취득세 감면이 포기된 세입이고 혜택을 주며 section 771(5A)(D)(iii)(I)에 따라 사실상 특정적이라는 판단을 유지했다. 이중과세 방지 목적이라는 GOK와 DSM의 주장은 프로그램이 없었다면 DSM이 세금을 더 냈을 것이라는 점을 바꾸지 못한다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 8: Hyundai IFC의 보조금을 Hyundai Steel에 귀속할 수 있는지",
+      "position": "상무부는 19 CFR 351.525(b)(6)(iv)의 기준이 투입재가 실제로 쓰였는지가 아니라 하류 제품 생산에 쓰일 수 있는지라고 보고 귀속을 유지했다. 검증에서 Hyundai Steel이 Hyundai IFC에서 산 투입재로 대상 물품을 만들 수 있음을 확인했고, Kaptan Demir 사건의 부산물 스크랩과는 사실관계가 다르다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 9: Hyundai Steel의 KEXIM Export Growth Loan 벤치마크 금리를 수정할지",
+      "position": "상무부는 벤치마크 선정에 오류가 없다고 보고 계산을 바꾸지 않았다. 19 CFR 351.505(a)(2)(iii)에 따라 정부 대출 조건이 정해진 해나 그 직전에 체결된 비교 가능한 상업 대출을 써야 하며, 여러 해 뒤에 받은 대출은 벤치마크로 쓸 수 없다고 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 10: Carbon-Neutral Facilities Grant 프로그램이 상계 대상인지",
+      "position": "상무부는 이 프로그램이 K-ETS 대상 기업 등으로 법률상 한정되어 de jure 특정성이 있다고 판단했다. 보조금이 대상 물품을 만들지 않는 공장에 쓰였다는 DSM의 주장도 받아들이지 않고 상계를 유지했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 11: ITIPA에 따른 R&D 보조금이 상계 대상인지",
+      "position": "상무부는 DSM의 Low Carbon Emission Electric Arc Furnace Project 등 3개 과제 보조금을 계속 상계했다. 자금은 대체 가능하므로 보조금을 공장이나 시설 단위로 연계하지 않으며, 연계 여부는 교부 시점의 목적으로 판단한다고 했다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    {
+      "name": "Provision of Electricity for LTAR",
+      "rate": "1.03%",
+      "note": "DSM 1.03%, Hyundai Steel 0.89%. Comment 1~3에서 다투었으나 율은 예비 결과와 같다."
+    },
+    {
+      "name": "Restriction of Special Local Taxation Act (RSLTA) Article 57-2: Reduction or Exemption for Merger and Split-Off of Enterprises",
+      "rate": "0.74%",
+      "note": "DSM의 율이다. 분할에 따른 취득세 감면이며 Comment 7에서 다투었으나 유지했다."
+    },
+    {
+      "name": "Electricity Discounts under Trading of Demand Response Resources Program",
+      "rate": "0.23%",
+      "note": "DSM 0.23%, Hyundai Steel 0.08%."
+    },
+    {
+      "name": "Provision of K-ETS Permits",
+      "rate": "0.19%",
+      "note": "Hyundai Steel 0.19%, DSM 0.03%. Comment 4~6에서 다투었으나 유지했다."
+    },
+    {
+      "name": "Electricity Discounts for Energy Storage System",
+      "rate": "0.09%",
+      "note": "DSM 0.09%, Hyundai Steel은 Not Measurable."
+    },
+    {
+      "name": "KEXIM Export Growth Loans",
+      "rate": "0.06%",
+      "note": "Hyundai Steel의 율이다. Comment 9에서 벤치마크를 다투었으나 유지했다."
+    },
+    {
+      "name": "Carbon-Neutral Facilities Grants",
+      "rate": "0.06%",
+      "note": "DSM의 율이다. Comment 10에서 다투었으나 유지했다."
+    },
+    {
+      "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act",
+      "rate": "0.03%",
+      "note": "Hyundai Steel 0.03%, DSM은 Not Measurable."
+    },
+    {
+      "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(3): Tax Credit for Research and Human Resources Development",
+      "rate": "0.02%",
+      "note": "Hyundai Steel 0.02%, DSM은 Not Measurable."
+    },
+    {
+      "name": "RSTA Article 24: Consolidated Investment Tax Credit",
+      "rate": "0.02%",
+      "note": "Hyundai Steel 0.02%, DSM 0.01%."
+    },
+    {
+      "name": "KEXIM Import Financing",
+      "rate": "0.01%",
+      "note": "DSM의 율이다."
+    },
+    {
+      "name": "R&D Grants under the ITIPA",
+      "rate": "0.01%",
+      "note": "DSM 0.01%, Hyundai Steel 0.01%. Comment 11에서 다투었으나 유지했다."
+    },
+    {
+      "name": "Grants for Installation of a Charging Station for Hydrogen Fuel Cell Vehicles",
+      "rate": "0.01%",
+      "note": "Hyundai Steel의 율이다."
+    }
+  ],
+  "changes": "DSM의 계산은 예비 결과와 같다. Hyundai Steel은 검증에서 받아들인 minor correction에 따라 심사 기간의 총 수출 매출액(분모)을 고쳤다.",
+  "notes": [
+    "상무부는 2025년 7월 21일부터 24일까지 Hyundai Steel의 질문서 답변을 검증했고, 2025년 9월 4일 공청회를 열었다.",
+    "RSTA Article 29-7: Tax Credit for Enterprises Increasing Jobs는 상계 대상이 아니라는 예비 판단을 유지했다.",
+    "메모는 프로그램별 율만 적고 DSM과 Hyundai Steel의 총 보조금율은 적지 않았다. 연방정부 셧다운으로 기한이 47일 정지되었다고 적었다."
+  ]
+}

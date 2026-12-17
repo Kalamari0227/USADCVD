@@ -1,0 +1,35 @@
+{
+  "barcode": "4880462-02",
+  "summary": "CORE 상계관세 명령에 대한 상황변경재심(CCR)의 최종 결과 메모다. 쟁점은 Dongkuk Coated Metal Co., Ltd (Dongkuk CM)이 명령에서 제외되었던 Dongkuk Steel Mill Co., Ltd. (Old Dongkuk Steel)의 승계인(successor-in-interest)인지 여부다. 상무부는 4개 쟁점에 대한 의견을 검토한 뒤 Dongkuk CM은 승계인이 아니라는 예비 판단을 유지했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk CM과 Old Dongkuk Steel의 승계 여부만 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Dongkuk CM 생산품에 대해 현금예치 개시일을 정하고 예치율을 지정할지",
+      "position": "Nucor가 요청한 2023년 6월 1일 소급 예치 지시는 받아들이지 않았고, 예비 결과 공고일 이후 통관분부터 수입자가 상계관세 대상(type 03)으로 신고하도록 한 결정을 유지했다. 예치율은 수출자나 생산자에게 자체 율이 있으면 그 율, 없으면 원조사의 all-others rate라고 명확히 했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: 명령에서 제외된 기업의 승계 판단 기준을 명확히 제시했는지",
+      "position": "Pasta from Türkiye에서 정립한 CVD CCR의 기존 관행을 따랐다고 보았다. 기준은 구조 변경이 보조 수준에 영향을 줄 수 있어 새 회사가 종전 회사와 essentially the same 보조 대상 실체가 아닌지 여부이며, 분할로 매출 분모가 달라지고 신설 지주회사 Dongkuk Holdings의 보조금이 연결 매출에 귀속될 수 있다는 점을 들었다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: 예비 결과가 실질적 증거로 뒷받침되는지",
+      "position": "Dongkuk CM의 주장을 받아들이지 않았다. Old Dongkuk Steel이 대상 물품을 만드는 회사와 그렇지 않은 회사로 나뉘어 종전 분모를 쓸 수 없고, 보조 수준 변화의 전면 분석은 CCR이 아니라 연례재심에서 할 일이라고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: CCR에 올바른 기준을 적용했는지",
+      "position": "원조사의 Union Steel과 Old Dongkuk Steel 교차소유 판단은 이 승계 분석과 무관하다고 보았다. 원조사에서 승계 판정이 있었다는 증거가 없고, 승계 분석은 교차소유 분석과 별개라는 이유로 분석을 바꾸지 않았다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "승계인이 아니라는 결론은 예비 결과와 같다. Dongkuk CM 관련 통관분에 적용할 현금예치율(수출자·생산자 자체 율, 없으면 all-others rate)을 새로 명확히 했다.",
+  "notes": [
+    "상무부는 CVD 명령에서 제외된 기업이 구조를 변경하면 그 기업이 CCR을 요청할 책임을 지며, 수입자는 상황 변경이 발생한 날부터 해당 물품을 상계관세 대상(type 03)으로 신고해야 한다고 고지했다.",
+    "Dongkuk CM에 대해서는 구조 변경 연도와 그 다음 해인 2023년, 2024년 연례재심이 개시되었고, 향후 연례재심에서 자체 예치율을 받을 수 있다고 했다.",
+    "이 메모에는 all-others rate의 수치가 적혀 있지 않다."
+  ]
+}

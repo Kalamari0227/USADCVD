@@ -1,0 +1,45 @@
+{
+  "barcode": "4958649-02",
+  "summary": "CORE 한국산 AD 명령의 2024-2025 행정심사 예비 결과 메모이다. 심사 기간(POR)은 2024년 7월 1일~2025년 6월 30일이다. 강제 응답자는 Dongkuk(Dongkuk Coated Metal Co., Ltd./Aju Steel Co., Ltd.)과 KG Dongbu Steel Co., Ltd.(Dongbu)이고, 비개별 조사 기업은 5개사이다. 상무부는 두 응답자 모두 NV 미만으로 판매했다고 예비 판정했고, 비용 기반 및 판매 기반 PMS를 인정해 내수 판매를 배제하고 CV로 NV를 산정했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. 개별 조사 대상인 Dongkuk과 Dongbu, 그리고 Hyundai의 자발적 응답자 요청을 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "응답자 선정과 Hyundai의 자발적 응답자 요청",
+      "position": "Hyundai가 보고 면제를 요청하려는 수입분을 제외한 뒤 수입 물량이 가장 큰 두 회사(Dongkuk, Dongbu)로 개별 조사를 한정했다. Hyundai의 자발적 응답자 요청은 예비 단계에서 받아들이지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Dongkuk Coated Metal과 Aju Steel의 단일 실체 취급",
+      "position": "기록상 증거가 두 회사의 collapsing을 뒷받침한다고 보아 단일 실체로 예비 판정했다. 근거 정보는 별도의 Affiliation and Collapsing Memorandum에 있다.",
+      "posco": false
+    },
+    {
+      "title": "Differential pricing 분석",
+      "position": "Marmen 판결에 따라 Cohen's d test를 중단하고 price difference test를 적용했다. Dongkuk은 미국 판매액의 92.38%, Dongbu는 97.99%가 테스트를 통과했으나 A-to-A와 A-to-T 사이에 의미 있는 차이가 없어 두 회사 모두 A-to-A 방식을 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "비용 기반 PMS (HRS·CRS 투입재 가격 왜곡)",
+      "position": "세계적 과잉설비와 중국산 HRS 덤핑으로 한국의 HRS·CRS 가격이 왜곡됐다고 보아 비용 기반 PMS를 예비 인정하고 두 응답자의 COP를 상향 조정했다. 조정 기준으로는 Dongkuk이 낸 TDM 평균(HRS 637 USD/MT, CRS 838 USD/MT)이 아니라 SDI가 낸 SteelBenchmarker 미국 가격(HRS 838 USD/MT, CRS 1,073)을 채택했다.",
+      "posco": false
+    },
+    {
+      "title": "판매 기반 PMS와 내수 판매 배제",
+      "position": "투입재 가격 왜곡과 저가 중국산 CORE와의 경쟁으로 응답자들의 내수 CORE 가격이 왜곡되어 미국 가격과 적절히 비교할 수 없다고 보았다. 내수 판매를 통상적 거래 과정 밖으로 보아 배제하고 NV를 CV로 산정했으며, 그 결과 제품 비교와 LOT 조정은 하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "CV 이윤 및 판매비 산정 자료",
+      "position": "section 773(e)(2)(B)(iii)의 'any other reasonable method'에 따라 스웨덴 SSAB의 2025년 재무제표를 사용해 CV 이윤율 7.11%, 판매비율 3.33%를 산정했다. Dongbu가 주장한 International Steels Limited 등 다른 후보는 보조금, 적자, 왜곡된 시장 등을 이유로 배제했고, profit cap은 facts available로 SSAB 이윤을 그대로 썼다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 응답자들이 KTC 반덤핑 제소에서 스스로 한 진술(2024년과 2025년 HRS 가격 4.2%와 9.0% 하락, 내수 CORE 평균가격 4.0%와 8.1% 인하, 제조원가 미만 판매)을 PMS 인정의 근거로 사용했다.",
+    "이 메모에는 Dongkuk, Dongbu 및 비개별 조사 기업의 덤핑마진 수치가 나오지 않는다.",
+    "Dongbu의 CV 이윤 의견서는 기한을 넘긴 신규 사실정보가 포함되어 2026년 9월 2일 반려되었고, Dongbu는 9월 4일 이를 다시 제출했다."
+  ]
+}

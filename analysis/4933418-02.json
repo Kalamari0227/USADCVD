@@ -1,0 +1,71 @@
+{
+  "barcode": "4933418-02",
+  "summary": "CORE 상계관세 명령의 2023년(2023년 1월 1일~12월 31일) 연례재심 최종 결과 메모다. 의무 답변자는 Hyundai Steel Company와 KG Dongbu Steel Co., Ltd.이며, 상무부는 8개 쟁점에 대한 의견을 검토한 뒤 예비 결과의 보조금율 계산을 두 군데 바꿨다. KG Dongbu Steel의 1~3차 출자전환이 편익을 주었다고 판단을 뒤집었고, K-ETS와 전력 저가 공급(LTAR)의 상계 가능성은 유지했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Hyundai Steel과 KG Dongbu Steel을 개별 조사한 메모이며, POSCO는 K-ETS와 전력 판단의 근거 판례(POSCO v. United States) 인용으로만 등장한다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: KG Dongbu Steel의 출자전환이 편익을 주었는지",
+      "position": "Nucor의 주장을 받아들여 Dongbu Steel이 2015년 2월, 2016년 5월, 2018년 4월 출자전환 당시 unequityworthy였고 전환액 전액이 편익이며 KG Dongbu Steel에 이전되었다고 판단했다. 2019년 재심 환송 재결정에서 편익이 없다고 했으나 Federal Circuit 항소가 진행 중이라 확정되지 않았다고 보았고, 2019년 8월 4차 전환의 편익 판단도 유지했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: KEXIM Export Growth Loan의 벤치마크 금리가 올바른지",
+      "position": "Hyundai Steel의 주장을 받아들이지 않고 계산을 바꾸지 않았다. 19 CFR 351.505(a)(2)(iii)는 정부 대출 조건이 정해진 해 또는 그 직전에 조건이 정해진 상업 대출을 쓰도록 하므로, 수년 뒤에 체결된 대출은 벤치마크가 될 수 없다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: K-ETS 배출권(KAU) 제공이 재정적 기여인지",
+      "position": "재정적 기여가 있다는 결론은 유지하되 근거를 바꿨다. 예비 결과의 revenue forgone(Section 771(5)(D)(ii)) 대신, 추가 10% KAU 할당이 금전적 가치가 있는 수단의 이전이므로 direct transfer of funds(Section 771(5)(D)(i))라고 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: KAU 제공이 상계 가능한 편익을 주는지",
+      "position": "편익이 있다는 판단을 유지했다. 19 CFR 351.503(c)(2)에 따라 규제 준수 비용이나 부담은 편익 측정에서 고려하지 않으며, 쓰지 않은 KAU도 팔거나 이월할 수 있는 자산이므로 실제 배출량과 무관하게 추가 10% 할당 전체가 편익이라고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 5: K-ETS 프로그램이 특정적인지",
+      "position": "추가 KAU 할당이 de jure specific(Section 771(5A)(D)(i))이라는 판단을 유지했다. 무역집약도와 생산비용 기준은 수평적으로 적용되는 중립적 기준이 아니고 철강을 포함한 일부 업종군에 한정된다고 보았으며, CIT가 이 판단을 지지했다고 밝혔다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 6: GOK의 전력 공급이 시장 원리에 부합했는지",
+      "position": "GOK의 주장을 받아들이지 않고 전력이 LTAR로 공급되어 편익이 있다는 판단을 유지했다. Tier 3 분석에서 KEPCO의 요금 종별 원가회수 자료상 심사 기간 중 어떤 산업용 요금도 원가와 적정 수익을 회수하지 못했다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 7: 전력 LTAR 편익 계산을 수정할지",
+      "position": "계산을 바꾸지 않았다. FCAC와 CERC는 요금 구조의 구성 요소이므로 편익 계산에 포함하고, 2021년·2022년 미회수 연료비도 KEPCO의 2023년 Total Comprehensive Cost에 반영되어 2023년 요금 결정 요소였으므로 2023년 원가 자료에서 제외하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 8: 전력 LTAR 프로그램이 특정적인지",
+      "position": "de facto specific(Section 771(5A)(D)(iii)(III))이라는 판단을 유지했다. GOK가 제출한 산업용 전력 소비 자료상 철강 산업이 불균형적으로 큰 몫의 보조금을 받았다고 보았고, 널리 쓰이는 프로그램은 특정적일 수 없다는 주장을 받아들이지 않았다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    { "name": "KG Dongbu Steel’s Debt Restructuring", "rate": "4.62%", "note": "KG Dongbu Steel 기준. 재조정 대출 2.07%와 출자전환 2.55%의 합." },
+    { "name": "Provision of Electricity for LTAR", "rate": "0.87%", "note": "Hyundai Steel 0.87%, KG Dongbu Steel 0.46%. 예비 결과와 같다." },
+    { "name": "Provision of K-ETS Permits", "rate": "0.18%", "note": "Hyundai Steel 0.18%, KG Dongbu Steel 0.01%. 율은 예비 결과와 같다." },
+    { "name": "Electricity Discounts Under Trading of Demand Response Resources Program", "rate": "0.08%", "note": "Hyundai Steel 0.08%, KG Dongbu Steel 0.05%." },
+    { "name": "Carbon-Neutral Facilities Grants", "rate": "0.07%", "note": "KG Dongbu Steel 기준." },
+    { "name": "KEXIM Export Growth Loan", "rate": "0.06%", "note": "Hyundai Steel 기준. Comment 2에서 벤치마크 유지." },
+    { "name": "KEXIM Import Financing", "rate": "0.03%", "note": "KG Dongbu Steel 기준. 실사에서 보고된 달러화 벤치마크 정정을 반영했다." },
+    { "name": "Quota Tariff Duty Import Duty Exemptions Under Article 71 of the Customs Act", "rate": "0.03%", "note": "Hyundai Steel 기준." },
+    { "name": "Discount of Electricity Fee for Energy Storage System", "rate": "0.03%", "note": "KG Dongbu Steel 기준. Hyundai Steel은 측정 가능한 편익 없음." },
+    { "name": "Smart Eco-Factory Construction", "rate": "0.03%", "note": "KG Dongbu Steel 기준." },
+    { "name": "Restriction of Special Tax Act (RSTA) Revised Article 24: Tax Credit for Integrated Investment", "rate": "0.02%", "note": "Hyundai Steel 기준." },
+    { "name": "RSTA Article 10(1)(3): Tax Reduction for Research and Human Resources Development", "rate": "0.02%", "note": "Hyundai Steel 기준." },
+    { "name": "R&D Grants Provided Under the Industrial Technology Innovation Promotion Act", "rate": "0.01%", "note": "Hyundai Steel 0.01%, KG Dongbu Steel 0.01%." },
+    { "name": "Korea Development Bank (KDB) and Industrial Base Fund Short-Term Discounted Loans for Export Receivables", "rate": "0.01%", "note": "KG Dongbu Steel 기준." },
+    { "name": "Grant for Installation of a Charging Station for Hydrogen Fuel Cell Vehicles", "rate": "0.01%", "note": "Hyundai Steel 기준." }
+  ],
+  "changes": "KG Dongbu Steel의 1~3차 출자전환이 편익을 주지 않았다는 예비 판단을 뒤집어 Debt Restructuring 율이 4.62%가 되었고, 실사에서 보고된 달러화 벤치마크 정정을 반영해 KEXIM Import Financing 율이 바뀌었다. K-ETS는 재정적 기여의 근거를 revenue forgone에서 direct transfer of funds로 바꿨으나 율은 그대로다.",
+  "notes": [
+    "상무부는 2026년 3월 16일~18일 KG Dongbu Steel에 대해 실사를 했고, 2026년 5월 28일 공청회를 열었다.",
+    "K-ETS와 전력 판단에서 상무부는 CIT의 POSCO v. United States(POSCO II, POSCO III), Hyundai Steel I 판결과 Federal Circuit의 POSCO I 판결을 근거로 인용했다.",
+    "상계 대상 프로그램은 17개이며 programs에는 율이 높은 15개만 실었다(0.01%인 Artificial Intelligence (AI) Voucher Support와 LNG Usage Reduction 제외). 회사별 총 보조금율은 이 메모에 적혀 있지 않다."
+  ]
+}

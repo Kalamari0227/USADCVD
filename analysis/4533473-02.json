@@ -1,0 +1,42 @@
+{
+  "barcode": "4533473-02",
+  "summary": "Stainless Steel Sheet and Strip in Coils 반덤핑 2022-2023 행정재심(2022.7.1~2023.6.30)의 예비 결과 결정 메모이다. 재심은 10개 생산자·수출자를 대상으로 개시되었고 유일한 의무 조사 대상은 Korinox Co., Ltd.이다. Korinox가 질문서에 답하지 않아 상무부는 adverse facts available(AFA)로 58.79 percent를 부여했고, POR 중 수입 실적이 없는 나머지 9개사에 대해서는 재심을 철회했다.",
+  "posco": "POSCO는 개별 조사 대상이 아니다. Pohang Iron & Steel Co., Ltd. (POSCO)와 POSCO International Corp.는 POR 중 대상 물품의 수입신고가 없어 재심이 철회된 9개사에 포함되었고, 메모는 POSCO의 마진을 적지 않았다.",
+  "rates": [
+    { "company": "Korinox Co., Ltd.", "rate": "58.79%", "kind": "덤핑마진" }
+  ],
+  "issues": [
+    {
+      "title": "수입 실적이 없는 9개사에 대한 재심 일부 철회",
+      "position": "상무부는 19 CFR 351.213(d)(3)에 따라 POR 중 청산이 유보된 심사 대상 수입신고가 없는 DK Corporation, Dongbu Steel, Dongkuk Steel Mill, Hyundai Steel Company, KG Dongbusteel, POSCO, POSCO International Corp., Taihan Electric Wire, Topco Global에 대한 재심을 철회했다. 2024년 1월 16일 철회 의향 통지에 의견을 낸 당사자는 없었다.",
+      "posco": true
+    },
+    {
+      "title": "조사 대상 선정",
+      "position": "상무부는 CBP 수입 자료를 공개했고 조사 대상 선정에 대한 의견은 없었다. POR 중 수입 실적이 있는 회사가 Korinox뿐이어서 2023년 10월 10일 Korinox에 AD 질문서를 보냈다.",
+      "posco": false
+    },
+    {
+      "title": "Korinox에 대한 facts available 적용",
+      "position": "Korinox는 질문서를 2023년 10월 13일 수령한 것으로 확인되었으나 답변하지 않았다. 상무부는 sections 776(a)와 (b)에 따라 facts available 사용이 적절하다고 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "불리한 추론(adverse inference)의 적용",
+      "position": "상무부는 Korinox가 질문서에 답하지 않고 재심에 참여하지 않아 최선을 다해 협조하지 않았다고 예비 판단하고 section 776(b)에 따라 불리한 추론을 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "AFA 율의 선택과 corroboration",
+      "position": "상무부는 청원서상 최고 덤핑마진이자 원조사에서 AFA로 부여된 58.79 percent를 택했다. 이 율은 이 절차의 이전 segment에서 적용된 마진이므로 section 776(c)(2)에 따라 corroboration이 필요 없다고 했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "재심 요청은 petitioners(Outokumpu Stainless USA, LLC와 North American Stainless)만 했고, petitioners는 2024년 2월 15일 Korinox에 AFA 율을 적용하라는 의견을 냈다.",
+    "Inchon Iron & Steel Co., Ltd.에 대한 재심 요청도 있었으나 Hyundai Steel Company가 INI Steel Company(구 Inchon)의 승계인이어서 개시 공고에 포함되지 않았다.",
+    "58.79 percent는 이 절차의 모든 segment에서 어느 조사 대상에게든 결정된 율 가운데 가장 높은 율이라고 메모가 적었다."
+  ]
+}

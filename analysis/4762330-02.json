@@ -1,0 +1,50 @@
+{
+  "barcode": "4762330-02",
+  "summary": "CTL plate 반덤핑 명령의 2023-2024 연례재심(POR 2023.2.1~2024.1.31) 예비 결과 메모이다. 심사 대상 6개 생산·수출자 가운데 Dongkuk Steel Mill Co., Ltd.와 Hyundai Steel Company를 개별 조사 대상으로 선정했다. 상무부는 심사 대상 기업이 POR 중 정상가격 미만으로 판매하지 않았다고 예비 판정했고, 심사 요청이 철회된 4개사는 심사를 철회했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. Dongkuk과 Hyundai Steel 두 개별 조사 대상과, 심사가 철회된 Ajin Industrial, Daeik Eng, Ohsung, Samjin Lnd를 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정과 일부 심사 철회",
+      "position": "상무부는 CBP 수입 자료를 근거로 2024년 6월 21일 Dongkuk과 Hyundai Steel을 선정했다. 미국 측 이해관계자가 90일 기한 안에 Ajin Industrial Co., Ltd., Daeik Eng Co., Ltd., Ohsung Co., Ltd., Samjin Lnd Co., Ltd.에 대한 심사 요청을 철회해 이 4개사는 심사를 철회했다.",
+      "posco": false
+    },
+    {
+      "title": "Differential pricing analysis와 비교 방식",
+      "position": "Cohen’s d test를 통과한 미국 판매액 비율이 Dongkuk 79.22 percent, Hyundai Steel 80.27 percent로 가격 차이의 패턴이 확인됐다. 그러나 A-A 방식과 모든 미국 판매에 A-T를 적용한 방식 사이에 의미 있는 차이가 없어 두 회사 모두 A-A 방식을 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "판매일(Date of Sale)",
+      "position": "Dongkuk은 내수와 미국 판매 모두 선적일을 판매일로 정했다. Hyundai Steel은 내수 판매는 tax invoice 발행일과 선적일 중 빠른 날, 미국 판매는 sales invoice 발행일과 선적일 중 빠른 날을 판매일로 정했다.",
+      "posco": false
+    },
+    {
+      "title": "Level of Trade와 CEP offset",
+      "position": "Dongkuk은 내수 판매 단계의 판매 활동이 CEP 단계보다 훨씬 많아 내수 LOT가 더 진전된 유통 단계라고 보고 CEP offset을 인정했다. Hyundai Steel은 단위당 강도 분석 결과 내수 LOT가 CEP LOT보다 진전된 단계가 아니라고 보아 CEP offset을 인정하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "특수관계자 거래와 arm’s-length test",
+      "position": "특수관계 고객에 대한 내수 판매가격이 비특수관계 고객 가격의 평균 98~102 percent 범위에 들지 않으면 arm’s-length가 아니라고 보고, 두 회사의 해당 판매를 통상적 거래 과정 밖의 판매로 제외했다. 계열사가 제공한 운송·보관·보험 등 일부 용역은 arm’s-length 가격으로 제공됐다고 예비 판정했다.",
+      "posco": false
+    },
+    {
+      "title": "Overrun 판매 제외",
+      "position": "두 회사의 overrun 판매는 물량과 판매 수량이 상대적으로 적고 가격과 이익 수준이 달라 통상적 거래 과정에서 이루어진 것이 아니라고 보고 마진 계산에서 제외했다.",
+      "posco": false
+    },
+    {
+      "title": "생산원가와 원가 미만 판매",
+      "position": "분기별 원가 방식은 필요하지 않다고 보고 연간 원가를 썼으며, Dongkuk이 특수관계자에게서 산 slab은 COP, 시장가격, 이전가격 중 높은 값으로 제조원가를 조정했다. 일부 제품에서 내수 판매의 20 percent 이상이 COP 미만이어서 해당 판매를 제외하고 나머지 판매로 NV를 산정했다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "메모는 기업별 덤핑마진 수치를 적지 않았고, 심사 대상 기업이 정상가격 미만으로 판매하지 않았다고만 적었다.",
+    "상무부는 2024년 12월 Dongkuk에 대해 판매 실사(sales verification)를 실시했다. Nucor는 2025년 3월 6일 예비 결과 전 의견을, Hyundai Steel은 3월 13일 반박 의견을 냈다.",
+    "두 회사 모두 내수 가격으로 NV를 산정했고 constructed value는 쓰지 않았다."
+  ]
+}

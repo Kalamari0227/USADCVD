@@ -1,0 +1,25 @@
+{
+  "barcode": "4793780-01",
+  "summary": "CTL plate 반덤핑 명령의 2006-2007 연례재심(POR 2006.2.1~2007.1.31) 최종 결과 메모이다. 의견을 낸 당사자는 피조사 기업 Dongkuk Steel Mill Co., Ltd.(DSM)와 미국 생산자 Nucor뿐이다. 상무부는 제품 매칭 프로그램 오류를 인정해 고쳤고, 음(-)의 마진으로 양(+)의 마진을 상쇄해 달라는 주장은 받아들이지 않았다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. DSM이 낸 case brief와 Nucor의 rebuttal brief만 다룬다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "제품 매칭(Product Matching)",
+      "position": "상무부는 예비 결과의 계산 프로그램을 다시 살펴본 결과 product-specification 필드에 관한 프로그래밍 오류 때문에 미국 판매가 덜 유사하거나 시기가 덜 가까운 내수 판매와 짝지어진 사례가 있었다고 인정했다. 최종 결과 계산에서 이 오류를 수정했다.",
+      "posco": false
+    },
+    {
+      "title": "음(-)의 마진으로 양(+)의 마진 상쇄(zeroing)",
+      "position": "상무부는 section 771(35)(A)의 dumping margin 정의상 정상가격이 수출가격보다 클 때만 마진이 존재한다고 해석해 상쇄를 계속 허용하지 않았다. WTO 보고서는 URAA가 정한 절차로 이행되기 전에는 미국법상 효력이 없고, CAFC가 Timken, Corus I, Corus II, NSK에서 이 해석을 합리적이라고 인정했다는 이유를 들었다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "product-specification 필드 관련 프로그래밍 오류를 고쳐 제품 비교를 바로잡았다. 이와 별도로 ministerial error 하나를 정정했고 그 내용은 최종 결과 고시의 Changes Since the Preliminary Results 항목에 설명했다고 적었다.",
+  "notes": [
+    "메모는 최종 덤핑마진 수치를 적지 않았고, 마진은 Federal Register의 최종 결과 고시에 싣는다고만 했다.",
+    "제품 매칭 수정의 구체적 내용은 2008년 3월 14일자 Final Analysis Memorandum for DSM에 있다고 적었다.",
+    "상무부는 2006년 Zeroing Notice(71 FR 77722)로 조사 단계의 average-to-average 비교에서만 계산 방식을 바꿨고, 연례재심 등 다른 절차에는 적용하지 않았다고 밝혔다."
+  ]
+}

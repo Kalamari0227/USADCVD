@@ -1,0 +1,40 @@
+{
+  "barcode": "4512088-02",
+  "summary": "냉연강판(A-580-881) 반덤핑 2021-2022 연례재심(POR 2021.9.1~2022.8.31)의 최종 결과 Issues and Decision Memorandum이다. 개별 조사 대상은 Hyundai Steel Company와 POSCO/POSCO International Corporation이다. 상무부는 5개 Comment를 검토해 두 회사의 마진 계산을 일부 수정했다. 메모에는 최종 마진 수치가 적혀 있지 않다.",
+  "posco": "POSCO는 개별 조사 대상이다. 청원인이 지적한 POSCO 마진 계산의 사무적 오류 3건(정상가격 기준 가격 필드, 운임 수입 상한, 재고유지비 분류)을 상무부가 모두 받아들여 계산을 수정했다. POSCO는 case brief를 제출하지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "Comment 1: Hyundai의 내수 non-prime 제품 판매를 미국 prime 제품 판매와 비교한 문제",
+      "position": "청원인의 주장을 받아들였다. Hyundai가 미국에서는 non-prime 제품을 판매하지 않았으므로 최종 결과에서 Hyundai의 내수 non-prime 판매를 분석에서 제외했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 2: Hyundai에 분기별 원가 방식을 적용할지 여부",
+      "position": "Hyundai의 주장을 받아들이지 않았다. 내수와 미국 시장 판매량 상위 5개 CONNUM 대부분에서 분기별 TOTCOM의 고저 차이가 25%를 넘지 않았고, Hyundai가 누락됐다고 한 OTHDIRMAT는 TOTCOM에 이미 포함돼 있었다고 설명했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 3: Hyundai의 내수 및 미국 billing adjustment를 마진 계산에 포함할지 여부",
+      "position": "계속 제외했다. 제출된 샘플 서류로는 사후 가격 조정의 조건이 판매 시점에 정해졌거나 고객에게 알려졌다는 점이 입증되지 않아 Final Modification의 기준을 충족하지 못한다고 판단했다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 4: Hyundai의 수출보조금 상계분만큼 미국 가격을 올릴지 여부",
+      "position": "조정은 하되, 동시에 진행 중인 2021 CVD 재심이 아니라 가장 최근 완료된 2020 CVD 재심의 수출보조금율 0.04%를 적용했다. 가장 최근 완료된 절차의 요율을 쓰는 것이 상무부의 관행이라는 청원인의 주장을 받아들였다.",
+      "posco": false
+    },
+    {
+      "title": "Comment 5: POSCO 마진 계산의 ministerial error",
+      "position": "청원인의 주장을 받아들였다. 정상가격의 gross unit price를 운임 수입이 포함되지 않은 PROVALH 필드로 바꾸고, 운임 수입 상한에 창고비와 운임 수입 관련 billing adjustment를 포함했으며, INVCAR1U와 INVCAR2U 재고유지비를 CEP 판매에 대해 미국에서 발생한 비용으로 재분류했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "Hyundai는 내수 non-prime 판매가 분석에서 제외됐고 미국 가격에 수출보조금 상계 조정(0.04%)이 추가됐다. POSCO는 정상가격 기준 가격을 PROVALH로 바꾸고, 운임 수입 상한에 창고비와 운임 관련 billing adjustment를 포함했으며, INVCAR1U와 INVCAR2U를 미국에서 발생한 비용으로 재분류했다.",
+  "notes": [
+    "case brief는 Hyundai와 청원인(Steel Dynamics, Inc., Cleveland-Cliffs Inc.)만 제출했고 rebuttal brief는 청원인만 제출했다. Comment 5에 대해 다른 이해관계자의 의견은 없었다.",
+    "POSCO 관련 수정 3건은 모두 청원인이 예비 결과 계산의 오류로 제기한 것이며, 예비 결과에서는 운임 수입이 이중 계상됐다고 청원인이 주장했다.",
+    "Hyundai의 사후 billing adjustment는 조건이 판매 시점에 고객에게 알려졌다는 서류 증빙이 없다는 이유로 배제됐다."
+  ]
+}

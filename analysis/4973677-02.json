@@ -1,0 +1,50 @@
+{
+  "barcode": "4973677-02",
+  "summary": "냉연강판(A-580-881) 반덤핑 2024-2025 연례재심(POR 2024.9.1~2025.8.31)의 예비 결과 결정 메모이다. 심사 대상은 5개 생산·수출자이고 Hyundai Steel Company와 POSCO/POSCO International Corporation(PIC)이 개별 조사 대상으로 선정됐다. 상무부는 POR 중 대상 물품이 정상가격(NV) 미만으로 판매되지 않았다고 예비 판단했다. 메모에는 마진 수치가 적혀 있지 않다.",
+  "posco": "POSCO(POSCO/PIC 단일 응답자)는 개별 조사 대상이며, NV 미만 판매가 없었다는 예비 판단을 받았다. 미국 판매는 전부 CEP로 계산됐고, 차등가격 분석 결과 A-to-A 방식이 적용됐다. POSCO가 주장한 판매단계(LOT) 차이는 정량 자료가 뒷받침하지 못한다는 이유로 CEP offset이 인정되지 않았다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "개별 조사 대상 선정",
+      "position": "CBP 통관 자료를 근거로 2026년 2월 12일 Hyundai와 POSCO를 의무 응답자로 선정했다. POR 중 수입 실적이 없는 35개사에 대해서는 2026년 8월 일부 철회 의향을 통지했고 의견 제출은 없었다.",
+      "posco": true
+    },
+    {
+      "title": "차등가격 분석과 비교 방법",
+      "position": "Cohen's d test와 mixed method 사용을 중단하고 price difference test와 ratio test를 적용했다. POSCO는 미국 판매액의 97.33%, Hyundai는 94.81%가 price difference test를 통과했으나 A-to-A와 A-to-T 마진 사이에 의미 있는 차이가 없어 두 회사 모두 A-to-A 방식을 적용했다.",
+      "posco": true
+    },
+    {
+      "title": "판매일(date of sale)",
+      "position": "POSCO의 미국 판매와 POSCO 내수 판매는 보고된 판매일을 그대로 썼으나, PIC의 내수 판매는 보고된 날짜(청구일과 출하일 중 빠른 날) 대신 출하일을 판매일로 사용했다.",
+      "posco": true
+    },
+    {
+      "title": "미국 가격과 수출보조금 상계 조정",
+      "position": "Hyundai는 EP와 CEP, POSCO는 CEP를 기준으로 했다. Hyundai에는 2023 CVD 재심의 수출보조금율 0.06%만큼 미국 가격을 상향 조정했고, POSCO는 가장 최근 완료된 CVD 절차에서 수출보조금이 산정되지 않아 조정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: POSCO",
+      "position": "POSCO의 내수 3개 채널과 미국 2개 채널을 각각 단일 LOT로 봤다. POSCO가 낸 정량 지표(시장별 판매 건수로 배분한 간접판매비)는 판매 기능별 강도 차이를 입증하지 못한다고 보고 CEP offset과 LOT 조정을 모두 인정하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "판매단계(LOT)와 CEP offset: Hyundai",
+      "position": "Hyundai가 제출한 판매 기능 강도 자료(부서별 직원 수 등)를 신뢰할 수 없다고 보고 미국 판매 전체를 단일 LOT로 판단했으며, CEP offset과 LOT 조정을 인정하지 않았다.",
+      "posco": false
+    },
+    {
+      "title": "원가 산정 방식과 원가 조정",
+      "position": "두 회사 모두 분기별 제조원가 변동이 25%를 넘지 않아 분기별 원가 방식을 쓰지 않고 연평균 원가를 적용했다. POSCO는 보고한 COP·CV 자료를 그대로 썼고, Hyundai는 총제조원가와 일반관리비를 일부 조정했다.",
+      "posco": true
+    }
+  ],
+  "programs": [],
+  "changes": "",
+  "notes": [
+    "상무부는 2026년 11월 Hyundai의 판매 응답에 대해 검증을 실시했다. 메모에 POSCO 검증에 관한 언급은 없다.",
+    "차등가격 분석에서 Cohen's d test를 폐기한 근거로 Marmen III(Fed. Cir. 2025)를 들었고, price difference test를 지지한 2026년 CIT 판결들(Toyo Kohan 등)을 인용했다. 이해관계자는 이 분석 방법에 대해 의견을 낼 수 있다고 적었다.",
+    "POSCO의 내수 운임 수입은 관련 운임 비용(내륙운송비, 취급 수수료, 운송 서비스 수수료)을 한도로 상한을 두었다."
+  ]
+}

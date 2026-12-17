@@ -1,0 +1,102 @@
+{
+  "barcode": "4811405-01",
+  "summary": "CTL plate(후판) 상계관세 명령에 대한 expedited sunset review의 최종 결과 쟁점·결정 메모이며, 메모 자체의 작성일은 2005년 8월 1일이다. 상무부는 명령을 철회하면 POSCO를 제외한 모든 한국 생산자에 대해 상계 가능한 보조금이 계속되거나 재발할 가능성이 있다고 판단했다. 철회 시 예상되는 순 보조금율은 Dongkuk Steel Mill, Ltd.(DSM)와 All others 모두 2.36 percent로 정했다.",
+  "posco": "POSCO는 원조사에서 de minimis인 0.82 percent의 순 보조금율을 받아 명령에서 제외되었으므로 이 sunset review의 판단 대상이 아니다. 다만 POSCO가 더 이상 GOK의 통제를 받지 않는다는 다른 재심의 판단에 따라, POSCO’s dual pricing scheme 몫 0.90 percent를 원조사 율에서 뺐다.",
+  "rates": [
+    {
+      "company": "Dongkuk Steel Mill, Ltd.",
+      "rate": "2.36%",
+      "kind": "보조금율"
+    },
+    {
+      "company": "All others",
+      "rate": "2.36%",
+      "kind": "보조금율"
+    }
+  ],
+  "issues": [
+    {
+      "title": "보조금의 계속 또는 재발 가능성",
+      "position": "이 명령에 대한 행정재심이 한 번도 없었고 프로그램이 종료되었다는 증거도 없으며 GOK와 응답 측 이해관계자가 답변하지 않았다. 상무부는 원조사에서 조사한 여러 보조금의 혜택 흐름이 이번 sunset review 이후까지 이어진다고 보아 POSCO를 제외한 모든 한국 생산자에 대해 계속 또는 재발 가능성을 인정했다.",
+      "posco": false
+    },
+    {
+      "title": "철회 시 예상되는 순 보조금율",
+      "position": "국내 이해관계자는 원조사 율 3.26 percent를 그대로 쓰자고 했으나, 상무부는 다른 한국 명령의 재심에서 POSCO의 철강 투입재 LTAR 공급이 더 이상 상계 대상이 아니라고 판단한 점을 반영했다. 원조사 율에서 POSCO’s dual pricing scheme 몫 0.90 percent를 빼 2.36 percent로 정했다.",
+      "posco": true
+    },
+    {
+      "title": "보조금의 성격",
+      "position": "상무부는 Reserve for Export Loss와 Reserve for Overseas Market Development가 수출 실적을 조건으로 하므로 Subsidies Agreement Article 3.1(a)의 수출 보조금이라고 ITC에 알렸다. 나머지 프로그램은 Article 6 해당 여부를 계산하지 않고 프로그램 설명만 제공했다.",
+      "posco": false
+    }
+  ],
+  "programs": [
+    {
+      "name": "Reserve for Export Loss--Article 16 of the TERCL",
+      "rate": "-",
+      "note": "수출 계약 손실에 대비한 준비금. 수출 보조금으로 분류했다."
+    },
+    {
+      "name": "Reserve for Overseas Market Development - Article 17 of the TERCL",
+      "rate": "-",
+      "note": "해외시장 개척 준비금. 수출 보조금으로 분류했다."
+    },
+    {
+      "name": "Direction of Credit Loans Inconsistent with Commercial Considerations",
+      "rate": "-",
+      "note": "GOK가 금융기관의 대출을 통제하고 철강 부문이 저리 장기 신용을 불균형하게 많이 받았다."
+    },
+    {
+      "name": "Kwangyang Bay",
+      "rate": "-",
+      "note": "GOK의 기반시설 개발. POSCO가 지배적 이용자여서 POSCO에 대한 특정적 보조금으로 보았다."
+    },
+    {
+      "name": "Short-Term Export Financing",
+      "rate": "-",
+      "note": "비교 가능한 단기 상업 대출보다 낮은 금리의 무역금융이다."
+    },
+    {
+      "name": "Technical Development Reserve Funds Under Article 8 of TERCL",
+      "rate": "-",
+      "note": "자본재 산업에 더 큰 준비금을 허용한다. TERCL Article 8은 RSTA Article 9로 대체되었다."
+    },
+    {
+      "name": "Investment Tax Credits",
+      "rate": "-",
+      "note": "국산 설비 투자에 더 높은 세액공제를 주어 수입대체 보조금으로 보았다."
+    },
+    {
+      "name": "Electricity Discounts Under the Requested Load Adjustment Program",
+      "rate": "-",
+      "note": "KEPCO와 RLA 계약을 맺은 소수 고객에게만 전기요금을 할인했다."
+    },
+    {
+      "name": "Selective Depreciation Due to Revaluation of Assets",
+      "rate": "-",
+      "note": "TERCL Article 56-2에 따라 기업공개 시 자산 재평가 요건을 면제한다."
+    },
+    {
+      "name": "Exemption of Bond Requirement for Port Use at Asan Bay",
+      "rate": "-",
+      "note": "GOK가 POSCO의 항만 전용 사용에 대한 채권 매입 의무를 면제했고, 3년 무이자 대출과 같다고 보았다."
+    },
+    {
+      "name": "Price Discount Land Purchase at Asan Bay",
+      "rate": "-",
+      "note": "철강 회사가 Asan Bay 산업단지 토지를 할인받고 등록세, 교육세, 취득세를 면제받았다."
+    },
+    {
+      "name": "Research and Development Grants",
+      "rate": "-",
+      "note": "MOCIE를 통한 R&D 보조금. 철강에 특정적이라고 보았다."
+    }
+  ],
+  "changes": "",
+  "notes": [
+    "배치 파일의 제출일은 2025-08-18이지만 메모 본문은 2005년 8월 1일자이고 70 FR 45689(2005년 8월 8일)로 표시되어 있다. 2005년 sunset review 문서가 2025년에 ACCESS에 올라온 것이다.",
+    "메모는 프로그램별 율을 적지 않았고, 수치로는 원조사 율 3.26 percent, 차감한 0.90 percent, 결과 2.36 percent만 적었다.",
+    "원조사에서 상계 대상으로 본 14개 프로그램 가운데 POSCO’s Dual-Pricing Scheme은 더 이상 상계 대상이 아니라고 했고, Special Cases of Tax for Balanced Development Among Areas (TERCL Article 43)은 보조금 성격 설명에 나오지 않아 programs 목록에서 뺐다."
+  ]
+}

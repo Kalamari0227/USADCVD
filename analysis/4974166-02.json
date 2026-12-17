@@ -1,0 +1,66 @@
+{
+  "barcode": "4974166-02",
+  "summary": "열연강판(HRC) 상계관세 명령의 2024년(2024.1.1~12.31) 연례재심 예비 결과 메모이다. 개별 조사 대상은 Hyundai Steel과 POSCO이며, 상무부는 두 회사 모두 심사 기간 중 상계 가능한 보조금 혜택을 받았다고 예비 판단했다. 정지된 수입신고가 없는 13개사에 대한 재심은 철회했다. Provision of Electricity for LTAR 등 3개 프로그램은 예비 결과 이후 분석(post-preliminary analysis)으로 미뤘고, 메모는 전체 보조금율을 적지 않았다.",
+  "posco": "POSCO는 개별 조사 대상(mandatory respondent)이며, 상무부는 POSCO가 상계 가능한 보조금을 받았다고 예비 판단했다. POSCO Holdings, POSCO Future M, POSCO M-Tech, PNR, POSCO MS를 cross-owned 회사로 보고, 무역상사 POSCO International의 보조금은 100 percent 비율로 POSCO에 합산했다. 프로그램별로는 Electricity for MTAR 0.49%, K-ETS 0.21%, RSTA Article 24 0.16%가 가장 크다.",
+  "rates": [],
+  "issues": [
+    {
+      "title": "조사 대상 선정과 일부 철회",
+      "position": "CBP 수입 자료를 바탕으로 Hyundai Steel과 POSCO를 개별 조사 대상으로 선정했다. 심사 기간 중 정지된 수입신고가 없는 13개사는 재심을 철회했다.",
+      "posco": true
+    },
+    {
+      "title": "POSCO의 cross-ownership과 보조금 귀속",
+      "position": "POSCO Holdings는 모회사로서 19 CFR 351.525(b)(6)(iii)에 따라, POSCO Future M, POSCO M-Tech, PNR, POSCO MS는 POSCO 생산에 주로 쓰이는 투입재 공급사로서 cross-owned로 보았다. 투입재 공급사의 보조금은 각 공급사 매출과 POSCO의 하류 제품 매출을 합한 금액(내부거래 제외)에 귀속했다.",
+      "posco": true
+    },
+    {
+      "title": "무역상사 POSCO International 보조금의 합산",
+      "position": "POSCO International이 미국으로 들어간 POSCO산 대상 물품을 전량 수출했으므로 POSCO International에 계산된 보조금율에 100 percent 귀속 비율을 적용했다. 근거는 19 CFR 351.525(c)(2)이며 직전 재심과 같은 방식이다.",
+      "posco": true
+    },
+    {
+      "title": "Provision of Electricity for LTAR 등 판단 유보",
+      "position": "Provision of Electricity for LTAR, Purchase of Land from Government Entities, Long-Term Loans from the Korean Resources Corporation and the Korea National Oil Corporation은 예비 결과 이후 분석에서 다루기로 했다. 2026년 11월에 당사자들이 낸 전기 LTAR 관련 사전 의견도 그때 검토한다고 밝혔다.",
+      "posco": true
+    },
+    {
+      "title": "K-ETS 배출권 무상할당",
+      "position": "AAGEP에 따른 추가 10 percent 무상 KAU 할당은 특정 업종으로 명시적으로 한정되어 de jure specific하다고 보았다. 2024 이행연도 할당량의 10 percent에 응답 기업들의 민간 시장 KAU 거래 평균 단가를 곱해 혜택을 계산했고, POSCO는 0.21%, Hyundai Steel은 0.14%이다.",
+      "posco": true
+    },
+    {
+      "title": "Electricity for MTAR의 혜택 계산",
+      "position": "19 CFR 351.512(a)(3)에 따라 각 회사의 KEPCO 전기 구매 평균 단가를 월별 benchmark로 삼고, KPX에 판매한 실제 단가와의 차이에 판매량을 곱해 혜택을 계산했다. POSCO와 POSCO International을 합산한 POSCO의 율은 0.49%이고 Hyundai Steel은 0.005 percent 미만이라 합산하지 않았다.",
+      "posco": true
+    },
+    {
+      "title": "KEXIM 대출의 비대상 물품 연계 여부",
+      "position": "POSCO Future M의 건설 목적 장기 대출은 대출 신청·승인 서류상 대상 물품 생산과 무관한 시설 건설에 연계되어 있어 혜택 계산에서 뺐다. POSCO International 대출 등 나머지 대출은 비대상 물품에 연계되었다는 기록 증거가 없어 포함했고, OICP는 POSCO 0.04%이다.",
+      "posco": true
+    }
+  ],
+  "programs": [
+    { "name": "Electricity for More than Adequate Remuneration (MTAR)", "rate": "0.49%", "note": "POSCO와 POSCO International이 KPX에 판 자가발전 전기 대금에서 나온 혜택" },
+    { "name": "Provision of Korea Emissions Trading System (K-ETS) Permits", "rate": "0.21%", "note": "추가 10 percent 무상 KAU 할당, de jure specific" },
+    { "name": "RSTA Article 24: Tax Credit for Integrated Investment", "rate": "0.16%", "note": "POSCO, POSCO International, POSCO M-Tech 합산" },
+    { "name": "Quota Tariff Import Duty Exemptions under Article 71 of the Customs Act", "rate": "0.06%", "note": "POSCO, POSCO Future M, POSCO Holdings, POSCO International 합산" },
+    { "name": "R&D Grants under the ITIPA", "rate": "0.04%", "note": "상환 의무가 없는 부분은 보조금, 상환 가능성이 있는 부분은 무이자 대출로 계산" },
+    { "name": "Port Usage Fee Exemptions", "rate": "0.04%", "note": "POSCO의 항만 사용료 면제" },
+    { "name": "Korea Export-Import Bank Overseas Investment Credit Program (OICP)", "rate": "0.04%", "note": "POSCO Future M과 POSCO International 대출 합산, 건설 목적 대출은 제외" },
+    { "name": "Restriction of Special Local Taxation Act (RSLTA) Article 78: Reduction for Industrial Complexes, etc.", "rate": "0.03%", "note": "POSCO와 cross-owned 6개사 합산" },
+    { "name": "Demand Response Resources (DRR) Program", "rate": "0.02%", "note": "POSCO와 cross-owned 회사가 받은 지원금" },
+    { "name": "Restriction of Special Taxation Act (RSTA) Article 10(1)(1): Tax Credits for Research and Human Resources Development Expenses", "rate": "0.01%", "note": "POSCO와 POSCO Future M 합산" },
+    { "name": "RSTA Article 10(1)(2): Research, Supply, or Workforce Development Expense Tax Deduction for “Core Technologies”", "rate": "0.01%", "note": "POSCO와 POSCO Future M 합산" },
+    { "name": "Import Duty Exemptions Under Article 30 of the Free Trade Agreement Special Customs Act", "rate": "0.01%", "note": "de facto specific으로 예비 판단" },
+    { "name": "Subsidies for Construction and Operation of Workplace Nursery", "rate": "0.01%", "note": "POSCO, POSCO Future M, POSCO International 합산" },
+    { "name": "RSTA Article 10(1)(3): Tax Credit for Research and Human Resources Development", "rate": "0.005% 미만", "note": "POSCO 율은 측정 불가 수준이라 전체 율에 넣지 않음. Hyundai Steel은 0.02%" },
+    { "name": "KEXIM Export Growth Loans", "rate": "0.005% 미만", "note": "POSCO Future M 대출 기준, 전체 율에 넣지 않음. Hyundai Steel은 0.03%" }
+  ],
+  "changes": "",
+  "notes": [
+    "Provision of Electricity for LTAR, 정부 토지 매입, Korean Resources Corporation·Korea National Oil Corporation 장기 대출은 post-preliminary analysis로 미뤄져 이번 예비 프로그램별 율에 들어 있지 않다.",
+    "상계 가능으로 본 프로그램은 20개이며 위 목록은 POSCO 관련 15개만 담았다. 빠진 것은 Hyundai Steel만 율이 나온 RSTA Article 25(1)(6), 28-3, 122-4, 121-17(1)과 POSCO가 0.005 percent 미만인 Modal Shift Program이다.",
+    "Value Added Tax (VAT) Exemptions on Imported Goods는 혜택이 없다고 예비 판단했고, 측정 가능한 혜택이 없거나 사용하지 않은 프로그램 목록은 각 사의 preliminary calculation memorandum에 있다."
+  ]
+}

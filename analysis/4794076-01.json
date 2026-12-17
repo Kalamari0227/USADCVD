@@ -1,0 +1,32 @@
+{
+  "barcode": "4794076-01",
+  "summary": "CTL plate 반덤핑 명령의 2008-2009 연례재심(POR 2008.2.1~2009.1.31) 최종 결과 메모이다. 심사는 DSM, Daewoo International Corporation, Hyosung, Hyundai Mipo, JeongWoo에 대해 개시됐고, DSM은 요청 철회로 심사가 철회됐다. 상무부는 Q&V questionnaire에 기한 내 답하지 않은 Hyosung에 대해 AFA rate 32.70 percent를 최종 결과에서도 유지했다.",
+  "posco": "이 메모는 POSCO를 다루지 않는다. 쟁점은 모두 Hyosung Corporation에 대한 AFA 적용에 관한 것이고, Hyundai Mipo와 JeongWoo도 무응답 기업으로 언급된다.",
+  "rates": [
+    { "company": "Hyosung Corporation", "rate": "32.70%", "kind": "덤핑마진" }
+  ],
+  "issues": [
+    {
+      "title": "기한을 넘긴 답변의 수리 여부",
+      "position": "상무부는 Hyosung이 기한(2009년 5월 18일)을 넘겨 예비 결과 공표 뒤인 2009년 10월 1일에 팩스로 보낸 Q&V 답변을 거부한 결정을 유지했다. 기한 전에 서면으로 연장을 신청하지 않았고 규정된 제출 방식도 따르지 않았으며, 최선을 다해 협조하지 않았다고 보아 sections 776(a) and (b)에 따라 AFA rate 32.70 percent를 적용했다.",
+      "posco": false
+    },
+    {
+      "title": "CBP 자료에 근거한 심사 철회 여부",
+      "position": "상무부는 현행 관행상 CBP 자료만으로는 심사를 철회하지 않고, 당사자의 인증된 no-shipments 진술이 있어야 CBP 자료로 이를 확인한다고 밝혔다. Mushrooms from Chile는 철회해도 AFA와 같은 요율이 되는 특수한 경우였고, 이 건은 철회 시 0.98 percent, AFA 시 32.70 percent로 달라 구별된다고 보았다.",
+      "posco": false
+    },
+    {
+      "title": "새 사실 정보라는 주장",
+      "position": "상무부는 Hyosung의 최종 case brief에 있는 2009년 5월 26일자 답변 언급과 상무부가 답변을 받지 못했다는 표현은 이미 기록에 있는 내용이어서 부적법한 새 사실 정보가 아니라고 판단했다. 따라서 brief를 거부하지 않았고, 인증서가 없다는 점도 AFA 적용 사유로 삼지 않았다.",
+      "posco": false
+    }
+  ],
+  "programs": [],
+  "changes": "달라진 점은 없다. 예비 결과에서 Hyosung에 적용한 AFA rate 32.70 percent를 최종 결과에서도 그대로 유지했다.",
+  "notes": [
+    "Daewoo International Corporation은 기한 연장을 적시에 신청한 뒤 2009년 5월 20일 POR 중 선적이 없었다는 서한을 냈고, 상무부는 이를 Hyosung과 대비되는 사례로 들었다.",
+    "예비 결과에서는 Hyosung, Hyundai Mipo, JeongWoo 세 회사 모두에 AFA rate 32.70 percent를 적용했다. 메모는 세 회사의 최종 마진을 Federal Register에 싣는다고 했고, 최종 요율을 명시한 것은 Hyosung뿐이다.",
+    "상무부는 Hyosung의 case brief와 Nucor의 rebuttal brief를 새 사실 정보 포함을 이유로 두 차례(2010년 1월 6일, 1월 26일) 반려한 뒤 다시 제출받았다."
+  ]
+}
