@@ -60,7 +60,7 @@
   details.seg{border-top:1px solid var(--line)}
   details.seg>summary{padding:10px 16px 10px 26px;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
   details.seg>summary .st{font-weight:600}
-  .it{display:grid;grid-template-columns:96px 150px 1fr auto;gap:4px 12px;padding:8px 16px 8px 40px;border-top:1px dashed #edf0f5;align-items:start;cursor:pointer}
+  .it{display:grid;grid-template-columns:132px 170px 1fr auto;gap:4px 12px;padding:8px 16px 8px 40px;border-top:1px dashed #edf0f5;align-items:start;cursor:pointer}
   .it:hover{background:#fafcff}
   .it .ttl{line-height:1.4}
   .it .links a{margin-left:8px;white-space:nowrap}
@@ -291,7 +291,7 @@
           rows.map(r => {
             const ri = rateInfo(r);
             return '<div class="it' + (r.live ? ' live' : '') + '" data-id="' + esc(r.id) + '"><span class="nowrap">' + r.d + (r.d >= RECENT ? ' <span class="tag new">NEW</span>' : '') + '</span><span>' + kindTag(r) + '</span>' +
-              '<span class="ttl">' + (ri.has ? '<span class="rate">' + esc(ri.text) + '</span> · ' : (isMemo(r) || r.omni ? '<span class="muted">' + esc(ri.text) + '</span> · ' : '')) + esc(r.title) + '</span>' +
+              '<span class="ttl">' + (ri.has ? '<span class="rate">' + esc(ri.text) + '</span> · ' : ((isMemo(r) || r.omni) && ri.text !== '-' ? '<span class="muted">' + esc(ri.text) + '</span> · ' : '')) + esc(r.title) + '</span>' +
               '<span class="links">' + links(r) + '</span></div>' + (st.open.has(r.id) ? '<div class="itd">' + detail(r) + '</div>' : '');
           }).join('') + '</details>';
       }).join('');
