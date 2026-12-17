@@ -35,6 +35,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Sync public ACCESS decision memos
+        if: env.TEST_BARCODE == ''
+        id: access
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          set -o pipefail
+          args=()
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then args+=(--verify-pdf); fi
+          node access-public.mjs "${args[@]}" | tee access-summary.json
+          node -e "const j=require('./access-summary.json'); if(!j.ok||j.listed.length!==j.cases||j.pending)process.exit(1);console.log('### ACCESS: '+j.listed.length+' cases, '+j.matched+' matched, '+j.downloaded.length+' new PDFs'+(j.verifiedPdf?' · verified '+j.verifiedPdf:''))" >> "$GITHUB_STEP_SUMMARY"
       - name: Count memos waiting for analysis
         id: todo
         run: echo "n=$(node analyze.mjs --count)" >> "$GITHUB_OUTPUT"
@@ -47,7 +58,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
-        run: node analyze.mjs --max 5
+        id: analysis
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node analyze.mjs --max 5 | tee analysis-summary.json
+          node -e "const j=require('./analysis-summary.json'); if(!j.ok||j.errors.length||j.skipped||(!j.test&&!j.analysed.length))process.exit(1)"
       - name: Build page from Federal Register data
         if: env.TEST_BARCODE == ''
         run: |
@@ -59,10 +75,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html data.json cases.json analysis
+          if [[ "${{ steps.access.outcome }}" == success ]]; then git add access.json memos; fi
           if git diff --cached --quiet; then
             echo "Nothing changed"
           else
             git commit -m "Update data $(date -u +%F)"
-            git pull --rebase
             git push
           fi
+      - name: Check collection and analysis results
+        if: always() && (steps.access.outcome == 'failure' || steps.analysis.outcome == 'failure')
+        run: |
+          echo '::error::ACCESS sync or memo analysis incomplete. See step details. Existing documents retained.'
+          exit 1
