@@ -1,0 +1,40 @@
+name: Update AD/CVD data
+
+on:
+  schedule:
+    # 22:30 UTC Mon-Fri = 07:30 KST Tue-Sat, after the day's Federal Register is out
+    - cron: '30 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build page from Federal Register data
+        run: |
+          node update.mjs > build-summary.json
+          node -e "const j=require('./build-summary.json');console.log(JSON.stringify({ok:j.ok,total:j.total,productNotices:j.productNotices,memos:j.memos,memosAnalysed:j.memosAnalysed,added:j.added,errors:j.errors},null,1));if(!j.ok)process.exit(1)"
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html data.json cases.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+          else
+            git commit -m "Update data $(date -u +%F)"
+            git pull --rebase
+            git push
+          fi
