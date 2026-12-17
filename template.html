@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POSCO 철강제품 미국 AD/CVD 추적</title>
+<style>
+  :root{--navy:#0d2a4d;--blue:#2d6cdf;--line:#e3e8ef;--bg:#f6f8fb;--muted:#667085;--red:#c0392b;--green:#1e7f4f;--purple:#6b3fa0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:#1d2939;font-size:14px}
+  header{background:var(--navy);color:#fff;padding:20px 28px}
+  header h1{margin:0 0 6px;font-size:20px}
+  header p{margin:0;color:#c9d6ea;font-size:13px}
+  header a{color:#cfe0ff}
+  .status{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:12.5px;color:#dbe6f7}
+  .status button{background:#fff;color:var(--navy);border:0;border-radius:6px;padding:4px 10px;font-size:12.5px;cursor:pointer}
+  main{padding:18px 28px 40px;max-width:1320px;margin:0 auto}
+  h2{font-size:16px;margin:22px 0 10px}
+  .warn{background:#fff4e5;border:1px solid #f5c98b;color:#8a4b00;border-radius:8px;padding:10px 14px;margin-top:4px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer}
+  .card:hover{border-color:#b9c7dc}
+  .card h3{margin:0 0 2px;font-size:15px}
+  .card .code{color:var(--muted);font-size:12px;margin-bottom:8px}
+  .card ul{margin:0;padding:0;list-style:none}
+  .card li{margin:5px 0;line-height:1.45}
+  .card .foot{color:var(--muted);font-size:12px;margin-top:8px}
+  .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:#eaf1fd;color:var(--blue);margin-right:4px;white-space:nowrap}
+  .tag.red{background:#fdecea;color:var(--red)}
+  .tag.green{background:#e7f6ee;color:var(--green)}
+  .tag.gray{background:#eef1f5;color:#475467}
+  .tag.new{background:#fff1c2;color:#8a5a00}
+  .tag.memo{background:#f1e9fb;color:var(--purple)}
+  .rate{font-weight:600;color:#101828}
+  .muted{color:#98a2b3}
+  .filters{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;z-index:2}
+  .chips{width:100%}
+  .chips button,.views button{border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:999px;cursor:pointer;margin:2px;font-size:13px}
+  .chips button.on,.views button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .views{display:flex;gap:2px;align-items:center}
+  input[type=search]{flex:1;min-width:240px;padding:8px 12px;border:1px solid #cfd7e3;border-radius:8px;font-size:14px}
+  select{padding:7px 8px;border:1px solid #cfd7e3;border-radius:8px;font-size:13px}
+  label.chk{font-size:13px;color:#344054;display:flex;align-items:center;gap:4px}
+  .count{color:var(--muted);font-size:13px;margin:12px 2px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .count button{border:1px solid #cfd7e3;background:#fff;border-radius:6px;padding:4px 10px;font-size:12.5px;cursor:pointer}
+  table.list{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+  table.list th,table.list td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  table.list th{background:#f0f4f9;font-size:12px;color:#475467}
+  tr.row{cursor:pointer}
+  tr.row:hover{background:#fafcff}
+  tr.live,.it.live{background:#fffbea}
+  tr.detail td,.itd{background:#f8fafc;line-height:1.6;font-size:13px}
+  td.title{max-width:480px;line-height:1.4}
+  .nowrap{white-space:nowrap}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .note{color:var(--muted);font-size:12px;margin-top:14px;line-height:1.7}
+  .empty{padding:28px;text-align:center;color:var(--muted)}
+  details.case{background:#fff;border:1px solid var(--line);border-radius:10px;margin:10px 0;overflow:hidden}
+  details.case>summary{padding:12px 16px;cursor:pointer;font-size:15px;font-weight:600;background:#f0f4f9;list-style-position:inside}
+  details.case>summary .sub{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:8px}
+  details.seg{border-top:1px solid var(--line)}
+  details.seg>summary{padding:10px 16px 10px 26px;cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+  details.seg>summary .st{font-weight:600}
+  .it{display:grid;grid-template-columns:96px 150px 1fr auto;gap:4px 12px;padding:8px 16px 8px 40px;border-top:1px dashed #edf0f5;align-items:start;cursor:pointer}
+  .it:hover{background:#fafcff}
+  .it .ttl{line-height:1.4}
+  .it .links a{margin-left:8px;white-space:nowrap}
+  .itd{padding:12px 16px 14px 40px;border-top:1px dashed #edf0f5}
+  .blk{margin:0 0 12px}
+  .blk:last-child{margin-bottom:0}
+  ol.iss,ul.iss{margin:6px 0 0;padding-left:20px}
+  ol.iss li,ul.iss li{margin:6px 0}
+  table.mini{border-collapse:collapse;margin-top:6px;background:#fff}
+  table.mini th,table.mini td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top;font-size:12.5px}
+  table.mini th{background:#f0f4f9}
+  @media(max-width:760px){.it{grid-template-columns:90px 1fr}.it .links{grid-column:1/-1}}
+</style></head>
+<body>
+<header>
+  <h1>POSCO 판매 철강제품 미국 AD/CVD 추적</h1>
+  <p>미 상무부(ITA)·ITC의 Federal Register 공고와 ACCESS 결정 메모를 사건번호와 심사 기간(POR)별로 모았어요. <a id="repoLink" target="_blank" rel="noopener">GitHub</a></p>
+  <div class="status"><span id="gen"></span><span id="live"></span><button id="recheck" type="button">지금 다시 확인</button></div>
+</header>
+<main>
+  <div id="stale" class="warn" hidden></div>
+  <h2>품목별 현황</h2>
+  <div class="cards" id="cards"></div>
+  <h2 id="searchTitle">사건·POR별 보기와 검색</h2>
+  <div class="filters">
+    <div class="views"><button type="button" id="vCase" class="on">사건·POR별</button><button type="button" id="vList">전체 목록</button></div>
+    <input type="search" id="q" placeholder="검색어 (예: 열연 2024, 전기요금, 우회, A-580-878, 포스코)">
+    <select id="type"><option value="">구분 전체</option><option value="AD">반덤핑(AD)</option><option value="CVD">상계관세(CVD)</option><option value="ITC">ITC</option></select>
+    <select id="kind"></select>
+    <select id="year"></select>
+    <select id="sort"><option value="desc">최신순</option><option value="asc">오래된순</option></select>
+    <label class="chk"><input type="checkbox" id="rateOnly"> POSCO 세율 있는 공고만</label>
+    <label class="chk"><input type="checkbox" id="memoOnly"> 결정 메모만</label>
+    <label class="chk"><input type="checkbox" id="hideOmni"> 일괄 공고 숨기기</label>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="count"><span id="count"></span><button id="expand" type="button">모두 펼치기</button><button id="collapse" type="button">모두 접기</button><button id="csv" type="button">CSV 내려받기</button></div>
+  <div id="caseView"></div>
+  <div id="listView" hidden>
+    <table class="list">
+      <thead><tr><th>날짜</th><th>품목</th><th>구분</th><th>종류</th><th>심사 기간</th><th>POSCO 세율</th><th>제목 (행을 누르면 요약·분석)</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <p class="note">
+    · 세율은 각 공고의 세율 표에서 POSCO가 들어간 행을 그대로 옮긴 값이에요. 반덤핑은 덤핑마진, 상계관세는 보조금율이에요.<br>
+    · "비선정 기업 세율"은 POSCO가 개별 심사 대상이 아니라 비선정 기업 목록에 들어 있을 때 그 목록에 적용되는 세율이에요.<br>
+    · 결정 메모(Decision Memorandum)는 상무부가 ACCESS에 올린 공개 문서를 그대로 옮겨 둔 PDF예요. 분석은 AI가 메모 원문을 읽고 정리한 것이라, 중요한 판단은 PDF 원문으로 확인해 주세요.<br>
+    · 예비 결과는 최종 결과에서 바뀔 수 있어요. 실제 현금예치율은 최신 최종 결과 원문을 확인해 주세요.<br>
+    · 페이지를 열 때마다 Federal Register에서 새 공고를 확인해요. 새로 잡힌 공고는 노란색으로 표시되고, 세율과 메모는 다음 갱신 때 채워져요.<br>
+    · 일괄 공고는 여러 사건을 한 번에 다루는 월례 공고(연례재심 개시, 신청 안내, 일몰 재심)예요.
+  </p>
+</main>
+<script>/*__SHARED__*/</script>
+<script>/*__DATA__*/</script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const PMAP = Object.fromEntries(PRODUCTS.map(p => [p.code, p]));
+  const ROWS = DATA.rows.map(r => Object.assign({}, r));
+  const byId = new Map(ROWS.map(r => [r.id, r]));
+  const SEGS = DATA.segs || {};
+  const st = { prod: 'ALL', view: 'case', open: new Set(), tog: new Map() };
+  const dayStr = ms => new Date(ms).toISOString().slice(0, 10);
+  const RECENT = dayStr(Date.now() - 30 * 864e5);
+  const YEAR_AGO = dayStr(Date.now() - 365 * 864e5);
+  const TYPE_KO = { AD: '반덤핑(AD)', CVD: '상계관세(CVD)', 'AD/CVD': 'AD/CVD', ITC: 'ITC' };
+  const fmtRate = r => /^\(?\d/.test(r) ? r + '%' : r;
+  const pname = r => r.p.map(c => PMAP[c] ? PMAP[c].ko : c).join(', ');
+  const kst = iso => new Date(iso).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
+  const sortRows = () => ROWS.sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : a.id < b.id ? 1 : -1);
+  const onSite = /github\.io$/.test(location.hostname) || (location.protocol === 'file:' && /posco-adcvd\/[^/]*$/.test(location.pathname));
+  const fileUrl = f => (onSite ? '' : SITE) + f;
+  const isMemo = r => r.src === 'A';
+
+  function shortName(n) {
+    if (/Taechang|Winsteel|single entity/i.test(n)) return 'POSCO (계열 단일기업)';
+    return n.replace(/,?\s*Co\.,?\s*Ltd\.?/ig, '').replace(/\s*Corporation/ig, '').replace(/\s+/g, ' ').trim();
+  }
+  function rateInfo(r) {
+    if (isMemo(r)) return { text: r.an ? '메모 분석 있음' : (r.file ? '메모 (분석 대기)' : '메모 (PDF 미수집)'), has: false };
+    if (r.live) return { text: '다음 갱신 때 추출', has: false };
+    if (r.err) return { text: '원문을 못 읽음', has: false };
+    if (r.rates && r.rates.length) {
+      const uniq = [...new Set(r.rates.map(x => x.r))];
+      if (uniq.length === 1) return { text: (r.rates.length > 1 ? 'POSCO 계열 ' : 'POSCO ') + fmtRate(uniq[0]), has: true };
+      return { text: r.rates.map(x => shortName(x.n) + ' ' + fmtRate(x.r)).join(', '), has: true };
+    }
+    if (r.ns) return { text: '비선정 기업 세율 ' + fmtRate(r.ns.r) + ' (POSCO 포함)', has: true };
+    if (r.omni) {
+      if (!r.posco) return { text: '-', has: false };
+      const ns = r.poscoNames || [];
+      const self = ns.some(n => n.split(';').some(x => /^(POSCO\.?(,? Co\.,? Ltd\.?)?|Pohang Iron.*)$/i.test(x.trim())));
+      const many = ns.length > 1 || ns.some(n => n.indexOf(';') >= 0);
+      return { text: (self ? 'POSCO' + (many ? ' (계열 포함)' : '') : ns.map(shortName).join(', ')) + ' 심사 대상', has: false };
+    }
+    if (!r.posco) return { text: 'POSCO 언급 없음', has: false };
+    return { text: '세율 표에 POSCO 없음', has: false };
+  }
+  function hay(r) {
+    if (!r._h) {
+      const ps = r.p.map(c => PMAP[c] ? [PMAP[c].ko, PMAP[c].en, PMAP[c].alias, c].join(' ') : c).join(' ');
+      const tk = r.t === 'AD' ? '반덤핑 antidumping' : r.t === 'CVD' ? '상계관세 보조금 countervailing subsidy' : r.t;
+      r._h = [r.d, r.title, r.abs, r.k, r.t, tk, r.per, (r.cases || []).join(' '), ps, rateInfo(r).text,
+        (r.rates || []).map(x => x.n).join(' '), (r.resc || []).join(' '), (r.poscoNames || []).join(' '), r.posco ? 'posco 포스코' : '', r.id,
+        isMemo(r) ? 'decision memo 결정 메모 ' + r.barcode + ' ' + (r.an ? JSON.stringify(r.an) : '') : ''].join(' ').toLowerCase();
+    }
+    return r._h;
+  }
+  function current() {
+    const toks = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const type = $('type').value, kind = $('kind').value, year = $('year').value;
+    const rateOnly = $('rateOnly').checked, hideOmni = $('hideOmni').checked, memoOnly = $('memoOnly').checked;
+    const list = ROWS.filter(r =>
+      (st.prod === 'ALL' || r.p.indexOf(st.prod) >= 0) &&
+      (!type || r.t === type || (r.t === 'AD/CVD' && type !== 'ITC')) &&
+      (!kind || r.k === kind) && (!year || r.d.slice(0, 4) === year) &&
+      (!rateOnly || rateInfo(r).has) && (!hideOmni || !r.omni) && (!memoOnly || isMemo(r)) &&
+      toks.every(t => hay(r).indexOf(t) >= 0));
+    return $('sort').value === 'asc' ? list.slice().reverse() : list;
+  }
+  const blk = h => '<div class="blk">' + h + '</div>';
+  function analysisHtml(r) {
+    const a = r.an;
+    if (!a) return blk('<span class="muted">' + (r.file ? '아직 분석 전이에요. 다음 갱신 때 추가돼요.' : 'PDF를 아직 가져오지 못했어요.') + '</span>');
+    const parts = [];
+    if (a.summary) parts.push(blk('<b>요약</b><br>' + esc(a.summary)));
+    if (a.posco) parts.push(blk('<b>POSCO 관련</b><br>' + esc(a.posco)));
+    if (a.rates && a.rates.length) parts.push(blk('<b>메모에 적힌 세율</b><br>' + a.rates.map(x => esc(x.company) + ': <span class="rate">' + esc(x.rate) + '</span>' + (x.kind ? ' <span class="muted">(' + esc(x.kind) + ')</span>' : '')).join('<br>')));
+    if (a.issues && a.issues.length) parts.push(blk('<b>쟁점과 상무부 판단 (' + a.issues.length + '건)</b><ol class="iss">' + a.issues.map(x => '<li>' + (x.posco ? '<span class="tag green">POSCO</span>' : '') + '<b>' + esc(x.title) + '</b><br>' + esc(x.position) + '</li>').join('') + '</ol>'));
+    if (a.programs && a.programs.length) parts.push(blk('<b>보조금 프로그램별 판단</b><table class="mini"><tr><th>프로그램</th><th>POSCO</th><th>비고</th></tr>' + a.programs.map(x => '<tr><td>' + esc(x.name) + '</td><td class="nowrap">' + esc(x.rate || '-') + '</td><td>' + esc(x.note || '') + '</td></tr>').join('') + '</table>'));
+    if (a.changes) parts.push(blk('<b>예비 결과 대비 달라진 점</b><br>' + esc(a.changes)));
+    if (a.notes && a.notes.length) parts.push(blk('<b>눈여겨볼 점</b><ul class="iss">' + a.notes.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>'));
+    parts.push(blk('<span class="muted">AI가 메모 원문을 읽고 정리한 내용이에요. 중요한 판단은 PDF 원문으로 확인해 주세요.</span>'));
+    return parts.join('');
+  }
+  function links(r) {
+    if (isMemo(r)) return r.file ? '<a target="_blank" rel="noopener" href="' + esc(fileUrl(r.file)) + '">메모 PDF 열기</a>' : '';
+    return '<a target="_blank" rel="noopener" href="' + esc(r.url) + '">FR 원문</a>' + (r.pdf ? '<a target="_blank" rel="noopener" href="' + esc(r.pdf) + '">PDF</a>' : '');
+  }
+  function detail(r) {
+    const parts = [];
+    if (isMemo(r)) {
+      parts.push(blk('<b>' + esc(r.title) + '</b> <span class="muted">· ACCESS 바코드 ' + esc(r.barcode) + ' · ' + esc((r.cases || []).join(', ')) + '</span>' + (r.file ? ' · <a target="_blank" rel="noopener" href="' + esc(fileUrl(r.file)) + '">메모 PDF 열기</a>' : '')));
+      parts.push(analysisHtml(r));
+      return parts.join('');
+    }
+    if (r.abs) parts.push(blk('<b>공고 요약 (원문)</b><br>' + esc(r.abs)));
+    if (r.rates && r.rates.length) parts.push(blk('<b>세율 표의 POSCO 행</b><br>' + r.rates.map(x => esc(x.n) + ': <span class="rate">' + esc(fmtRate(x.r)) + '</span>' + (x.h ? ' <span class="muted">(' + esc(x.h) + ')</span>' : '')).join('<br>')));
+    if (r.ns) parts.push(blk('<b>비선정 기업 세율</b><br>' + esc(r.ns.l) + ': <span class="rate">' + esc(fmtRate(r.ns.r)) + '</span> (POSCO가 비선정 기업 목록에 있어요)'));
+    if (r.resc && r.resc.length) parts.push(blk('<b>심사에서 빠진 POSCO 계열</b><br>' + r.resc.map(esc).join(', ')));
+    if (r.omni && r.poscoCases && r.poscoCases.length) parts.push(blk('<b>심사 대상으로 적힌 POSCO 계열</b><br>' + esc((r.poscoNames || []).join(', ')) + ' (' + r.poscoCases.map(esc).join(', ') + ')'));
+    if (r.cases && r.cases.length) parts.push(blk('<b>사건번호</b> ' + r.cases.map(c => '<a target="_blank" rel="noopener" href="https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22' + encodeURIComponent(c) + '%22">' + esc(c) + '</a>').join(', ') + ' <span class="muted">(누르면 이 사건번호가 나오는 공고 전체)</span>'));
+    parts.push(blk('<b>첨부</b> <a target="_blank" rel="noopener" href="' + esc(r.url) + '">Federal Register 원문</a>' + (r.pdf ? ' · <a target="_blank" rel="noopener" href="' + esc(r.pdf) + '">공고 PDF</a>' : '')));
+    return parts.join('');
+  }
+  const kindTag = r => '<span class="tag ' + (isMemo(r) ? 'memo' : r.omni ? 'gray' : '') + '">' + esc(r.k) + '</span>';
+
+  // ---- list view ----
+  function renderTable(list) {
+    $('tb').innerHTML = list.length ? list.map(r => {
+      const ri = rateInfo(r);
+      return '<tr class="row' + (r.live ? ' live' : '') + '" data-id="' + esc(r.id) + '">' +
+        '<td class="nowrap">' + r.d + (r.d >= RECENT ? ' <span class="tag new">NEW</span>' : '') + '</td>' +
+        '<td>' + esc(pname(r)) + '</td><td class="nowrap">' + esc(TYPE_KO[r.t] || r.t || '') + '</td>' +
+        '<td>' + kindTag(r) + '</td><td class="nowrap">' + esc(r.per || '') + '</td>' +
+        '<td class="' + (ri.has ? 'rate' : 'muted') + '">' + esc(ri.text) + '</td>' +
+        '<td class="title">' + esc(r.title) + ' ' + links(r).replace(/<\/a><a/g, '</a> <a') + '</td></tr>' +
+        (st.open.has(r.id) ? '<tr class="detail"><td colspan="7">' + detail(r) + '</td></tr>' : '');
+    }).join('') : '<tr><td colspan="7" class="empty">조건에 맞는 항목이 없어요.</td></tr>';
+  }
+
+  // ---- case / POR view ----
+  const codeOfCase = c => c.indexOf('ITC:') === 0 ? c.slice(4) : DATA.caseMap[c];
+  const pidx = code => { const i = PRODUCTS.findIndex(p => p.code === code); return i < 0 ? 99 : i; };
+  const caseRank = c => c.indexOf('ITC:') === 0 ? 2 : c.charAt(0) === 'A' ? 0 : 1;
+  const SEG_RANK = { REV: 0, CIRC: 1, CCR: 2, SUNR: 3, INV: 4, ETC: 5 };
+  function segTitle(c, sg) {
+    if (sg.indexOf('REV:') === 0) { const i = (SEGS[c] || {})[sg]; return '연례재심 POR ' + (i ? i.b + ' ~ ' + i.e : sg.slice(4)); }
+    return SEG_KO[sg] || sg;
+  }
+  function segStatus(rows) {
+    const fr = rows.filter(r => !isMemo(r)).slice().sort((a, b) => a.d < b.d ? 1 : -1);
+    const isFin = r => /^(최종 결과|수정 최종 결과|법원 판결 반영)$/.test(r.k);
+    const stage = fr.some(r => r.k === '법원 판결 반영') ? '법원 판결 반영' : fr.some(isFin) ? '최종 결과' : fr.some(r => r.k === '예비 결과') ? '예비 결과' : fr.some(r => /개시/.test(r.k)) ? '심사 개시' : fr.some(r => /신청 안내/.test(r.k)) ? '신청 안내' : '';
+    const pick = fr.find(r => isFin(r) && rateInfo(r).has) || fr.find(r => r.k === '예비 결과' && rateInfo(r).has);
+    return { stage, rate: pick ? rateInfo(pick).text + (pick.k === '예비 결과' ? ' (예비)' : '') : '' };
+  }
+  function renderCases(list) {
+    const groups = new Map();
+    for (const r of list) {
+      const cs = (r.cases && r.cases.length) ? r.cases : ['ITC:' + r.p[0]];
+      for (const c of cs) {
+        if (st.prod !== 'ALL' && codeOfCase(c) !== st.prod) continue;
+        const sg = segFor(r, c);
+        if (!groups.has(c)) groups.set(c, new Map());
+        const m = groups.get(c);
+        if (!m.has(sg)) m.set(sg, []);
+        m.get(sg).push(r);
+      }
+    }
+    const searching = $('q').value.trim() !== '' || $('memoOnly').checked || $('rateOnly').checked || $('kind').value !== '';
+    const keys = [...groups.keys()].sort((a, b) => pidx(codeOfCase(a)) - pidx(codeOfCase(b)) || caseRank(a) - caseRank(b) || (a < b ? -1 : 1));
+    const isOpen = (key, dflt) => st.tog.has(key) ? st.tog.get(key) : dflt;
+    $('caseView').innerHTML = keys.length ? keys.map(c => {
+      const m = groups.get(c);
+      const code = codeOfCase(c), p = PMAP[code];
+      const segKeys = [...m.keys()].sort((a, b) => {
+        const ra = SEG_RANK[a.split(':')[0]], rb = SEG_RANK[b.split(':')[0]];
+        if (ra !== rb) return ra - rb;
+        return a < b ? 1 : -1;
+      });
+      const n = [...m.values()].reduce((s, v) => s + v.length, 0);
+      const label = c.indexOf('ITC:') === 0 ? (p ? p.ko : code) + ' · ITC 산업피해 판정' : (p ? p.ko : '') + ' · ' + (c.charAt(0) === 'A' ? '반덤핑' : '상계관세') + ' ' + c;
+      let revSeen = 0;
+      const segHtml = segKeys.map(sg => {
+        const rows = m.get(sg).slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0);
+        const isRev = sg.indexOf('REV:') === 0;
+        const s = isRev ? segStatus(rows) : { stage: '', rate: '' };
+        const dflt = searching || (isRev && revSeen < 2);
+        if (isRev) revSeen++;
+        const key = c + '|' + sg;
+        const memos = rows.filter(isMemo).length;
+        return '<details class="seg" data-key="' + esc(key) + '"' + (isOpen(key, dflt) ? ' open' : '') + '><summary><span class="st">' + esc(segTitle(c, sg)) + '</span>' +
+          (s.stage ? '<span class="tag">' + esc(s.stage) + '</span>' : '') + (s.rate ? '<span class="rate">' + esc(s.rate) + '</span>' : '') +
+          '<span class="muted">공고 ' + (rows.length - memos) + '건' + (memos ? ' · 결정 메모 ' + memos + '건' : '') + '</span></summary>' +
+          rows.map(r => {
+            const ri = rateInfo(r);
+            return '<div class="it' + (r.live ? ' live' : '') + '" data-id="' + esc(r.id) + '"><span class="nowrap">' + r.d + (r.d >= RECENT ? ' <span class="tag new">NEW</span>' : '') + '</span><span>' + kindTag(r) + '</span>' +
+              '<span class="ttl">' + (ri.has ? '<span class="rate">' + esc(ri.text) + '</span> · ' : (isMemo(r) || r.omni ? '<span class="muted">' + esc(ri.text) + '</span> · ' : '')) + esc(r.title) + '</span>' +
+              '<span class="links">' + links(r) + '</span></div>' + (st.open.has(r.id) ? '<div class="itd">' + detail(r) + '</div>' : '');
+          }).join('') + '</details>';
+      }).join('');
+      const ckey = 'case|' + c;
+      return '<details class="case" data-key="' + esc(ckey) + '"' + (isOpen(ckey, true) ? ' open' : '') + '><summary>' + esc(label) + '<span class="sub">' + (p ? esc(p.en) + ' · ' : '') + n + '건</span></summary>' + segHtml + '</details>';
+    }).join('') : '<div class="empty">조건에 맞는 항목이 없어요.</div>';
+  }
+  function render() {
+    const list = current();
+    $('count').textContent = list.length + '건 표시 (전체 ' + ROWS.length + '건)';
+    $('caseView').hidden = st.view !== 'case'; $('listView').hidden = st.view !== 'list';
+    $('expand').hidden = $('collapse').hidden = st.view !== 'case';
+    $('vCase').className = st.view === 'case' ? 'on' : ''; $('vList').className = st.view === 'list' ? 'on' : '';
+    if (st.view === 'case') renderCases(list); else renderTable(list);
+  }
+
+  function renderCards() {
+    $('cards').innerHTML = PRODUCTS.map(p => {
+      const all = ROWS.filter(r => r.p.indexOf(p.code) >= 0);
+      const rs = all.filter(r => !r.omni && !isMemo(r));
+      if (!rs.length) return '';
+      const memos = all.filter(isMemo);
+      const cases = [...new Set(rs.flatMap(r => r.cases || []))].sort();
+      const li = [];
+      ['AD', 'CVD'].forEach(t => {
+        const trs = rs.filter(r => r.t === t);
+        const fin = trs.find(r => r.k === '최종 결과' || r.k === '수정 최종 결과');
+        const pre = trs.find(r => r.k === '예비 결과');
+        const one = (label, r) => { const ri = rateInfo(r); li.push('<li><span class="tag">' + t + '</span>' + label + ' ' + esc(r.per || '') + ': <span class="' + (ri.has ? 'rate' : 'muted') + '">' + esc(ri.text) + '</span> <span class="muted">(' + r.d + ')</span></li>'); };
+        if (fin) one('최종', fin);
+        if (pre && (!fin || pre.d > fin.d)) one('예비', pre);
+      });
+      const EVT = ['우회 조사', '상황변경 재심', '일몰 재심', '명령 지속', '명령 철회', '재검토', '법원 판결 반영', '판정', '조사 예비 판정', '조사 최종 판정'];
+      rs.filter(r => r.d >= YEAR_AGO && EVT.indexOf(r.k) >= 0).slice(0, 3).forEach(r => li.push('<li><span class="tag red">' + esc(r.k) + '</span>' + (r.t ? esc(r.t) + ' ' : '') + '<span class="muted">(' + r.d + ')</span></li>'));
+      const om = all.find(r => r.omni && /개시/.test(r.k));
+      if (om) li.push('<li><span class="tag gray">일괄</span>' + esc(om.k.replace(' (일괄)', '')) + (om.per ? ' ' + esc(om.per) : '') + (om.posco ? ' · ' + esc(rateInfo(om).text) : '') + ' <span class="muted">(' + om.d + ')</span></li>');
+      if (!li.length) rs.slice(0, 2).forEach(r => li.push('<li><span class="tag gray">' + esc(r.t || '공고') + '</span>' + esc(r.k) + ' <span class="muted">(' + r.d + ')</span></li>'));
+      return '<div class="card" data-code="' + p.code + '"><h3>' + esc(p.ko) + '</h3><div class="code">' + esc(p.en) + (cases.length ? ' · ' + esc(cases.join(', ')) + '' : '') + '</div><ul>' + li.join('') + '</ul><div class="foot">공고 ' + rs.length + '건 · 결정 메모 ' + memos.length + '건 (분석 ' + memos.filter(r => r.an).length + '건) · 최근 ' + rs[0].d + '</div></div>';
+    }).join('');
+  }
+  function buildFilters() {
+    const keepK = $('kind').value, keepY = $('year').value;
+    const kinds = [...new Set(ROWS.map(r => r.k))].sort();
+    $('kind').innerHTML = '<option value="">종류 전체</option>' + kinds.map(k => '<option>' + esc(k) + '</option>').join('');
+    const years = [...new Set(ROWS.map(r => r.d.slice(0, 4)))].sort().reverse();
+    $('year').innerHTML = '<option value="">연도 전체</option>' + years.map(y => '<option>' + y + '</option>').join('');
+    $('kind').value = keepK; $('year').value = keepY;
+    const have = new Set(ROWS.flatMap(r => r.p));
+    $('chips').innerHTML = [['ALL', '전체']].concat(PRODUCTS.filter(p => have.has(p.code)).map(p => [p.code, p.ko])).map(x => '<button type="button" data-code="' + x[0] + '"' + (st.prod === x[0] ? ' class="on"' : '') + '>' + esc(x[1]) + '</button>').join('');
+  }
+  function setProd(code) { st.prod = code; buildFilters(); render(); }
+  function csv() {
+    const q = s => '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"';
+    const lines = [['날짜', '품목', '구분', '종류', '심사 기간', 'POSCO 세율', '사건번호', '제목', 'URL'].map(q).join(',')]
+      .concat(current().map(r => [r.d, pname(r), r.t, r.k, r.per, rateInfo(r).text, (r.cases || []).join(' '), r.title, isMemo(r) ? (r.file ? SITE + r.file : '') : r.url].map(q).join(',')));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
+    a.download = 'posco-adcvd-' + dayStr(Date.now()) + '.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  async function fetchList(url) {
+    const out = [];
+    while (url) {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      out.push(...(j.results || []));
+      url = j.next_page_url || null;
+    }
+    return out;
+  }
+  async function liveCheck() {
+    $('live').textContent = '· 새 공고 확인 중…';
+    const since = dayStr(new Date(DATA.generated).getTime() - 10 * 864e5);
+    try {
+      const found = new Map();
+      await Promise.all(TERMS.map(async t => { for (const d of await fetchList(apiUrl(t, since))) { const r = classify(d); if (r) found.set(r.id, r); } }));
+      const cs = Object.keys(DATA.caseMap);
+      let i = 0;
+      await Promise.all([0, 1, 2, 3].map(async () => {
+        while (i < cs.length) {
+          const c = cs[i++];
+          for (const d of await fetchList(apiUrl('"' + c + '"', since))) {
+            const r = classifyOmnibus(d, c, DATA.caseMap);
+            if (!r) continue;
+            const ex = found.get(r.id);
+            if (ex) { if (ex.cases.indexOf(c) < 0) { ex.cases.push(c); ex.cases.sort(); ex.t = typeFromCases(ex.cases); } }
+            else if (!byId.has(r.id)) found.set(r.id, r);
+          }
+        }
+      }));
+      let n = 0;
+      for (const r of found.values()) { if (byId.has(r.id)) continue; r.live = true; delete r.body; ROWS.push(r); byId.set(r.id, r); n++; }
+      const total = ROWS.filter(r => r.live).length;
+      $('live').textContent = '· 실시간 확인 ' + kst(new Date().toISOString()) + ' · 저장된 데이터 이후 새 공고 ' + total + '건';
+      if (n) { sortRows(); buildFilters(); renderCards(); render(); }
+    } catch (e) {
+      $('live').textContent = '· 실시간 확인 실패 (' + e.message + '), 저장된 데이터만 보여요';
+    }
+  }
+
+  $('repoLink').href = REPO;
+  $('gen').textContent = '저장된 데이터: ' + kst(DATA.generated) + ' 기준 · ' + DATA.start + ' 이후';
+  const ageDays = Math.floor((Date.now() - new Date(DATA.generated).getTime()) / 864e5);
+  if (ageDays >= 5) { $('stale').hidden = false; $('stale').textContent = '저장된 데이터가 ' + ageDays + '일 전 것이에요. 자동 갱신이 멈췄을 수 있어요. 새 공고 목록은 실시간으로 보충하지만 세율과 메모는 비어 있을 수 있어요.'; }
+  ['q', 'type', 'kind', 'year', 'sort', 'rateOnly', 'hideOmni', 'memoOnly'].forEach(id => $(id).addEventListener(id === 'q' ? 'input' : 'change', render));
+  $('chips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setProd(b.dataset.code); });
+  $('cards').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) { setProd(c.dataset.code); $('searchTitle').scrollIntoView({ behavior: 'smooth' }); } });
+  const toggleRow = e => {
+    if (e.target.closest('a')) return;
+    const el = e.target.closest('tr.row, .it'); if (!el) return;
+    const id = el.dataset.id; if (st.open.has(id)) st.open.delete(id); else st.open.add(id);
+    render();
+  };
+  $('tb').addEventListener('click', toggleRow);
+  $('caseView').addEventListener('click', toggleRow);
+  $('caseView').addEventListener('toggle', e => { const k = e.target.dataset && e.target.dataset.key; if (k) st.tog.set(k, e.target.open); }, true);
+  $('vCase').addEventListener('click', () => { st.view = 'case'; render(); });
+  $('vList').addEventListener('click', () => { st.view = 'list'; render(); });
+  const setAll = v => { document.querySelectorAll('#caseView details').forEach(d => st.tog.set(d.dataset.key, v)); render(); };
+  $('expand').addEventListener('click', () => setAll(true));
+  $('collapse').addEventListener('click', () => setAll(false));
+  $('csv').addEventListener('click', csv);
+  $('recheck').addEventListener('click', liveCheck);
+  sortRows(); buildFilters(); renderCards(); render(); liveCheck();
+})();
+</script>
+</body></html>
