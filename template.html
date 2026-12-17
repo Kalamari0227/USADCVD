@@ -146,7 +146,7 @@
   const pname = r => r.p.map(c => PMAP[c] ? PMAP[c].ko : c).join(', ');
   const kst = iso => new Date(iso).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' });
   const sortRows = () => ROWS.sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : a.id < b.id ? 1 : -1);
-  const onSite = /github\.io$/.test(location.hostname) || (location.protocol === 'file:' && /posco-adcvd\/[^/]*$/.test(location.pathname));
+  const onSite = /^https?:$/.test(location.protocol) || (location.protocol === 'file:' && /posco-adcvd\/[^/]*$/.test(location.pathname));
   const fileUrl = f => (onSite ? '' : SITE) + f;
   const isMemo = r => r.src === 'A';
 
@@ -359,7 +359,7 @@
   function csv() {
     const q = s => '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"';
     const lines = [['날짜', '품목', '구분', '종류', '심사 기간', 'POSCO 세율', '사건번호', '제목', 'URL'].map(q).join(',')]
-      .concat(current().map(r => [r.d, pname(r), r.t, r.k, r.per, rateInfo(r).text, (r.cases || []).join(' '), r.title, isMemo(r) ? (r.file ? SITE + r.file : '') : r.url].map(q).join(',')));
+      .concat(current().map(r => [r.d, pname(r), r.t, r.k, r.per, rateInfo(r).text, (r.cases || []).join(' '), r.title, isMemo(r) ? (r.file ? new URL(fileUrl(r.file),location.href).href : '') : r.url].map(q).join(',')));
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' }));
     a.download = 'posco-adcvd-' + dayStr(Date.now()) + '.csv';

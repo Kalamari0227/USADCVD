@@ -16,7 +16,8 @@ U.S. antidumping (AD) and countervailing duty (CVD) tracker for steel products P
 | `update.mjs` | Build script: Federal Register notices + `access.json` + `analysis/` -> `index.html`. |
 | `shared.js` | Product list, search terms and classification rules, used by the script and the page. |
 | `template.html` | Page layout and client code. |
-| `access-sync.js` | Lists and mirrors decision memos from ACCESS. Needs a signed-in ACCESS browser session. |
+| `access-public.mjs` | Public FR Notices decision memo sync. No account, token or local browser needed. |
+| `access-sync.js` | Legacy signed-in browser helper. Not part of the production workflow. |
 | `analyze.mjs` | Server-side memo analysis (LLM API). Checks that every percentage it reports appears in the memo text. |
 | `digest.mjs`, `ANALYSIS_GUIDE.md` | Condensed reading copies of memos and the rules used for the analyses. |
 
@@ -34,7 +35,7 @@ U.S. antidumping (AD) and countervailing duty (CVD) tracker for steel products P
 - `update.mjs` pulls notices, reads POSCO rates and rebuilds `index.html`. The result is committed and the site redeploys.
 - To try the analysis without saving anything: Actions > Update AD/CVD data > Run workflow, and give a memo barcode in `test_barcode`.
 
-**One step cannot run on a server:** ACCESS needs a sign-in with a CAPTCHA, so a job on the owner's computer signs in, mirrors new decision memos into `memos/` and updates `access.json`. That push starts the workflow above.
+**Public decision memos:** the workflow queries [FR Notices](https://access.trade.gov/frnotices) for each tracked case, skips rejected filings and mirrors new PDFs before analysis. A manual run with an empty barcode also verifies a sample PDF byte for byte. Incomplete coverage or download failure is flagged in Actions rather than dropping saved documents. No Mac required. Check the Actions summary for case and download counts. This covers decision memos listed on FR Notices, not every filing in ACCESS.
 
 The page also checks the Federal Register API each time it is opened and shows newer notices without rates. `data.json` is the build cache.
 

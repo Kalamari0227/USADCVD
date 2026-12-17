@@ -54,12 +54,12 @@ async function callModel(system, user) {
   if (provider === 'anthropic') {
     const r = await fetch('https://api.anthropic.com/v1/messages', { method: 'POST', headers: { 'x-api-key': process.env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' }, body: JSON.stringify({ model, max_tokens: 8000, system, messages: [{ role: 'user', content: user }] }) });
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error('Anthropic API HTTP ' + r.status + ': ' + String((j.error && j.error.message) || '').slice(0, 300));
+    if (!r.ok) throw new Error('Anthropic API HTTP ' + r.status);
     return (j.content || []).filter(c => c.type === 'text').map(c => c.text).join('');
   }
   const r = await fetch('https://api.openai.com/v1/chat/completions', { method: 'POST', headers: { authorization: 'Bearer ' + process.env.OPENAI_API_KEY, 'content-type': 'application/json' }, body: JSON.stringify({ model, response_format: { type: 'json_object' }, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }) });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw new Error('OpenAI API HTTP ' + r.status + ': ' + String((j.error && j.error.message) || '').slice(0, 300));
+  if (!r.ok) throw new Error('OpenAI API HTTP ' + r.status);
   return ((j.choices || [])[0] || {}).message?.content || '';
 }
 const str = v => typeof v === 'string' ? v.trim() : '';
@@ -104,4 +104,5 @@ for (const d of todo) {
     summary.analysed.push({ barcode: d.barcode, case: d.case, filed: d.filed, issues: out.issues.length, programs: out.programs.length });
   } catch (e) { summary.errors.push(d.barcode + ': ' + e.message); }
 }
+summary.ok = !summary.errors.length;
 finish();
