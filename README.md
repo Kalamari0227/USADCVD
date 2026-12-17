@@ -26,6 +26,11 @@ U.S. antidumping (AD) and countervailing duty (CVD) tracker for steel products P
 
 ## Updating
 
-`node update.mjs` rebuilds `index.html` (Node 20+, `pdftotext` on PATH for new memos). The page also checks the Federal Register API each time it is opened and shows newer notices without rates.
+Two jobs keep it current:
+
+- **GitHub Actions** (`.github/workflows/update.yml`), weekdays after the Federal Register publishes: runs `node update.mjs`, which pulls notices, reads POSCO rates, rebuilds `index.html` from `access.json`, `memos/` and `analysis/`, and commits the result. No secrets needed. It can also be started by hand from the Actions tab.
+- **A local job** on the owner's computer: signs in to ACCESS (login + CAPTCHA, so it cannot run on a server), mirrors new decision memos, writes their analyses and uploads them here.
+
+The page also checks the Federal Register API each time it is opened and shows newer notices without rates. `data.json` is the build cache.
 
 Preliminary results can change in the final results. This page is a reading aid, not legal advice.

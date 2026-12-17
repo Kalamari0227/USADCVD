@@ -166,7 +166,7 @@ for (const d of access.docs || []) {
   const hasPdf = await have(file);
   let an = null;
   try { an = JSON.parse(await fs.readFile(path.join(DIR, 'analysis', d.barcode + '.json'), 'utf8')); } catch {}
-  if (hasPdf && !(await have('text/' + d.barcode + '.txt'))) {
+  if (!process.env.CI && hasPdf && !(await have('text/' + d.barcode + '.txt'))) {  // text copies are only needed locally, for analysis
     try { await execFileP('pdftotext', ['-enc', 'UTF-8', path.join(DIR, file), path.join(DIR, 'text', d.barcode + '.txt')]); } catch (e) { errors.push('pdftotext ' + d.barcode + ': ' + e.message); }
   }
   if (hasPdf && !an) todoAnalysis.push({ barcode: d.barcode, case: d.case, product: caseMap[d.case], filed: d.filed, segment: sgx, title: d.title, text: path.join(DIR, 'text', d.barcode + '.txt') });
