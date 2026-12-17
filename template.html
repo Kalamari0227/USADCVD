@@ -6,13 +6,6 @@
   :root{--navy:#0d2a4d;--blue:#2d6cdf;--line:#e3e8ef;--bg:#f6f8fb;--muted:#667085;--red:#c0392b;--green:#1e7f4f;--purple:#6b3fa0}
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:#1d2939;font-size:14px}
-  header{background:var(--navy);color:#fff;padding:20px 28px}
-  header h1{margin:0 0 6px;font-size:20px}
-  header p{margin:0;color:#c9d6ea;font-size:13px}
-  header a{color:#cfe0ff}
-  .status{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:12.5px;color:#dbe6f7}
-  .status button{background:#fff;color:var(--navy);border:0;border-radius:6px;padding:4px 10px;font-size:12.5px;cursor:pointer}
-  main{padding:18px 28px 40px;max-width:1320px;margin:0 auto}
   h2{font-size:16px;margin:22px 0 10px}
   .warn{background:#fff4e5;border:1px solid #f5c98b;color:#8a4b00;border-radius:8px;padding:10px 14px;margin-top:4px}
   .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
@@ -31,10 +24,7 @@
   .tag.memo{background:#f1e9fb;color:var(--purple)}
   .rate{font-weight:600;color:#101828}
   .muted{color:#98a2b3}
-  .filters{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;z-index:2}
-  .chips{width:100%}
-  .chips button,.views button{border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:999px;cursor:pointer;margin:2px;font-size:13px}
-  .chips button.on,.views button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .filters{background:#fff;border:1px solid var(--line);align-items:center}
   .views{display:flex;gap:2px;align-items:center}
   input[type=search]{flex:1;min-width:240px;padding:8px 12px;border:1px solid #cfd7e3;border-radius:8px;font-size:14px}
   select{padding:7px 8px;border:1px solid #cfd7e3;border-radius:8px;font-size:13px}
@@ -72,33 +62,55 @@
   table.mini{border-collapse:collapse;margin-top:6px;background:#fff}
   table.mini th,table.mini td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top;font-size:12.5px}
   table.mini th{background:#f0f4f9}
-  @media(max-width:760px){.it{grid-template-columns:90px 1fr}.it .links{grid-column:1/-1}}
+
+
+  :root{--rail:246px;--navy:#102642;--blue:#205dc4;--muted:#60718a;--line:#dfe6ef;--bg:#f5f7fb}
+  [hidden]{display:none!important}body{letter-spacing:-.015em;color:#182e49;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}
+  button,select,input{font:inherit;color:inherit}button,select,summary{cursor:pointer}button{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:transparent;border:0;padding:0;font-weight:500}button:hover{color:var(--blue)}:focus-visible{outline:3px solid #52a1fa;outline-offset:2px}svg{flex:none}
+  #rail{background:#102640;color:#d1deef;width:var(--rail);height:100vh;height:100dvh;position:fixed;top:0;left:0;overflow-y:auto;display:flex;flex-direction:column;padding:0 15px;scrollbar-width:thin;scrollbar-color:#426080 #102640}
+  .brand{display:flex;align-items:center;gap:12px;color:white;font-size:19px;font-weight:700;letter-spacing:-.03em;padding:27px 10px 25px;border-bottom:1px solid #ffffff20}.brand>svg{color:#63d9ca}.brand small{display:block;color:#a2b8d3;font-size:10px;letter-spacing:.12em;margin-top:4px}
+  nav h2{margin:23px 11px 8px;color:#96adc8;font-size:12px;font-weight:600}nav+nav{border-top:1px solid #ffffff20;margin:16px 0}nav button{display:flex;justify-content:start;gap:10px;text-align:left;padding:0 12px;width:100%;min-height:39px;border-radius:7px;margin:2px 0;font-size:14px}nav button span{color:#9eb4ce;font-size:12px;margin-left:auto;font-variant-numeric:tabular-nums}nav button:hover,.railFoot a:hover{background:#ffffff0f;color:white}nav button[aria-pressed=true]{background:#234567;color:#fff;font-weight:600}nav button[aria-pressed=true] span,nav button[aria-pressed=true] svg{color:#80ecdb}#chips button:before{content:'';width:6px;height:6px;border-radius:50%;background:#54708e;margin:0 4px;flex:none}#chips button[aria-pressed=true]:before{background:#64dbca}.railFoot{margin-top:auto;border-top:1px solid #ffffff20;padding:18px 10px 24px}.railFoot a{color:#afc2da;font-size:12px;display:flex;align-items:center;gap:7px}
+  main{max-width:1540px;margin:0 auto;padding:28px clamp(22px,3vw,52px) 48px}body{padding-left:var(--rail)}header,.heading,.modalTop{display:flex;align-items:center;gap:12px}header{background:none;color:var(--navy);padding:0}header h1{font-size:25px;letter-spacing:-.045em;margin:0 0 5px}header p{margin:0;font-size:13px;color:var(--muted)}#overview,.count #csv{margin-left:auto;background:white;border:1px solid #cfdae8;box-shadow:0 1px 2px #16305208;border-radius:8px;padding:9px 13px;font-weight:600;font-size:13px;color:#25496f}#overview:hover,.count #csv:hover{border-color:#7197cf;color:var(--blue)}#overview svg{color:var(--blue)}
+  .status{display:flex;align-items:center;flex-wrap:wrap;margin:15px 0 25px;border-bottom:1px solid var(--line);padding-bottom:15px;color:var(--muted);font-size:12px;gap:6px 12px}.status button{background:none;color:var(--blue);padding:3px 0;font-size:12px}#live{display:flex;align-items:center;gap:6px}#live:before{content:'';width:6px;height:6px;background:#97a6ba;border-radius:50%}#live.ok:before{background:#149375}#live.err:before{background:#da7f26}
+  #openRail,#closeRail{display:none}dialog{border:0;border-radius:16px;color:inherit;padding:0;overscroll-behavior:contain}dialog::backdrop{background:#061b3680}body:has(dialog[open]){overflow:hidden}#overviewBox{background:var(--bg);width:min(1180px,94vw);max-height:88dvh}.modalTop{padding:18px 22px;background:white;position:sticky;top:0;border-bottom:1px solid var(--line)}.modalTop h2{margin:0;font-size:18px}.modalTop button{margin-left:auto;padding:5px}.cards{padding:18px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}.card{text-align:left;display:block;font-weight:400;color:inherit}.card:hover{color:inherit;border-color:#92b2dd}
+  .heading{justify-content:space-between;margin-bottom:14px}.heading h2{margin:0;font-size:20px;letter-spacing:-.04em}.views{flex:none;border-radius:9px;padding:3px;background:#e7edf5}.views button{border:none;background:none;border-radius:7px;padding:7px 12px;margin:0;color:#596c83;font-size:13px}.views button.on{background:white;color:var(--blue);font-weight:650;box-shadow:0 1px 4px #1630521a}
+  #casePicks:not(:empty){display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}#casePicks button{border-radius:16px;font-size:12px;padding:6px 10px;border:1px solid #cad6e3;background:white}#casePicks button[aria-pressed=true]{border-color:#98bdf8;background:#eaf2ff;color:#174f9a}
+  .filters{position:static;display:grid;grid-template-columns:1fr auto;gap:12px 18px;padding:16px 18px;border-radius:13px;box-shadow:0 2px 4px #203a5a04}.searchbox{position:relative;min-width:0;display:flex;align-items:center}.searchbox svg{position:absolute;left:13px;color:#7489a4}input[type=search]{width:100%;min-width:0;padding:11px 12px 11px 42px;background:#f8fafd;color:#132c4b}input::placeholder{color:#718099}#reset{font-size:13px;color:#516782}.fields{grid-column:1/-1;display:flex;gap:9px;align-items:center;flex-wrap:wrap}select{font-size:13px;padding:7px 8px;min-width:94px;max-width:100%;background:#fff}label.chk{margin-left:auto;cursor:pointer}input[type=checkbox]{accent-color:#235da9;width:15px;height:15px}
+  .count{gap:12px;margin:16px 0 10px}.count button{background:none;border:none;padding:5px 0;color:#506680;font-size:12px}.count button:hover{color:var(--blue)}.count #csv{font-size:12px;padding:7px 10px}.count #count{font-size:14px;font-weight:650;color:#243e60;margin-right:4px}
+  details.case{margin:0 0 14px;border-radius:12px}details.case>summary{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:15px 18px;background:#e9eff8;color:#193451}summary::-webkit-details-marker{display:none}details.case summary:before{content:'';display:inline-block;width:6px;height:6px;border:solid #627897;border-width:0 1.7px 1.7px 0;transform:rotate(-45deg);margin:0 4px 0 1px;flex:none}details[open]>summary:before{transform:rotate(45deg);margin-top:-3px}details.case>summary .sub{margin-left:auto;color:#526783;font-size:12px}details.seg>summary{font-size:13px;padding:14px 18px 14px 32px;gap:7px 10px}details.seg>summary:hover,.it:hover{background:#f3f8ff}.st{color:#2d4666}.muted{color:#6c7d93}details.seg>summary>.muted{margin-left:auto;font-size:12px}details.seg>summary>.rate{color:#116553;font-size:13px}details.seg[open]>summary{background:#f8fbfe}.tag{font-weight:550;line-height:1.55;padding:2px 7px;border-radius:5px}.it{grid-template-columns:114px 145px minmax(0,1fr) auto;padding:12px 18px 12px 32px;font-size:13px;line-height:1.55;gap:5px 10px}.it .ttl{line-height:1.55}.itd,tr.detail td{padding:20px;line-height:1.8;font-size:14px}.blk{overflow-x:auto}.itd{border-left:3px solid #73a3df}.note{padding-top:15px;border-top:1px solid var(--line)}#listView{overflow:auto}table.list{font-size:13px}.list td.title{min-width:200px}.list td{line-height:1.55}.list td:nth-child(5){white-space:normal;min-width:105px}
+
+  @media(max-height:820px){.brand{padding:19px 9px}nav h2{margin:15px 11px 6px}nav button{min-height:34px}nav+nav{margin:10px 0}.railFoot{padding:13px 10px}}
+  @media(max-width:1190px){:root{--rail:212px}#rail{padding:0 10px}nav button{font-size:13px;padding:0 9px;gap:6px}.brand{font-size:17px;gap:9px}main{padding:24px 21px 42px}.fields{gap:7px}select{min-width:0;font-size:12px;padding:7px 5px}label.chk{font-size:12px}.it{grid-template-columns:105px 1fr auto;gap:5px 8px;padding:11px 18px 11px 28px}.it .ttl{grid-column:1/-1;grid-row:2}.it .links{grid-column:3;grid-row:1}.filters{padding:14px}.status{gap:5px 10px}.list thead{display:none}.list,.list tbody,.list tr.row,.list tr.detail,.list td{display:block}table.list{border:0;background:none}.list tr.row{display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px;padding:13px;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#fff}.list tr.live{background:#fffbea}table.list tr.row td{border:0;padding:0}.list td.title{flex-basis:100%;max-width:none}.list td:nth-child(5){min-width:0}.list td:nth-child(2){font-weight:600}.list td:empty{display:none}.list tr.detail td{padding:12px;background:white}.list tr.row:hover{border-color:#9dbbe0}}
+  @media(max-width:820px){body{padding:0}body>#rail{display:none}#drawer{margin:0;max-height:none;max-width:none;border-radius:0;background:#102640}#drawer #rail{width:min(290px,88vw);position:static;padding:0 14px}#openRail,#closeRail{display:flex;min-width:32px;min-height:36px}#closeRail{margin-left:auto;color:white}nav button{font-size:14px;min-height:40px}main{padding:18px 16px 36px}header{gap:8px}header h1{font-size:21px}header p{font-size:11px}.status{margin:13px 0 18px}.heading h2{font-size:18px}details.seg>summary{padding-left:20px}}
+  @media(max-width:620px){main{padding:15px 12px 32px}header h1{font-size:17px}header p{display:none}#overview{font-size:12px;padding:8px;gap:4px}#overview svg{width:14px}.status{font-size:11px;gap:4px 10px;padding-bottom:10px;margin:9px 0 15px}.status button{font-size:11px}#gen{width:100%}.heading{gap:6px;margin-bottom:10px;flex-wrap:wrap}.heading h2{font-size:16px}.views button{font-size:12px;padding:6px 8px}.filters{display:flex;flex-wrap:wrap;gap:9px;padding:11px}.searchbox{width:100%}input[type=search]{font-size:16px;padding:9px 8px 9px 34px}input::placeholder{font-size:12px}.searchbox svg{left:10px;width:16px}.fields{display:grid;grid-template-columns:1fr 1fr;width:100%}select{width:100%;height:35px}label.chk{margin:4px 0;grid-column:1/-1}#reset{order:3;margin:-36px 3px 0 auto;font-size:12px;min-height:28px}.count{gap:9px;margin:12px 0;flex-wrap:wrap}.count #count{font-size:13px;margin:0}.count button,.count #csv{font-size:11px}.count #csv{padding:6px;gap:4px}details.case>summary{gap:6px;font-size:14px;padding:13px 12px}details.case>summary .sub{width:100%;padding-left:19px;font-size:11px}details.seg>summary{padding:12px;gap:5px 7px;font-size:12px}details.seg>summary .st{width:calc(100% - 24px)}details.seg>summary .muted{font-size:11px}details.seg>summary>.rate{font-size:12px}.it{padding:10px;gap:6px;grid-template-columns:auto 1fr;font-size:12px}.it .links{grid-column:1/-1;grid-row:3}.it .links a{margin:0 14px 0 0}.itd{padding:12px;font-size:13px}.cards{padding:10px}.tag{white-space:normal}.modalTop{padding:14px}.mini{min-width:420px}}
 </style></head>
 <body>
-<header>
-  <h1>POSCO 판매 철강제품 미국 AD/CVD 추적</h1>
-  <p>미 상무부(ITA)·ITC의 Federal Register 공고와 ACCESS 결정 메모를 사건번호와 심사 기간(POR)별로 모았어요. <a id="repoLink" target="_blank" rel="noopener">GitHub</a></p>
-  <div class="status"><span id="gen"></span><span id="live"></span><button id="recheck" type="button">지금 다시 확인</button></div>
-</header>
+<aside id="rail" aria-label="자료 탐색">
+ <div class="brand"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><div>Steel Monitor<small>POSCO · AD/CVD</small></div><button id="closeRail" aria-label="메뉴 닫기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div>
+ <nav aria-label="자료 유형" id="sources"><h2>자료 유형</h2><button data-source="all"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>전체 자료<span></span></button><button data-source="notice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v17H4zM8 8h8M8 12h8M8 16h4"/></svg>공고<span></span></button><button data-source="memo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v6h5M9 13h7M9 17h4"/></svg>결정 메모<span></span></button><button data-source="rate"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M9 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M20 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></svg>POSCO 세율<span></span></button></nav>
+ <nav aria-label="품목 선택"><h2>철강 품목</h2><div id="chips"></div></nav>
+ <div class="railFoot"><a id="repoLink" target="_blank" rel="noopener">GitHub 저장소 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5M6 5h13v13"/></svg></a></div>
+</aside>
+<dialog id="drawer" aria-label="자료 탐색"></dialog>
 <main>
-  <div id="stale" class="warn" hidden></div>
-  <h2>품목별 현황</h2>
-  <div class="cards" id="cards"></div>
-  <h2 id="searchTitle">사건·POR별 보기와 검색</h2>
-  <div class="filters">
-    <div class="views"><button type="button" id="vCase" class="on">사건·POR별</button><button type="button" id="vList">전체 목록</button></div>
-    <input type="search" id="q" placeholder="검색어 (예: 열연 2024, 전기요금, 우회, A-580-878, 포스코)">
-    <select id="type"><option value="">구분 전체</option><option value="AD">반덤핑(AD)</option><option value="CVD">상계관세(CVD)</option><option value="ITC">ITC</option></select>
-    <select id="kind"></select>
-    <select id="year"></select>
-    <select id="sort"><option value="desc">최신순</option><option value="asc">오래된순</option></select>
-    <label class="chk"><input type="checkbox" id="rateOnly"> POSCO 세율 있는 공고만</label>
-    <label class="chk"><input type="checkbox" id="memoOnly"> 결정 메모만</label>
-    <label class="chk"><input type="checkbox" id="hideOmni"> 일괄 공고 숨기기</label>
-    <div class="chips" id="chips"></div>
-  </div>
-  <div class="count"><span id="count"></span><button id="expand" type="button">모두 펼치기</button><button id="collapse" type="button">모두 접기</button><button id="csv" type="button">CSV 내려받기</button></div>
-  <div id="caseView"></div>
+ <header><button id="openRail" aria-label="메뉴 열기" aria-haspopup="dialog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button><div><h1>미국 AD/CVD 모니터링</h1><p>POSCO 철강제품 <span>·</span> Federal Register & ACCESS</p></div><button id="overview"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M6 16v-5M12 16V4M18 16V8"/></svg>품목별 현황</button></header>
+ <div class="status"><span id="gen"></span><span id="live" role="status"></span><button id="recheck" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></svg>다시 확인</button></div>
+ <div id="stale" class="warn" hidden></div>
+ <dialog id="overviewBox" aria-labelledby="overviewLabel"><div class="modalTop"><h2 id="overviewLabel">품목별 현황</h2><button id="closeSummary" aria-label="현황 닫기"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M6 18L18 6"/></svg></button></div><div class="cards" id="cards"></div></dialog>
+ <div class="heading"><h2 id="searchTitle"></h2><div class="views"><button type="button" id="vCase">사건·POR별</button><button type="button" id="vList">전체 목록</button></div></div>
+ <div id="casePicks"></div>
+ <div class="filters">
+  <div class="searchbox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><input type="search" id="q" aria-label="자료 검색" placeholder="사건번호, 품목, 심사 기간 또는 쟁점 검색"></div>
+  <button id="reset"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>초기화</button>
+  <div class="fields">
+  <select id="type" aria-label="구분"><option value="">구분 전체</option><option value="AD">반덤핑(AD)</option><option value="CVD">상계관세(CVD)</option><option value="ITC">ITC</option></select>
+    <select id="kind" aria-label="종류"></select>
+    <select id="year" aria-label="연도"></select>
+    <select id="sort" aria-label="정렬"><option value="desc">최신순</option><option value="asc">오래된순</option></select>
+  <label class="chk"><input type="checkbox" id="hideOmni"> 일괄 공고 숨기기</label></div>
+ </div>
+ <div class="count"><span id="count" role="status"></span><button id="expand" type="button">모두 펼치기</button><button id="collapse" type="button">모두 접기</button><button id="csv" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 16v5h16v-5"/></svg>CSV 내려받기</button></div>
+ <div id="caseView"></div>
   <div id="listView" hidden>
     <table class="list">
       <thead><tr><th>날짜</th><th>품목</th><th>구분</th><th>종류</th><th>심사 기간</th><th>POSCO 세율</th><th>제목 (행을 누르면 요약·분석)</th></tr></thead>
@@ -106,6 +118,7 @@
     </table>
   </div>
   <p class="note">
+    · 자료 수집 범위: <span id="startDate"></span> 이후 공고 및 결정 메모. 품목별 숫자는 선택한 자료 유형 기준이며 검색 조건은 본문에만 적용됩니다.<br>
     · 세율은 각 공고의 세율 표에서 POSCO가 들어간 행을 그대로 옮긴 값이에요. 반덤핑은 덤핑마진, 상계관세는 보조금율이에요.<br>
     · "비선정 기업 세율"은 POSCO가 개별 심사 대상이 아니라 비선정 기업 목록에 들어 있을 때 그 목록에 적용되는 세율이에요.<br>
     · 결정 메모(Decision Memorandum)는 상무부가 ACCESS에 올린 공개 문서를 그대로 옮겨 둔 PDF예요. 분석은 AI가 메모 원문을 읽고 정리한 것이라, 중요한 판단은 PDF 원문으로 확인해 주세요.<br>
@@ -124,7 +137,7 @@
   const ROWS = DATA.rows.map(r => Object.assign({}, r));
   const byId = new Map(ROWS.map(r => [r.id, r]));
   const SEGS = DATA.segs || {};
-  const st = { prod: 'ALL', view: 'case', open: new Set(), tog: new Map() };
+  const st = { src:'all',cid:'',prod: 'ALL', view: 'case', open: new Set(), tog: new Map() };
   const dayStr = ms => new Date(ms).toISOString().slice(0, 10);
   const RECENT = dayStr(Date.now() - 30 * 864e5);
   const YEAR_AGO = dayStr(Date.now() - 365 * 864e5);
@@ -174,12 +187,12 @@
   function current() {
     const toks = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const type = $('type').value, kind = $('kind').value, year = $('year').value;
-    const rateOnly = $('rateOnly').checked, hideOmni = $('hideOmni').checked, memoOnly = $('memoOnly').checked;
+    const hideOmni = $('hideOmni').checked;
     const list = ROWS.filter(r =>
       (st.prod === 'ALL' || r.p.indexOf(st.prod) >= 0) &&
       (!type || r.t === type || (r.t === 'AD/CVD' && type !== 'ITC')) &&
       (!kind || r.k === kind) && (!year || r.d.slice(0, 4) === year) &&
-      (!rateOnly || rateInfo(r).has) && (!hideOmni || !r.omni) && (!memoOnly || isMemo(r)) &&
+      forSource(r,st.src) && (!hideOmni || !r.omni) && matchesCase(r,st.cid) &&
       toks.every(t => hay(r).indexOf(t) >= 0));
     return $('sort').value === 'asc' ? list.slice().reverse() : list;
   }
@@ -255,7 +268,7 @@
     for (const r of list) {
       const cs = (r.cases && r.cases.length) ? r.cases : ['ITC:' + r.p[0]];
       for (const c of cs) {
-        if (st.prod !== 'ALL' && codeOfCase(c) !== st.prod) continue;
+        if ((st.cid && c !== st.cid) || (st.prod !== 'ALL' && codeOfCase(c) !== st.prod)) continue;
         const sg = segFor(r, c);
         if (!groups.has(c)) groups.set(c, new Map());
         const m = groups.get(c);
@@ -263,7 +276,7 @@
         m.get(sg).push(r);
       }
     }
-    const searching = $('q').value.trim() !== '' || $('memoOnly').checked || $('rateOnly').checked || $('kind').value !== '';
+    const searching = $('q').value.trim() !== '' || st.src !== 'all' || !!st.cid || $('year').value !== '' || $('kind').value !== '';
     const keys = [...groups.keys()].sort((a, b) => pidx(codeOfCase(a)) - pidx(codeOfCase(b)) || caseRank(a) - caseRank(b) || (a < b ? -1 : 1));
     const isOpen = (key, dflt) => st.tog.has(key) ? st.tog.get(key) : dflt;
     $('caseView').innerHTML = keys.length ? keys.map(c => {
@@ -272,17 +285,16 @@
       const segKeys = [...m.keys()].sort((a, b) => {
         const ra = SEG_RANK[a.split(':')[0]], rb = SEG_RANK[b.split(':')[0]];
         if (ra !== rb) return ra - rb;
-        return a < b ? 1 : -1;
+        return (a < b ? 1 : -1) * ($('sort').value==='asc'?-1:1);
       });
       const n = [...m.values()].reduce((s, v) => s + v.length, 0);
       const label = c.indexOf('ITC:') === 0 ? (p ? p.ko : code) + ' · ITC 산업피해 판정' : (p ? p.ko : '') + ' · ' + (c.charAt(0) === 'A' ? '반덤핑' : '상계관세') + ' ' + c;
-      let revSeen = 0;
+      
       const segHtml = segKeys.map(sg => {
-        const rows = m.get(sg).slice().sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : 0);
+        const rows = m.get(sg);
         const isRev = sg.indexOf('REV:') === 0;
         const s = isRev ? segStatus(rows) : { stage: '', rate: '' };
-        const dflt = searching || (isRev && revSeen < 2);
-        if (isRev) revSeen++;
+        const dflt = searching || (st.prod !== 'ALL' && sg === segKeys[0]);
         const key = c + '|' + sg;
         const memos = rows.filter(isMemo).length;
         return '<details class="seg" data-key="' + esc(key) + '"' + (isOpen(key, dflt) ? ' open' : '') + '><summary><span class="st">' + esc(segTitle(c, sg)) + '</span>' +
@@ -301,9 +313,10 @@
   }
   function render() {
     const list = current();
-    $('count').textContent = list.length + '건 표시 (전체 ' + ROWS.length + '건)';
+    $('count').textContent = '총 ' + list.length + '건';
     $('caseView').hidden = st.view !== 'case'; $('listView').hidden = st.view !== 'list';
     $('expand').hidden = $('collapse').hidden = st.view !== 'case';
+    $('vCase').setAttribute('aria-pressed',st.view==='case'); $('vList').setAttribute('aria-pressed',st.view==='list');
     $('vCase').className = st.view === 'case' ? 'on' : ''; $('vList').className = st.view === 'list' ? 'on' : '';
     if (st.view === 'case') renderCases(list); else renderTable(list);
   }
@@ -329,7 +342,7 @@
       const om = all.find(r => r.omni && /개시/.test(r.k));
       if (om) li.push('<li><span class="tag gray">일괄</span>' + esc(om.k.replace(' (일괄)', '')) + (om.per ? ' ' + esc(om.per) : '') + (om.posco ? ' · ' + esc(rateInfo(om).text) : '') + ' <span class="muted">(' + om.d + ')</span></li>');
       if (!li.length) rs.slice(0, 2).forEach(r => li.push('<li><span class="tag gray">' + esc(r.t || '공고') + '</span>' + esc(r.k) + ' <span class="muted">(' + r.d + ')</span></li>'));
-      return '<div class="card" data-code="' + p.code + '"><h3>' + esc(p.ko) + '</h3><div class="code">' + esc(p.en) + (cases.length ? ' · ' + esc(cases.join(', ')) + '' : '') + '</div><ul>' + li.join('') + '</ul><div class="foot">공고 ' + rs.length + '건 · 결정 메모 ' + memos.length + '건 (분석 ' + memos.filter(r => r.an).length + '건) · 최근 ' + rs[0].d + '</div></div>';
+      return '<button class="card" data-code="' + p.code + '"><h3>' + esc(p.ko) + '</h3><div class="code">' + esc(p.en) + (cases.length ? ' · ' + esc(cases.join(', ')) + '' : '') + '</div><ul>' + li.join('') + '</ul><div class="foot">공고 ' + rs.length + '건 · 결정 메모 ' + memos.length + '건 (분석 ' + memos.filter(r => r.an).length + '건) · 최근 ' + rs[0].d + '</div></button>';
     }).join('');
   }
   function buildFilters() {
@@ -340,9 +353,9 @@
     $('year').innerHTML = '<option value="">연도 전체</option>' + years.map(y => '<option>' + y + '</option>').join('');
     $('kind').value = keepK; $('year').value = keepY;
     const have = new Set(ROWS.flatMap(r => r.p));
-    $('chips').innerHTML = [['ALL', '전체']].concat(PRODUCTS.filter(p => have.has(p.code)).map(p => [p.code, p.ko])).map(x => '<button type="button" data-code="' + x[0] + '"' + (st.prod === x[0] ? ' class="on"' : '') + '>' + esc(x[1]) + '</button>').join('');
+    $('chips').innerHTML = [['ALL','전체 품목']].concat(PRODUCTS.filter(p=>have.has(p.code)).map(p=>[p.code,p.ko])).map(x=>'<button data-code="'+esc(x[0])+'">'+esc(x[1])+'<span></span></button>').join('');
+    syncNav();
   }
-  function setProd(code) { st.prod = code; buildFilters(); render(); }
   function csv() {
     const q = s => '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"';
     const lines = [['날짜', '품목', '구분', '종류', '심사 기간', 'POSCO 세율', '사건번호', '제목', 'URL'].map(q).join(',')]
@@ -364,7 +377,7 @@
     return out;
   }
   async function liveCheck() {
-    $('live').textContent = '· 새 공고 확인 중…';
+    $('live').textContent = '새 공고 확인 중…'; $('live').className='';
     const since = dayStr(new Date(DATA.generated).getTime() - 10 * 864e5);
     try {
       const found = new Map();
@@ -386,20 +399,56 @@
       let n = 0;
       for (const r of found.values()) { if (byId.has(r.id)) continue; r.live = true; delete r.body; ROWS.push(r); byId.set(r.id, r); n++; }
       const total = ROWS.filter(r => r.live).length;
-      $('live').textContent = '· 실시간 확인 ' + kst(new Date().toISOString()) + ' · 저장된 데이터 이후 새 공고 ' + total + '건';
+      $('live').className='ok'; $('live').textContent='새 공고 '+total+'건 · '+new Date().toLocaleTimeString('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false})+' 확인';
       if (n) { sortRows(); buildFilters(); renderCards(); render(); }
     } catch (e) {
-      $('live').textContent = '· 실시간 확인 실패 (' + e.message + '), 저장된 데이터만 보여요';
+      $('live').className='err'; $('live').textContent = '실시간 확인 실패 (' + e.message + '), 저장된 데이터만 보여요';
     }
   }
 
-  $('repoLink').href = REPO;
-  $('gen').textContent = '저장된 데이터: ' + kst(DATA.generated) + ' 기준 · ' + DATA.start + ' 이후';
+  $('repoLink').href = REPO; $('startDate').textContent=DATA.start;
+  $('gen').textContent = '데이터 기준 ' + kst(DATA.generated) + ' KST';
   const ageDays = Math.floor((Date.now() - new Date(DATA.generated).getTime()) / 864e5);
   if (ageDays >= 5) { $('stale').hidden = false; $('stale').textContent = '저장된 데이터가 ' + ageDays + '일 전 것이에요. 자동 갱신이 멈췄을 수 있어요. 새 공고 목록은 실시간으로 보충하지만 세율과 메모는 비어 있을 수 있어요.'; }
-  ['q', 'type', 'kind', 'year', 'sort', 'rateOnly', 'hideOmni', 'memoOnly'].forEach(id => $(id).addEventListener(id === 'q' ? 'input' : 'change', render));
-  $('chips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setProd(b.dataset.code); });
-  $('cards').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) { setProd(c.dataset.code); $('searchTitle').scrollIntoView({ behavior: 'smooth' }); } });
+
+  const forSource = (r,src) => src === 'all' || (src === 'notice' ? !isMemo(r) : src === 'memo' ? isMemo(r) : rateInfo(r).has);
+  const matchesCase = (r,c) => !c || (r.cases && r.cases.length ? r.cases.includes(c) : c === 'ITC:' + r.p[0]);
+  function syncNav() {
+    const base = ROWS.filter(r => st.prod === 'ALL' || r.p.includes(st.prod));
+    const bySource = ROWS.filter(r => forSource(r,st.src));
+    for(const b of $('sources').querySelectorAll('button')) {
+      b.setAttribute('aria-pressed', b.dataset.source === st.src);
+      b.querySelector('span').textContent = base.filter(r => forSource(r,b.dataset.source)).length;
+    }
+    for(const b of $('chips').querySelectorAll('button')) {
+      b.setAttribute('aria-pressed',b.dataset.code === st.prod);
+      b.querySelector('span').textContent = bySource.filter(r => b.dataset.code === 'ALL' || r.p.includes(b.dataset.code)).length;
+    }
+    const title = {all:'전체 자료',notice:'공고',memo:'결정 메모',rate:'POSCO 세율'}[st.src];
+    $('searchTitle').textContent = st.prod==='ALL' ? title : PMAP[st.prod].ko + (st.src==='all'?'':' · '+title);
+    const cs = [...new Set(base.flatMap(r=>r.cases?.length?r.cases:['ITC:'+r.p[0]]))].filter(c=>codeOfCase(c)===st.prod).sort();
+    $('casePicks').innerHTML = st.prod==='ALL' ? '' : [''].concat(cs).map(c=>'<button data-case="'+esc(c)+'" aria-pressed="'+(st.cid===c)+'">'+(!c?'전체 사건':c.startsWith('ITC:')?'ITC 산업피해':(c.startsWith('A')?'AD · ':'CVD · ')+esc(c))+'</button>').join('');
+  }
+  function navigate(prod,src,cid='') {
+    st.prod=prod; st.src=src; st.cid=cid; st.open.clear(); st.tog.clear();
+    if($('drawer').open) $('drawer').close();
+    if($('overviewBox').open) $('overviewBox').close();
+    if(cid) $('type').value='';
+    syncNav(); render(); window.scrollTo(0,0);
+  }
+  $('openRail').onclick=()=>{ $('drawer').append($('rail')); $('drawer').showModal(); $('rail').scrollTop=0; };
+  $('drawer').onclose=()=>document.body.prepend($('rail'));
+  matchMedia('(max-width:820px)').addEventListener('change',e=>{if(!e.matches && $('drawer').open) $('drawer').close()});
+  $('closeRail').onclick=()=>$('drawer').close();
+  $('overview').onclick=()=>$('overviewBox').showModal();
+  $('closeSummary').onclick=()=>$('overviewBox').close();
+  for(const d of [$('overviewBox'),$('drawer')]) d.addEventListener('click',e=>{ if(e.target===d)d.close() });
+  $('reset').onclick=()=>{ for(const id of ['q','type','year','kind']) $(id).value=''; $('sort').value='desc'; $('hideOmni').checked=false; navigate('ALL','all'); };
+  $('sources').onclick=e=>{const b=e.target.closest('button'); if(b) navigate(st.prod,b.dataset.source)};
+  $('chips').onclick=e=>{const b=e.target.closest('button'); if(b) navigate(b.dataset.code,st.src)};
+  $('casePicks').onclick=e=>{const b=e.target.closest('button'); if(b) navigate(st.prod,st.src,b.dataset.case)};
+  $('cards').onclick=e=>{const c=e.target.closest('.card'); if(c){$('reset').click();navigate(c.dataset.code,'all')}};
+  ['q','type','kind','year','sort','hideOmni'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',()=>{st.tog.clear(); if(id==='type'&&st.cid){st.cid='';syncNav()} render()}));
   const toggleRow = e => {
     if (e.target.closest('a')) return;
     const el = e.target.closest('tr.row, .it'); if (!el) return;
