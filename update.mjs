@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Rebuilds posco-steel-adcvd.html from Federal Register data. Usage: node update.mjs [--debug]
+import {buildLex} from './lexicon.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -181,6 +182,7 @@ list.sort((a, b) => a.d < b.d ? 1 : a.d > b.d ? -1 : a.id < b.id ? 1 : -1);
 
 const generated = new Date().toISOString();
 const DATA = { generated, start: S.START, caseMap, segs, rows: list };
+DATA.lex = await buildLex(DIR,memoRows);
 const json = JSON.stringify(DATA).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 const tpl = await fs.readFile(path.join(DIR, 'template.html'), 'utf8');
 if (!tpl.includes('/*__SHARED__*/') || !tpl.includes('/*__DATA__*/')) throw new Error('template.html placeholders missing');
