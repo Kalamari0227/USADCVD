@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Rebuilds posco-steel-adcvd.html from Federal Register data. Usage: node update.mjs [--debug]
+import {buildIntelligence} from './intelligence.mjs';
 import {buildCourts} from './courts.mjs';
 import {buildLex} from './lexicon.mjs';
 import fs from 'node:fs/promises';
@@ -185,6 +186,9 @@ const generated = new Date().toISOString();
 const DATA = { generated, start: S.START, caseMap, segs, rows: list };
 DATA.lex = await buildLex(DIR,memoRows);
 DATA.courts = await buildCourts(DIR,memoRows);
+DATA.insights = await buildIntelligence(DIR,DATA,S.segFor,errors);
+if (memoRows.some(m=>m.file)&&(!Object.keys(DATA.courts.by).length||!Object.values(DATA.insights.docs).some(x=>x.pages))) throw new Error('PDF extraction unavailable: not replacing working indexes');
+if(DATA.insights.selected.length && !DATA.insights.rates.length || DATA.insights.warnings.length >= 10) throw new Error('Evidence extraction unexpectedly empty: keep the last valid build');
 const json = JSON.stringify(DATA).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 const tpl = await fs.readFile(path.join(DIR, 'template.html'), 'utf8');
 if (!tpl.includes('/*__SHARED__*/') || !tpl.includes('/*__DATA__*/')) throw new Error('template.html placeholders missing');
