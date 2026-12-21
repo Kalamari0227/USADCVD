@@ -1,3 +1,4 @@
+import {buildWatch} from './watch.mjs';
 // Evidence is built from the actual mirrored PDFs. Never impute a program from a residual.
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -200,5 +201,5 @@ export async function buildIntelligence(dir,data,segFor,errors=[]){
  }
  if(!rates.some(r=>r.b===b&&r.rate!=null)){pending.push(b);docs[b].issues.push('프로그램 귀속 대조 대기')}
  }
- return {reviewed:'2026-12-20',products,docs,hits,pairs,rates,notices,selected:selected.map(x=>x.barcode),pending,warnings,errors:errors.length};
+ return {watch:buildWatch(memos,pages,docs,rates),reviewed:'2026-12-20',products,docs,hits,pairs,rates,notices,selected:selected.map(x=>x.barcode),pending,warnings,errors:errors.length};
 }
