@@ -1,3 +1,4 @@
+import {buildRadar} from './trade-radar.mjs';
 import {buildWatch} from './watch.mjs';
 // Evidence is built from the actual mirrored PDFs. Never impute a program from a residual.
 import fs from 'node:fs/promises';
@@ -201,5 +202,7 @@ export async function buildIntelligence(dir,data,segFor,errors=[]){
  }
  if(!rates.some(r=>r.b===b&&r.rate!=null)){pending.push(b);docs[b].issues.push('프로그램 귀속 대조 대기')}
  }
- return {watch:buildWatch(memos,pages,docs,rates),reviewed:'2026-12-20',products,docs,hits,pairs,rates,notices,selected:selected.map(x=>x.barcode),pending,warnings,errors:errors.length};
+ const watch=buildWatch(memos,pages,docs,rates);
+ const radar=await buildRadar(dir,memos,pages,watch);
+ return {watch,radar,reviewed:'2026-12-20',products,docs,hits,pairs,rates,notices,selected:selected.map(x=>x.barcode),pending,warnings,errors:errors.length};
 }
